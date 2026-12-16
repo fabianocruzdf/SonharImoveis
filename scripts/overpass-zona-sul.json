@@ -1,0 +1,9062 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-16T14:34:11Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 501152457,
+  "lat": -5.8398078,
+  "lon": -35.2002060,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurante da APURN"
+  }
+},
+{
+  "type": "node",
+  "id": 501152491,
+  "lat": -5.8397999,
+  "lon": -35.2015644,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurante da reitoria UFRN"
+  }
+},
+{
+  "type": "node",
+  "id": 501195378,
+  "lat": -5.8428900,
+  "lon": -35.2093239,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mirassol Lanches"
+  }
+},
+{
+  "type": "node",
+  "id": 501195402,
+  "lat": -5.8515655,
+  "lon": -35.2035861,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Con Xin China"
+  }
+},
+{
+  "type": "node",
+  "id": 501195411,
+  "lat": -5.8517176,
+  "lon": -35.2034091,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Bari Palesi"
+  }
+},
+{
+  "type": "node",
+  "id": 501253373,
+  "lat": -5.8711711,
+  "lon": -35.1811096,
+  "tags": {
+    "addr:housenumber": "5896",
+    "amenity": "restaurant",
+    "name": "Only Pizza",
+    "phone": "+55 84 3219 4500"
+  }
+},
+{
+  "type": "node",
+  "id": 501253382,
+  "lat": -5.8713540,
+  "lon": -35.1810235,
+  "tags": {
+    "addr:housenumber": "8956",
+    "amenity": "restaurant",
+    "cuisine": "regional;sushi",
+    "internet_access": "yes",
+    "internet_access:fee": "no",
+    "name": "Pinga Fogo",
+    "opening_hours": "11:00-16:00;18:30-23:00",
+    "phone": "+55 84 3236 3507",
+    "url": "http://www.restaurantepingafogo.com.br/"
+  }
+},
+{
+  "type": "node",
+  "id": 501253577,
+  "lat": -5.8664234,
+  "lon": -35.1851127,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Motivos"
+  }
+},
+{
+  "type": "node",
+  "id": 501619412,
+  "lat": -5.8205546,
+  "lon": -35.2075476,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Cantina La Nonna",
+    "phone": "+55 84 3231 1989",
+    "url": "http://www.cantinalanonna.com.br"
+  }
+},
+{
+  "type": "node",
+  "id": 501619430,
+  "lat": -5.8235242,
+  "lon": -35.2147198,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 501784871,
+  "lat": -5.8129427,
+  "lon": -35.2107256,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 502196290,
+  "lat": -5.8665988,
+  "lon": -35.2247348,
+  "tags": {
+    "name": "Panificadora San Vale",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 502316715,
+  "lat": -5.8563761,
+  "lon": -35.2369250,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Moppaena's"
+  }
+},
+{
+  "type": "node",
+  "id": 502316719,
+  "lat": -5.8562982,
+  "lon": -35.2370573,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "\"Pizzaria\""
+  }
+},
+{
+  "type": "node",
+  "id": 502574030,
+  "lat": -5.8571641,
+  "lon": -35.2296186,
+  "tags": {
+    "amenity": "school",
+    "name": "SEST/SENAT"
+  }
+},
+{
+  "type": "node",
+  "id": 502752526,
+  "lat": -5.8150133,
+  "lon": -35.2108272,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 503296352,
+  "lat": -5.8637697,
+  "lon": -35.1893590,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Dunnas Restaurante",
+    "source": "survey (video)"
+  }
+},
+{
+  "type": "node",
+  "id": 503308281,
+  "lat": -5.8642347,
+  "lon": -35.1884247,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Thin San",
+    "source": "survey (video)"
+  }
+},
+{
+  "type": "node",
+  "id": 504801813,
+  "lat": -5.8153962,
+  "lon": -35.2053377,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Longe Feng"
+  }
+},
+{
+  "type": "node",
+  "id": 505486198,
+  "lat": -5.8403653,
+  "lon": -35.2205925,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "name": "Peixada do Cumpadre"
+  }
+},
+{
+  "type": "node",
+  "id": 505537042,
+  "lat": -5.8161359,
+  "lon": -35.2099277,
+  "tags": {
+    "amenity": "school",
+    "name": "CEI"
+  }
+},
+{
+  "type": "node",
+  "id": 506540736,
+  "lat": -5.8669350,
+  "lon": -35.2241860,
+  "tags": {
+    "amenity": "hospital",
+    "name": "UMS Cidade Satélite"
+  }
+},
+{
+  "type": "node",
+  "id": 535298168,
+  "lat": -5.8202797,
+  "lon": -35.2381460,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 568830862,
+  "lat": -5.8708262,
+  "lon": -35.2219565,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "2167",
+    "addr:postcode": "59067-720",
+    "addr:street": "Rua cidade do Sol",
+    "amenity": "fuel",
+    "name": "Posto pinheiro e alves",
+    "operator": "Shell"
+  }
+},
+{
+  "type": "node",
+  "id": 568830875,
+  "lat": -5.8658407,
+  "lon": -35.2260595,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Luana",
+    "operator": "Fan"
+  }
+},
+{
+  "type": "node",
+  "id": 568830889,
+  "lat": -5.8459160,
+  "lon": -35.2165985,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "name": "Posto Madre Teresa"
+  }
+},
+{
+  "type": "node",
+  "id": 568830906,
+  "lat": -5.8435504,
+  "lon": -35.2089585,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Senador Salgado Filho",
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "name": "BR"
+  }
+},
+{
+  "type": "node",
+  "id": 570460604,
+  "lat": -5.8112791,
+  "lon": -35.2075667,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pasta e Pasta"
+  }
+},
+{
+  "type": "node",
+  "id": 570460606,
+  "lat": -5.8112068,
+  "lon": -35.2075405,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pittsburg"
+  }
+},
+{
+  "type": "node",
+  "id": 570460607,
+  "lat": -5.8111345,
+  "lon": -35.2075142,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Iang Chao"
+  }
+},
+{
+  "type": "node",
+  "id": 570460608,
+  "lat": -5.8115493,
+  "lon": -35.2076739,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sabor Brasil"
+  }
+},
+{
+  "type": "node",
+  "id": 570460609,
+  "lat": -5.8114056,
+  "lon": -35.2076150,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Yan Ping"
+  }
+},
+{
+  "type": "node",
+  "id": 570460610,
+  "lat": -5.8107620,
+  "lon": -35.2071909,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tirinete"
+  }
+},
+{
+  "type": "node",
+  "id": 570460611,
+  "lat": -5.8108238,
+  "lon": -35.2073966,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pé de Moleque"
+  }
+},
+{
+  "type": "node",
+  "id": 570460612,
+  "lat": -5.8107779,
+  "lon": -35.2071292,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Hua da li"
+  }
+},
+{
+  "type": "node",
+  "id": 570460613,
+  "lat": -5.8109900,
+  "lon": -35.2074618,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Estupendo"
+  }
+},
+{
+  "type": "node",
+  "id": 570460615,
+  "lat": -5.8110623,
+  "lon": -35.2074880,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sorveteria Ster Bom"
+  }
+},
+{
+  "type": "node",
+  "id": 570460616,
+  "lat": -5.8114648,
+  "lon": -35.2070472,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Irachai Midway Mall"
+  }
+},
+{
+  "type": "node",
+  "id": 570460619,
+  "lat": -5.8112581,
+  "lon": -35.2069577,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Café Santa Clara"
+  }
+},
+{
+  "type": "node",
+  "id": 570460620,
+  "lat": -5.8113830,
+  "lon": -35.2070143,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mister Pizza"
+  }
+},
+{
+  "type": "node",
+  "id": 570460623,
+  "lat": -5.8115466,
+  "lon": -35.2070801,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Camarão e Cia"
+  }
+},
+{
+  "type": "node",
+  "id": 570460632,
+  "lat": -5.8108015,
+  "lon": -35.2070631,
+  "tags": {
+    "amenity": "restaurant",
+    "brand": "Pizza Hut",
+    "brand:wikidata": "Q191615",
+    "brand:wikipedia": "en:Pizza Hut",
+    "cuisine": "pizza",
+    "name": "Pizza Hut"
+  }
+},
+{
+  "type": "node",
+  "id": 570460635,
+  "lat": -5.8108252,
+  "lon": -35.2069969,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Montana Grill"
+  }
+},
+{
+  "type": "node",
+  "id": 570460636,
+  "lat": -5.8111756,
+  "lon": -35.2069363,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mini Kalzone"
+  }
+},
+{
+  "type": "node",
+  "id": 570460637,
+  "lat": -5.8109442,
+  "lon": -35.2068562,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pizzaria Reis Magos"
+  }
+},
+{
+  "type": "node",
+  "id": 572685078,
+  "lat": -5.8236402,
+  "lon": -35.2088515,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "name": "BR"
+  }
+},
+{
+  "type": "node",
+  "id": 572685090,
+  "lat": -5.8118130,
+  "lon": -35.2082198,
+  "tags": {
+    "alt_name": "Posto Natal 2",
+    "amenity": "fuel",
+    "name": "Posto Natal II"
+  }
+},
+{
+  "type": "node",
+  "id": 583261823,
+  "lat": -5.8211875,
+  "lon": -35.2137761,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 596686237,
+  "lat": -5.8194283,
+  "lon": -35.2130741,
+  "tags": {
+    "addr:street": "Avenida Prudente de Morais",
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Takami Japanese Restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 607752811,
+  "lat": -5.8638875,
+  "lon": -35.1891598,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Coronel Mostarda",
+    "source": "survey (video)"
+  }
+},
+{
+  "type": "node",
+  "id": 699781887,
+  "lat": -5.8355283,
+  "lon": -35.2124060,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Podium"
+  }
+},
+{
+  "type": "node",
+  "id": 699781890,
+  "lat": -5.8348109,
+  "lon": -35.2126450,
+  "tags": {
+    "amenity": "school",
+    "name": "Call"
+  }
+},
+{
+  "type": "node",
+  "id": 699781928,
+  "lat": -5.8298744,
+  "lon": -35.2105507,
+  "tags": {
+    "amenity": "school",
+    "name": "Reforço Escolar"
+  }
+},
+{
+  "type": "node",
+  "id": 699781931,
+  "lat": -5.8303865,
+  "lon": -35.2091600,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Casa da Pizza",
+    "phone": "+55 84 3206 4372"
+  }
+},
+{
+  "type": "node",
+  "id": 699781938,
+  "lat": -5.8308017,
+  "lon": -35.2079667,
+  "tags": {
+    "name": "Panificadora Pão na Hora",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 700147524,
+  "lat": -5.8488985,
+  "lon": -35.2118457,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Ipiranga"
+  }
+},
+{
+  "type": "node",
+  "id": 702323907,
+  "lat": -5.8303612,
+  "lon": -35.2106877,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ô D'Casa"
+  }
+},
+{
+  "type": "node",
+  "id": 713261830,
+  "lat": -5.8247616,
+  "lon": -35.2251955,
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "SESI Clínica",
+    "operator": "SESI"
+  }
+},
+{
+  "type": "node",
+  "id": 727852821,
+  "lat": -5.8654764,
+  "lon": -35.2269254,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 996062986,
+  "lat": -5.8113429,
+  "lon": -35.2067346,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Camarões"
+  }
+},
+{
+  "type": "node",
+  "id": 996062987,
+  "lat": -5.8114083,
+  "lon": -35.2067591,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Piazzale"
+  }
+},
+{
+  "type": "node",
+  "id": 996062993,
+  "lat": -5.8114151,
+  "lon": -35.2066862,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Ginza"
+  }
+},
+{
+  "type": "node",
+  "id": 1057159125,
+  "lat": -5.8207269,
+  "lon": -35.2158323,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sandwich",
+    "internet_access": "no",
+    "internet_access:fee": "no",
+    "name": "Bodega Sanduicheria"
+  }
+},
+{
+  "type": "node",
+  "id": 1057159157,
+  "lat": -5.8218996,
+  "lon": -35.2138881,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Villa Mangiare"
+  }
+},
+{
+  "type": "node",
+  "id": 1057159212,
+  "lat": -5.8218811,
+  "lon": -35.2082130,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "name": "Mozzarela"
+  }
+},
+{
+  "type": "node",
+  "id": 1057826800,
+  "lat": -5.8417119,
+  "lon": -35.2122220,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Camarões Express"
+  }
+},
+{
+  "type": "node",
+  "id": 1057826846,
+  "lat": -5.8416005,
+  "lon": -35.2119549,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Estupendo"
+  }
+},
+{
+  "type": "node",
+  "id": 1057826891,
+  "lat": -5.8417327,
+  "lon": -35.2122721,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional;pizza",
+    "name": "Divino Fogão"
+  }
+},
+{
+  "type": "node",
+  "id": 1057860367,
+  "lat": -5.8415100,
+  "lon": -35.2117379,
+  "tags": {
+    "alt_name": "Pão e Companhia",
+    "name": "Pão & Companhia",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 1057860505,
+  "lat": -5.8416910,
+  "lon": -35.2121719,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Fast Grill"
+  }
+},
+{
+  "type": "node",
+  "id": 1057860579,
+  "lat": -5.8416283,
+  "lon": -35.2120217,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Sushimi"
+  }
+},
+{
+  "type": "node",
+  "id": 1080539836,
+  "lat": -5.8209574,
+  "lon": -35.2333258,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "name": "Posto Frei Damião"
+  }
+},
+{
+  "type": "node",
+  "id": 1080540096,
+  "lat": -5.8213158,
+  "lon": -35.2324101,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "brand:wikipedia": "pt:Petrobras Distribuidora",
+    "name": "BR"
+  }
+},
+{
+  "type": "node",
+  "id": 1082043491,
+  "lat": -5.8709437,
+  "lon": -35.2267744,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese"
+  }
+},
+{
+  "type": "node",
+  "id": 1082044841,
+  "lat": -5.8715056,
+  "lon": -35.2261666,
+  "tags": {
+    "name": "Visão",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 1087270076,
+  "lat": -5.8360922,
+  "lon": -35.2189220,
+  "tags": {
+    "amenity": "school",
+    "name": "Watford",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1087270247,
+  "lat": -5.8658674,
+  "lon": -35.2217481,
+  "tags": {
+    "alt_name": "CEU",
+    "amenity": "school",
+    "name": "Centro Educacional União",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1087270387,
+  "lat": -5.8661882,
+  "lon": -35.2273626,
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 1087270502,
+  "lat": -5.8368403,
+  "lon": -35.2192248,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "La Donna",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1087270755,
+  "lat": -5.8424643,
+  "lon": -35.2204789,
+  "tags": {
+    "name": "São Miguel",
+    "shop": "bakery",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1087270792,
+  "lat": -5.8397447,
+  "lon": -35.2203466,
+  "tags": {
+    "amenity": "school",
+    "name": "Auto Escola Prudente",
+    "source": "survey"
+  }
+},
+{
+  "type": "node",
+  "id": 1088078351,
+  "lat": -5.8117547,
+  "lon": -35.2071667,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Divino Fogão"
+  }
+},
+{
+  "type": "node",
+  "id": 1114229402,
+  "lat": -5.8152896,
+  "lon": -35.2056804,
+  "tags": {
+    "amenity": "school",
+    "name": "CTI Aluízio Alves"
+  }
+},
+{
+  "type": "node",
+  "id": 1115000096,
+  "lat": -5.8860635,
+  "lon": -35.2306759,
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "node",
+  "id": 1277556079,
+  "lat": -5.8231119,
+  "lon": -35.2123396,
+  "tags": {
+    "name": "Hora do Pão",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 1433324832,
+  "lat": -5.8230792,
+  "lon": -35.2124552,
+  "tags": {
+    "amenity": "school",
+    "name": "Yazigi"
+  }
+},
+{
+  "type": "node",
+  "id": 1666317239,
+  "lat": -5.8263914,
+  "lon": -35.2209093,
+  "tags": {
+    "addr:street": "Rua Jaguarari",
+    "name": "Padaria São Miguel",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 1781829481,
+  "lat": -5.8377829,
+  "lon": -35.2195929,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Pizzaria no Metro"
+  }
+},
+{
+  "type": "node",
+  "id": 1781880422,
+  "lat": -5.8483564,
+  "lon": -35.2132535,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Tia Zefa Restaurante"
+  }
+},
+{
+  "type": "node",
+  "id": 2139469142,
+  "lat": -5.8109341,
+  "lon": -35.2032910,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 2156631701,
+  "lat": -5.8282976,
+  "lon": -35.2043688,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Comida Caseira"
+  }
+},
+{
+  "type": "node",
+  "id": 2247303969,
+  "lat": -5.8459029,
+  "lon": -35.2015736,
+  "tags": {
+    "amenity": "school",
+    "name": "Instituto Metrópole Digital"
+  }
+},
+{
+  "type": "node",
+  "id": 2385420963,
+  "lat": -5.8362301,
+  "lon": -35.2192657,
+  "tags": {
+    "name": "Panificadora Bomfim",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 2717879296,
+  "lat": -5.8201276,
+  "lon": -35.2106442,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "email": "contato@sushideli.com.br",
+    "internet_access": "yes",
+    "name": "Sushideli",
+    "phone": "+55 84 3322 2887",
+    "website": "https://www.sushideli.com.br/"
+  }
+},
+{
+  "type": "node",
+  "id": 2945132054,
+  "lat": -5.9213177,
+  "lon": -35.2619980,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2025-10-29",
+    "name": "Gênesis colégio e curso"
+  }
+},
+{
+  "type": "node",
+  "id": 3072467535,
+  "lat": -5.8887463,
+  "lon": -35.1767309,
+  "tags": {
+    "amenity": "school",
+    "name": "Centro de Aprendizagem Sul",
+    "source": "Bing;survey;http://fieldpapers.org/snapshot.php?id=8kr83rn6"
+  }
+},
+{
+  "type": "node",
+  "id": 3074323016,
+  "lat": -5.8808015,
+  "lon": -35.1763755,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "couscous;tapioca",
+    "name": "Casa de Taipa - Tapiocaria & Cuscuzeria"
+  }
+},
+{
+  "type": "node",
+  "id": 3074323017,
+  "lat": -5.8805663,
+  "lon": -35.1764828,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "142",
+    "addr:street": "Rua Doutor Manuel Augusto Bezerra de Araújo",
+    "amenity": "restaurant",
+    "name": "Galo do Alto"
+  }
+},
+{
+  "type": "node",
+  "id": 3242397583,
+  "lat": -5.8856668,
+  "lon": -35.1687506,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Restaurant Tapiocariadavó"
+  }
+},
+{
+  "type": "node",
+  "id": 3374900409,
+  "lat": -5.8764263,
+  "lon": -35.1823824,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Rossopomodoro"
+  }
+},
+{
+  "type": "node",
+  "id": 3374900410,
+  "lat": -5.8819335,
+  "lon": -35.1809056,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Tomatino"
+  }
+},
+{
+  "type": "node",
+  "id": 3461553171,
+  "lat": -5.8284851,
+  "lon": -35.2194366,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "portuguese",
+    "name": "Restaurante Santa maria"
+  }
+},
+{
+  "type": "node",
+  "id": 3861195699,
+  "lat": -5.8206868,
+  "lon": -35.2064985,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Multifisio",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 3957209940,
+  "lat": -5.8906379,
+  "lon": -35.2480423,
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "compressed_air": "yes",
+    "name": "Posto Dudu",
+    "operator": "Petrobras",
+    "payment:cash": "yes",
+    "payment:credit_cards": "no",
+    "payment:debit_cards": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 4330143689,
+  "lat": -5.9270381,
+  "lon": -35.2693295,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Dourtor Átila Paiva",
+    "addr:suburb": "Cohabinal",
+    "amenity": "restaurant",
+    "cuisine": "japanese;sushi",
+    "name": "Aquamaki",
+    "phone": "+55 84 3272-4195"
+  }
+},
+{
+  "type": "node",
+  "id": 4330143693,
+  "lat": -5.9240592,
+  "lon": -35.2654653,
+  "tags": {
+    "amenity": "school",
+    "name": "Escola municipal Ivanira de Vasconcelos"
+  }
+},
+{
+  "type": "node",
+  "id": 4330144891,
+  "lat": -5.9188456,
+  "lon": -35.2696524,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:postcode": "59140-690",
+    "addr:street": "Rua Pedro Bezerra Filho",
+    "addr:suburb": "Santos Reis",
+    "air_conditioning": "no",
+    "name": "Panificadora nordeste",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 4330149190,
+  "lat": -5.9234300,
+  "lon": -35.2664666,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2025-10-28",
+    "name": "Ícaro"
+  }
+},
+{
+  "type": "node",
+  "id": 4330165691,
+  "lat": -5.9265807,
+  "lon": -35.2653040,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Vereador Castor Vieira Regis",
+    "addr:suburb": "Cohabinal",
+    "amenity": "restaurant",
+    "cuisine": "friture;burger;diner;pizza;sandwich;ice_cream",
+    "name": "Mister burg",
+    "phone": "+55 84 3272-1547"
+  }
+},
+{
+  "type": "node",
+  "id": 4335639490,
+  "lat": -5.9184280,
+  "lon": -35.2700285,
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio PH3"
+  }
+},
+{
+  "type": "node",
+  "id": 4340517391,
+  "lat": -5.8839116,
+  "lon": -35.2494268,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "burger;diner;sandwich",
+    "internet_access": "wlan",
+    "name": "Mister burger"
+  }
+},
+{
+  "type": "node",
+  "id": 4382720689,
+  "lat": -5.8763619,
+  "lon": -35.1790704,
+  "tags": {
+    "name": "Portuguesa",
+    "name:pt": "Portuguesa",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 4385837489,
+  "lat": -5.8715223,
+  "lon": -35.1808887,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "O Peixe"
+  }
+},
+{
+  "type": "node",
+  "id": 4385837589,
+  "lat": -5.8803062,
+  "lon": -35.1725870,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Erivan França",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "name": "Picanha & Cia"
+  }
+},
+{
+  "type": "node",
+  "id": 4396260498,
+  "lat": -5.8194859,
+  "lon": -35.2121008,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurante Mangai",
+    "name:pt": "Restaurante Mangai"
+  }
+},
+{
+  "type": "node",
+  "id": 4451072605,
+  "lat": -5.8712621,
+  "lon": -35.2036687,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Pastelanche"
+  }
+},
+{
+  "type": "node",
+  "id": 4451072697,
+  "lat": -5.8710171,
+  "lon": -35.2028322,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 4506825595,
+  "lat": -5.8254470,
+  "lon": -35.2205689,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Carna Assada do Toinho"
+  }
+},
+{
+  "type": "node",
+  "id": 4552982391,
+  "lat": -5.8810219,
+  "lon": -35.1719481,
+  "tags": {
+    "addr:housenumber": "901",
+    "addr:street": "Avenida Erivan França",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Mango",
+    "website": "http://www.mangoreataurante.com.br"
+  }
+},
+{
+  "type": "node",
+  "id": 4553245789,
+  "lat": -5.8787111,
+  "lon": -35.1739292,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "diner",
+    "name": "Querubinaz"
+  }
+},
+{
+  "type": "node",
+  "id": 4763937139,
+  "lat": -5.8593325,
+  "lon": -35.2141619,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional;fish;grill;friture;steak_house;pasta;pancake;chicken;kebab;barbecue",
+    "email": "grillnordestino@hotmail.com",
+    "name": "Grill Nordestino",
+    "name:pt": "Grill Nordestino",
+    "phone": "+55 84 3207 3389",
+    "website": "https://www.instagram.com/grill_nordestino"
+  }
+},
+{
+  "type": "node",
+  "id": 4806330167,
+  "lat": -5.8651399,
+  "lon": -35.2109588,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Pimenta de Cheiro"
+  }
+},
+{
+  "type": "node",
+  "id": 4843736321,
+  "lat": -5.8879559,
+  "lon": -35.2313425,
+  "tags": {
+    "addr:street": "Rua Dom Bosco",
+    "amenity": "school",
+    "name": "Nossa senhora da guia",
+    "name:pt": "Nossa senhora da guia"
+  }
+},
+{
+  "type": "node",
+  "id": 4890654421,
+  "lat": -5.9148842,
+  "lon": -35.2634988,
+  "tags": {
+    "addr:street": "Avenida Presidente Getúlio Vargas",
+    "amenity": "restaurant",
+    "name": "Popular",
+    "name:pt": "Popular"
+  }
+},
+{
+  "type": "node",
+  "id": 4932997422,
+  "lat": -5.8911037,
+  "lon": -35.2345562,
+  "tags": {
+    "addr:street": "Rua Luís Jerônimo Bezerra",
+    "amenity": "restaurant",
+    "name": "Espetinho do Apodi",
+    "name:pt": "Espetinho do Apodi"
+  }
+},
+{
+  "type": "node",
+  "id": 4985788621,
+  "lat": -5.9264618,
+  "lon": -35.2709711,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Dourtor Átila Paiva",
+    "addr:suburb": "Cobabinal",
+    "amenity": "restaurant",
+    "cuisine": "pizza;sandwich;burger;regional",
+    "delivery": "yes",
+    "name": "Pastelaria do Raffas",
+    "name:pt": "Rafa pastel",
+    "outdoor_seating": "yes",
+    "phone": "+55 84 3272-1416",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5072068924,
+  "lat": -5.9122274,
+  "lon": -35.2686728,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "1010",
+    "addr:postcode": "59146-230",
+    "addr:street": "Avenida Presidente Getúlio Vargas",
+    "addr:suburb": "Monte Castelo",
+    "amenity": "fuel",
+    "brand": "Ipiranga",
+    "name": "Posto Pinheiro Borges",
+    "opening_hours": "Mo-Su 06:00-21:00",
+    "self_service": "no",
+    "website": "https://pinheiroborges.com.br/postos/monte-castelo/"
+  }
+},
+{
+  "type": "node",
+  "id": 5221947429,
+  "lat": -5.9063875,
+  "lon": -35.2607538,
+  "tags": {
+    "addr:street": "piloto Pereira Tim",
+    "amenity": "fuel",
+    "compressed_air": "no",
+    "name": "Chianca",
+    "name:pt": "Chianca"
+  }
+},
+{
+  "type": "node",
+  "id": 5245270771,
+  "lat": -5.9101223,
+  "lon": -35.2600042,
+  "tags": {
+    "addr:city": "Parnamirim - RN",
+    "addr:housenumber": "145",
+    "addr:postcode": "59140-020",
+    "addr:street": "Avenida Tenente Medeiros",
+    "addr:suburb": "Centro",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "maternity",
+    "name": "Maternidade Divino Amor",
+    "phone": "+55 84 3645 5001"
+  }
+},
+{
+  "type": "node",
+  "id": 5278613121,
+  "lat": -5.8454621,
+  "lon": -35.2102463,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Caçarola Potiguar"
+  }
+},
+{
+  "type": "node",
+  "id": 5278613221,
+  "lat": -5.8454240,
+  "lon": -35.2102738,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Super Pizza"
+  }
+},
+{
+  "type": "node",
+  "id": 5379075000,
+  "lat": -5.8157715,
+  "lon": -35.2485387,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Campo Belo KM6"
+  }
+},
+{
+  "type": "node",
+  "id": 5392791180,
+  "lat": -5.8484384,
+  "lon": -35.2052971,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Natal Oral Center"
+  }
+},
+{
+  "type": "node",
+  "id": 5405362822,
+  "lat": -5.8575197,
+  "lon": -35.2449480,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "8055",
+    "addr:postcode": "59068-170",
+    "addr:street": "Rua Serra do Mel",
+    "name": "São Sebastião",
+    "opening_hours": "Mo-Su 06:00-20:15",
+    "phone": "+55 84 3218-2050",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 5431492621,
+  "lat": -5.8200678,
+  "lon": -35.2133480,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "O Amarelinho"
+  }
+},
+{
+  "type": "node",
+  "id": 5446714897,
+  "lat": -5.8679870,
+  "lon": -35.2108197,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Pizzaria Neópolis"
+  }
+},
+{
+  "type": "node",
+  "id": 5490070884,
+  "lat": -5.9170242,
+  "lon": -35.2690617,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sandwich;ice_cream;burger;beirut",
+    "delivery": "no",
+    "name": "Kintal Lanches",
+    "outdoor_seating": "yes",
+    "takeaway": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5490071343,
+  "lat": -5.9171069,
+  "lon": -35.2688390,
+  "tags": {
+    "amenity": "school",
+    "name": "Cursinho O Matemático"
+  }
+},
+{
+  "type": "node",
+  "id": 5574798323,
+  "lat": -5.8246353,
+  "lon": -35.2066709,
+  "tags": {
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 5670859198,
+  "lat": -5.8161249,
+  "lon": -35.2130207,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza"
+  }
+},
+{
+  "type": "node",
+  "id": 5676402370,
+  "lat": -5.8433116,
+  "lon": -35.2189580,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "sushi",
+    "name": "Monte Fuji"
+  }
+},
+{
+  "type": "node",
+  "id": 5676415984,
+  "lat": -5.8363543,
+  "lon": -35.2248739,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Virgulinu´s Bistrô"
+  }
+},
+{
+  "type": "node",
+  "id": 5757350427,
+  "lat": -5.8702392,
+  "lon": -35.2031236,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "DNA Center Eco Cardio"
+  }
+},
+{
+  "type": "node",
+  "id": 6188853039,
+  "lat": -5.8191834,
+  "lon": -35.2012431,
+  "tags": {
+    "addr:housenumber": "944A",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Aconchego Nordestino"
+  }
+},
+{
+  "type": "node",
+  "id": 6189025348,
+  "lat": -5.8261579,
+  "lon": -35.2005495,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Bhetto's Gourmet"
+  }
+},
+{
+  "type": "node",
+  "id": 6189025350,
+  "lat": -5.8262390,
+  "lon": -35.2005699,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Restaurante da Nininha"
+  }
+},
+{
+  "type": "node",
+  "id": 6195387417,
+  "lat": -5.8250013,
+  "lon": -35.2062579,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "chinese",
+    "name": "Cariry Yong Xiang"
+  }
+},
+{
+  "type": "node",
+  "id": 6195579476,
+  "lat": -5.8253671,
+  "lon": -35.2052258,
+  "tags": {
+    "amenity": "school",
+    "name": "Creche Escola Aquarela"
+  }
+},
+{
+  "type": "node",
+  "id": 6195580486,
+  "lat": -5.8247304,
+  "lon": -35.2067665,
+  "tags": {
+    "name": "Padaria e Self-Service Laryssa",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 6195580499,
+  "lat": -5.8246629,
+  "lon": -35.2069325,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Salute"
+  }
+},
+{
+  "type": "node",
+  "id": 6372916189,
+  "lat": -5.8161893,
+  "lon": -35.2044844,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Centro Pediatrico da Unimed",
+    "name:pt": "Centro Pediatrico da UNIMED"
+  }
+},
+{
+  "type": "node",
+  "id": 6384509908,
+  "lat": -5.8855975,
+  "lon": -35.2304491,
+  "tags": {
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 6419765595,
+  "lat": -5.8711516,
+  "lon": -35.1804522,
+  "tags": {
+    "addr:street": "Rua Moarcir Cunha Neto",
+    "amenity": "restaurant",
+    "description": "Restaurante de comida paraense",
+    "name": "Flor de Jambu"
+  }
+},
+{
+  "type": "node",
+  "id": 6481129187,
+  "lat": -5.8595326,
+  "lon": -35.2143151,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Maka Sushi Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 6585559340,
+  "lat": -5.9187165,
+  "lon": -35.2703714,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "35",
+    "addr:postcode": "59140-690",
+    "addr:street": "Rua Pedro Bezerra Filho",
+    "addr:suburb": "Santos Reis",
+    "amenity": "school",
+    "internet_access": "wlan",
+    "name": "Colégio PH3",
+    "phone": "+55 84 3272-3550",
+    "website": "https://colegioph3.com.br/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6585559344,
+  "lat": -5.9187252,
+  "lon": -35.2694937,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "02",
+    "addr:postcode": "59140-690",
+    "addr:street": "Rua Pedro Bezerra Filho",
+    "addr:suburb": "Santos Reis",
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "delivery": "yes",
+    "internet_access": "wlan",
+    "name": "Boi na Brasa",
+    "phone": "+55 84 3272-3339",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6585585807,
+  "lat": -5.9121496,
+  "lon": -35.2614744,
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Pinheiro Borges",
+    "website": "https://www.pinheiroborges.com.br/"
+  }
+},
+{
+  "type": "node",
+  "id": 6633122485,
+  "lat": -5.8802947,
+  "lon": -35.1746324,
+  "tags": {
+    "addr:housenumber": "5052",
+    "addr:street": "Avenida Engenheiro Roberto Freire",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/goodalaburger/",
+    "contact:instagram": "https://www.instagram.com/goodalaburger/",
+    "cuisine": "burger",
+    "diet:vegan": "only",
+    "internet_access": "wlan",
+    "name": "Goodala",
+    "opening_hours": "Tu-Su 17:00-22:00",
+    "phone": "+55 84 2040-1502"
+  }
+},
+{
+  "type": "node",
+  "id": 6634439185,
+  "lat": -5.8779206,
+  "lon": -35.1810102,
+  "tags": {
+    "addr:housenumber": "9128",
+    "addr:street": "Avenida Praia de Búzios",
+    "amenity": "restaurant",
+    "contact:facebook": "https://www.facebook.com/SamosariaHARE.com.br/",
+    "cuisine": "indian",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "only",
+    "internet_access": "wlan",
+    "name": "Samosaria HARE",
+    "opening_hours": "Mo-Su 11:30-15:00",
+    "phone": "+55 84 99617-7122"
+  }
+},
+{
+  "type": "node",
+  "id": 6634552048,
+  "lat": -5.8172625,
+  "lon": -35.2006440,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "JK Alimentos"
+  }
+},
+{
+  "type": "node",
+  "id": 6634552050,
+  "lat": -5.8174667,
+  "lon": -35.1999057,
+  "tags": {
+    "addr:housenumber": "4117",
+    "addr:street": "Avenida Antônio Basílio",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "nephrology",
+    "name": "Renale"
+  }
+},
+{
+  "type": "node",
+  "id": 6669024249,
+  "lat": -5.8264991,
+  "lon": -35.2094838,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Centro Corpus Clínica de Fisioterapia"
+  }
+},
+{
+  "type": "node",
+  "id": 6676888247,
+  "lat": -5.9289987,
+  "lon": -35.2652843,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Aquamakt Culinária Japonesa"
+  }
+},
+{
+  "type": "node",
+  "id": 6795905750,
+  "lat": -5.8736338,
+  "lon": -35.1812028,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "brazilian",
+    "name": "Styllo Sampa",
+    "outdoor_seating": "yes",
+    "smoking": "no",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 6812243670,
+  "lat": -5.8701341,
+  "lon": -35.1807239,
+  "tags": {
+    "addr:city": "Natal RN",
+    "addr:housenumber": "1320",
+    "addr:postcode": "59094-100",
+    "addr:street": "Rua Pedro Fonseca Filho",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Medtran"
+  }
+},
+{
+  "type": "node",
+  "id": 6977454267,
+  "lat": -5.8320648,
+  "lon": -35.2161198,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Raimundo Chaves",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "restaurant",
+    "name": "Restaurante Popular do Centro Administrativo"
+  }
+},
+{
+  "type": "node",
+  "id": 7229839243,
+  "lat": -5.8745670,
+  "lon": -35.2246571,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mr. Zé"
+  }
+},
+{
+  "type": "node",
+  "id": 7233492550,
+  "lat": -5.8595574,
+  "lon": -35.2541371,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Sua Clínica"
+  }
+},
+{
+  "type": "node",
+  "id": 7234411788,
+  "lat": -5.8207109,
+  "lon": -35.2349863,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Bar e Restaurante - A Melhor Carne de Sol de Natal"
+  }
+},
+{
+  "type": "node",
+  "id": 7498302118,
+  "lat": -5.8852590,
+  "lon": -35.2005900,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Abel Cabral",
+    "addr:suburb": "Nova Parnamirim",
+    "name": "Pani Pizza",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 7498302119,
+  "lat": -5.8841296,
+  "lon": -35.2001339,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Ayrton Senna",
+    "addr:suburb": "Nova Parnamirim",
+    "amenity": "school",
+    "name": "Conceito Colégio e Curso"
+  }
+},
+{
+  "type": "node",
+  "id": 7498302120,
+  "lat": -5.8826454,
+  "lon": -35.2003850,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Ayrton Senna",
+    "addr:suburb": "Nova Parnamirim",
+    "amenity": "school",
+    "name": "Renascer Colégio e Curso",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 7498302121,
+  "lat": -5.8823060,
+  "lon": -35.2016483,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Rua Nisia Floresta",
+    "addr:suburb": "Nova Parnamirim",
+    "amenity": "school",
+    "name": "Centro Educacional Tereza Lisieux"
+  }
+},
+{
+  "type": "node",
+  "id": 7498302131,
+  "lat": -5.8989045,
+  "lon": -35.1959666,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "steak_house",
+    "name": "Espetinho do Bombado"
+  }
+},
+{
+  "type": "node",
+  "id": 7595583538,
+  "lat": -5.9289590,
+  "lon": -35.2698192,
+  "tags": {
+    "addr:city": "parnamirim",
+    "addr:postcode": "59140-971",
+    "addr:street": "Rua Irene fernandes de castro",
+    "addr:suburb": "vale do sol",
+    "amenity": "school",
+    "name": "Nucleo Educacional Semear",
+    "religion": "christian"
+  }
+},
+{
+  "type": "node",
+  "id": 7598614987,
+  "lat": -5.8907516,
+  "lon": -35.2071587,
+  "tags": {
+    "amenity": "fuel",
+    "name": "posto 30 de setembro Nova Parnamirim"
+  }
+},
+{
+  "type": "node",
+  "id": 7867631388,
+  "lat": -5.8741756,
+  "lon": -35.2124144,
+  "tags": {
+    "name": "Padaria e Conveniência Panorama",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 8072900817,
+  "lat": -5.8945652,
+  "lon": -35.2044332,
+  "tags": {
+    "name": "Manah",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 8088489960,
+  "lat": -5.8192712,
+  "lon": -35.2156970,
+  "tags": {
+    "addr:housenumber": "2002",
+    "addr:street": "Rua Sérgio Severo",
+    "amenity": "clinic",
+    "contact:whatsapp": "+55 84 98115 0732",
+    "healthcare": "clinic",
+    "name": "Clinica Promater",
+    "opening_hours": "Mo-Fr 07:00-18:00",
+    "phone": "+55 84 3026 0777; +55 84 3026 0778; +55 84 98115 0732",
+    "website": "https://www.promater.com/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8120774163,
+  "lat": -5.8513026,
+  "lon": -35.2070261,
+  "tags": {
+    "amenity": "school",
+    "name": "Facex Unidade 3"
+  }
+},
+{
+  "type": "node",
+  "id": 8120774408,
+  "lat": -5.8515319,
+  "lon": -35.2072124,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2024-12-08",
+    "name": "Facex Unidade 2"
+  }
+},
+{
+  "type": "node",
+  "id": 8120820782,
+  "lat": -5.8510850,
+  "lon": -35.2074850,
+  "tags": {
+    "amenity": "school",
+    "check_date": "2024-12-08",
+    "name": "Facex Unidade 1"
+  }
+},
+{
+  "type": "node",
+  "id": 8165149488,
+  "lat": -5.8544732,
+  "lon": -35.2020332,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Sabor Sertanejo"
+  }
+},
+{
+  "type": "node",
+  "id": 8165157330,
+  "lat": -5.8688689,
+  "lon": -35.1932007,
+  "tags": {
+    "amenity": "school",
+    "name": "Over Colégio e curso"
+  }
+},
+{
+  "type": "node",
+  "id": 8684669516,
+  "lat": -5.8772719,
+  "lon": -35.1783070,
+  "tags": {
+    "name": "Doce Portugal",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 8697439764,
+  "lat": -5.8176951,
+  "lon": -35.2119944,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "3413",
+    "addr:postcode": "59064-630",
+    "addr:street": "Avenida Prudente de Morais",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "Medicina_de_Família;Ginecologia;Obstetrícia;Pediatria;Cardiologia;Endocrinologia;Endocrinologia_pediátrica;Dermatologia;Reumatologia;Reumatologia_pediátrica;Pneumologia_Pediátrica_Hepatologia;Fisioterapia;Enfermagem;Nutrição.",
+    "name": "Integral Saúde"
+  }
+},
+{
+  "type": "node",
+  "id": 9122786162,
+  "lat": -5.9156814,
+  "lon": -35.2659813,
+  "tags": {
+    "addr:housenumber": "315",
+    "addr:street": "Rua Francisco Pereira Neves",
+    "amenity": "school",
+    "name": "Sistema Colégio e Curso",
+    "phone": "+55 84 3645 9601",
+    "website": "sistemacolegio.com"
+  }
+},
+{
+  "type": "node",
+  "id": 9397426350,
+  "lat": -5.8156151,
+  "lon": -35.2489065,
+  "tags": {
+    "name": "Padaria Belém Kalis",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 9523016747,
+  "lat": -5.8232084,
+  "lon": -35.2223840,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Jerônimo Câmara",
+    "addr:suburb": "Lagoa Nova",
+    "alt_name": "CEJA Professor Reginaldo Teófilo",
+    "amenity": "school",
+    "name": "Centro de Educação de Jovens e Adultos Professor Reginaldo Teófilo",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "node",
+  "id": 9543940843,
+  "lat": -5.8186152,
+  "lon": -35.2186371,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Jaguarari",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "school",
+    "name": "Escola Estadual Presidente Kennedy",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "node",
+  "id": 9582988567,
+  "lat": -5.8253530,
+  "lon": -35.2355488,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Pernambuco",
+    "addr:suburb": "Cidade da Esperança",
+    "alt_name": "UBS Esperança",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Esperança",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "node",
+  "id": 9592866598,
+  "lat": -5.8480899,
+  "lon": -35.2000270,
+  "tags": {
+    "name": "Panificadora Mello",
+    "opening_hours": "Mo-Sa 14:00-19:00",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 9822137480,
+  "lat": -5.8178000,
+  "lon": -35.2071991,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Articulare Ortopedia"
+  }
+},
+{
+  "type": "node",
+  "id": 9996976874,
+  "lat": -5.8297939,
+  "lon": -35.2032997,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Dobradinha do Lucas"
+  }
+},
+{
+  "type": "node",
+  "id": 10061925652,
+  "lat": -5.8220806,
+  "lon": -35.2164078,
+  "tags": {
+    "addr:street": "Rua São José",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Pérola Diagnóstico da mulher"
+  }
+},
+{
+  "type": "node",
+  "id": 10061936770,
+  "lat": -5.8538666,
+  "lon": -35.2008209,
+  "tags": {
+    "air_conditioning": "yes",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "biochemistry;blood_check;radiology",
+    "name": "DNA center",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10061938681,
+  "lat": -5.8221198,
+  "lon": -35.2164140,
+  "tags": {
+    "addr:street": "Rua São José",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clínica da mulher"
+  }
+},
+{
+  "type": "node",
+  "id": 10169294355,
+  "lat": -5.9219076,
+  "lon": -35.2102359,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pastel",
+    "name": "Sr. Pastel"
+  }
+},
+{
+  "type": "node",
+  "id": 10169294362,
+  "lat": -5.9226595,
+  "lon": -35.2098865,
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pastel;burger",
+    "name": "Pastelouco"
+  }
+},
+{
+  "type": "node",
+  "id": 10230535607,
+  "lat": -5.8141302,
+  "lon": -35.2084451,
+  "tags": {
+    "addr:housenumber": "3117",
+    "addr:street": "Avenida Antônio Basílio",
+    "amenity": "clinic",
+    "contact:whatsapp": "+55 84 98184-2318",
+    "email": "fraturas@bol.com.br",
+    "healthcare": "clinic",
+    "healthcare:speciality": "orthopaedics",
+    "mobile": "+55 84 98184-2318",
+    "name": "Clínica de Fraturas",
+    "phone": "+55 84 3211-3780",
+    "website": "www.clinicadefraturasnatal.com"
+  }
+},
+{
+  "type": "node",
+  "id": 10234470241,
+  "lat": -5.8175286,
+  "lon": -35.2083594,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Brasas"
+  }
+},
+{
+  "type": "node",
+  "id": 10234827180,
+  "lat": -5.8172261,
+  "lon": -35.2089208,
+  "tags": {
+    "addr:housenumber": "1913",
+    "addr:street": "Avenida Nascimento de Castro",
+    "amenity": "school",
+    "contact:website": "www.politecnicabr.com.br",
+    "name": "Politécnica"
+  }
+},
+{
+  "type": "node",
+  "id": 10300480285,
+  "lat": -5.8831422,
+  "lon": -35.1694062,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Oslo Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 10649057306,
+  "lat": -5.8202779,
+  "lon": -35.2108916,
+  "tags": {
+    "addr:housenumber": "2383",
+    "addr:postcode": "59056-100",
+    "addr:street": "Avenida Romualdo Galvão",
+    "amenity": "restaurant",
+    "name": "Zeh Cozinha",
+    "opening_hours": "Fr-Sa 11:30-22:00; Su 11:30-16:00; Mo-Tu,Th,We 15:00-13:00,14:00-18:00",
+    "phone": "+55 84 99992 0802",
+    "website": "https://www.instagram.com/zehcozinha/"
+  }
+},
+{
+  "type": "node",
+  "id": 10793781336,
+  "lat": -5.8663217,
+  "lon": -35.1852109,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2023-04-07",
+    "cuisine": "sushi",
+    "name": "emporio com sabor"
+  }
+},
+{
+  "type": "node",
+  "id": 10793781344,
+  "lat": -5.8685629,
+  "lon": -35.1867130,
+  "tags": {
+    "check_date": "2023-04-07",
+    "name": "Fran's bolos",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 10793781349,
+  "lat": -5.8672925,
+  "lon": -35.1854102,
+  "tags": {
+    "amenity": "restaurant",
+    "check_date": "2023-04-07",
+    "name": "cariri"
+  }
+},
+{
+  "type": "node",
+  "id": 10793781384,
+  "lat": -5.8660285,
+  "lon": -35.1855298,
+  "tags": {
+    "amenity": "clinic",
+    "check_date": "2023-04-07",
+    "healthcare": "clinic",
+    "name": "Pedro Cavalcanti"
+  }
+},
+{
+  "type": "node",
+  "id": 11195061072,
+  "lat": -5.8772351,
+  "lon": -35.2110883,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "1113",
+    "addr:postcode": "59151250",
+    "addr:street": "Avenida Abel Cabral",
+    "addr:suburb": "nova parnamirim",
+    "amenity": "restaurant",
+    "cuisine": "pizza;burger;pasta;dessert",
+    "diet:vegan": "yes",
+    "diet:vegetarian": "yes",
+    "name": "Curva do Vento - Abel Cabral",
+    "opening_hours": "Mo-Su 17:30-23:30",
+    "phone": "+5584996319984"
+  }
+},
+{
+  "type": "node",
+  "id": 11396888421,
+  "lat": -5.8788535,
+  "lon": -35.1755947,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:postcode": "59090-000",
+    "addr:street": "Avenida Engenheiro Roberto Freire",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "name": "Arretado Café Bar"
+  }
+},
+{
+  "type": "node",
+  "id": 11396888422,
+  "lat": -5.8789158,
+  "lon": -35.1755499,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:postcode": "59090-000",
+    "addr:street": "Avenida Engenheiro Roberto Freire",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 11396888423,
+  "lat": -5.8789675,
+  "lon": -35.1755142,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "4917",
+    "addr:postcode": "59090-000",
+    "addr:street": "Avenida Engenheiro Roberto Freire",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "name": "Maria Caju"
+  }
+},
+{
+  "type": "node",
+  "id": 11976217560,
+  "lat": -5.8400670,
+  "lon": -35.2222103,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1823",
+    "addr:postcode": "59065-780",
+    "addr:street": "Rua Padre Tiago Avico",
+    "addr:suburb": "Candelária",
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "name": "capital do camarao",
+    "opening_hours": "Mo-Su 08:00-22:00",
+    "phone": "+55 84 99445 7651"
+  }
+},
+{
+  "type": "node",
+  "id": 11976225002,
+  "lat": -5.8580157,
+  "lon": -35.2136889,
+  "tags": {
+    "addr:city": "Natal - RN",
+    "addr:housenumber": "1940",
+    "addr:postcode": "59066-180",
+    "addr:street": "Rua Pastor Manoel Leão",
+    "addr:suburb": "Candelária",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "rest food",
+    "opening_hours": "Mo-Fr 08:00-17:00",
+    "phone": "+55 84 98815 1913"
+  }
+},
+{
+  "type": "node",
+  "id": 11976310665,
+  "lat": -5.8404552,
+  "lon": -35.2172599,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "3507",
+    "addr:postcode": "59064-730",
+    "addr:street": "Rua Marechal Rondon",
+    "addr:suburb": "candelaria",
+    "amenity": "restaurant",
+    "cuisine": "ice_cream",
+    "name": "pleno acai",
+    "opening_hours": "15:30-22:00",
+    "phone": "+55 84 99945 4049"
+  }
+},
+{
+  "type": "node",
+  "id": 11976761733,
+  "lat": -5.8399363,
+  "lon": -35.2150033,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "3482",
+    "addr:postcode": "59065-200",
+    "addr:street": "Rua Frei Henrique Coimbra",
+    "addr:suburb": "Candelária",
+    "amenity": "restaurant",
+    "cuisine": "dessert;coffee_shop",
+    "name": "mr cupcake"
+  }
+},
+{
+  "type": "node",
+  "id": 11981143831,
+  "lat": -5.8188200,
+  "lon": -35.2627774,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1338",
+    "addr:street": "Avenida Presidente Ranieri Mazzili",
+    "addr:suburb": "Felipe camarão",
+    "amenity": "fuel",
+    "brand": "Vilela",
+    "fuel:cng": "yes",
+    "fuel:diesel": "yes",
+    "fuel:etanol_comum": "yes",
+    "fuel:gasoline": "yes",
+    "name": "Vilela Postos"
+  }
+},
+{
+  "type": "node",
+  "id": 11981162895,
+  "lat": -5.8205066,
+  "lon": -35.2521483,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Presidente Ranieri Mazzili",
+    "addr:suburb": "Felipe camarão",
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "fuel:diesel": "yes",
+    "fuel:etanol_comum": "yes",
+    "fuel:gasolina_comum": "yes",
+    "name": "Posto de Combustível Frei Damião",
+    "operator": "Petrobras"
+  }
+},
+{
+  "type": "node",
+  "id": 12032111909,
+  "lat": -5.8608397,
+  "lon": -35.2550890,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 12032111912,
+  "lat": -5.8609005,
+  "lon": -35.2569008,
+  "tags": {
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 12037476544,
+  "lat": -5.8618952,
+  "lon": -35.2585758,
+  "tags": {
+    "amenity": "restaurant"
+  }
+},
+{
+  "type": "node",
+  "id": 12366291735,
+  "lat": -5.8489401,
+  "lon": -35.2066083,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Prontoclinica dr. Paulo Gurgel"
+  }
+},
+{
+  "type": "node",
+  "id": 12421757688,
+  "lat": -5.8487365,
+  "lon": -35.2049318,
+  "tags": {
+    "addr:city": "Natal - RN",
+    "addr:street": "Av. Gov. José Varela 2878",
+    "addr:suburb": "Capim Macio",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "currency:XBT": "yes",
+    "payment:lightning": "yes",
+    "payment:lightning_contactless": "yes",
+    "payment:onchain": "no",
+    "survey:date": "2024-12-13"
+  }
+},
+{
+  "type": "node",
+  "id": 13082360801,
+  "lat": -5.8748146,
+  "lon": -35.2211080,
+  "tags": {
+    "addr:housenumber": "183",
+    "addr:postcode": "59150-510",
+    "addr:street": "Rua Maria Dolores da Costa",
+    "amenity": "clinic",
+    "contact:instagram": "singulareabilitacao",
+    "internet_access": "wlan",
+    "level": "0",
+    "name": "Singular Reabilitação",
+    "opening_hours": "Mo-Fr 07:30-18:00",
+    "phone": "+55 84 2226 2336"
+  }
+},
+{
+  "type": "node",
+  "id": 13208572137,
+  "lat": -5.8578821,
+  "lon": -35.1967647,
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "healthcare:speciality": "otolaryngology",
+    "name": "Clínica Pedro Cavalcanti"
+  }
+},
+{
+  "type": "node",
+  "id": 13226746637,
+  "lat": -5.8614454,
+  "lon": -35.2025984,
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1974",
+    "addr:postcode": "59082-090",
+    "addr:street": "Rua Valter Fernandes",
+    "addr:suburb": "Capim Macio",
+    "amenity": "restaurant",
+    "cuisine": "regional",
+    "name": "Moinho"
+  }
+},
+{
+  "type": "node",
+  "id": 13254814803,
+  "lat": -5.8672625,
+  "lon": -35.2238428,
+  "tags": {
+    "amenity": "school",
+    "education": "school"
+  }
+},
+{
+  "type": "node",
+  "id": 13311405202,
+  "lat": -5.8383090,
+  "lon": -35.2077010,
+  "tags": {
+    "addr:housenumber": "1215",
+    "addr:postcode": "59077000",
+    "addr:street": "Rua Coronel João Medeiros",
+    "amenity": "school",
+    "name": "CEI Mirassol 1",
+    "opening_hours": "Su-Th 06:30-18:30; Fr 08:00-12:00",
+    "phone": "30895620",
+    "website": "https://estudecei.com.br"
+  }
+},
+{
+  "type": "node",
+  "id": 13311405301,
+  "lat": -5.8786711,
+  "lon": -35.2165393,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "260",
+    "addr:postcode": "59152600",
+    "addr:street": "Avenida Maria Lacerda Montenegro",
+    "addr:suburb": "Nova Parnamirim",
+    "amenity": "school",
+    "email": "contato@estudecei.com.br",
+    "name": "CEI Zona Sul",
+    "opening_hours": "Su-Th 07:00-18:00; Fr 08:00-12:00",
+    "phone": "+55 84 3208 8470; +55 83 98185 2013",
+    "website": "http://estudecei.com"
+  }
+},
+{
+  "type": "node",
+  "id": 13311413401,
+  "lat": -5.8395739,
+  "lon": -35.2080000,
+  "tags": {
+    "addr:housenumber": "1976",
+    "addr:postcode": "59078010",
+    "addr:street": "Rua Joaquim Alves",
+    "amenity": "school",
+    "name": "CEI Mirassol 2",
+    "opening_hours": "Su-Th 06:30-18:30; Fr 08:00-12:00",
+    "phone": "32345933",
+    "website": "https://estudecei.com.br"
+  }
+},
+{
+  "type": "node",
+  "id": 13440699601,
+  "lat": -5.8863539,
+  "lon": -35.1690644,
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Recanto do Guaraná"
+  }
+},
+{
+  "type": "node",
+  "id": 14284817426,
+  "lat": -5.9048578,
+  "lon": -35.2693080,
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "129",
+    "addr:postcode": "59147-540",
+    "addr:street": "Avenida Paulo Alfonso",
+    "addr:suburb": "Vida Nova",
+    "air_conditioning": "no",
+    "amenity": "restaurant",
+    "cuisine": "pizza;burger;regional;sandwich;chicken;breakfast;pasta;hot_dog;pancake;brazilian;dessert;diner",
+    "delivery": "yes",
+    "indoor_seating": "yes",
+    "name": "Lancheria da Penha",
+    "opening_hours": "Tu-Su 18:00-23:00",
+    "outdoor_seating": "yes",
+    "payment:cash": "yes",
+    "payment:contactless": "yes",
+    "payment:credit_cards": "yes",
+    "payment:pix": "yes",
+    "phone": "+5584991871729",
+    "takeaway": "yes",
+    "toilets": "yes",
+    "website": "https://imginn.com/lancheria_da_penha",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 14413756202,
+  "lat": -5.8303516,
+  "lon": -35.2329971,
+  "tags": {
+    "addr:street": "Rua Manoel de Castro",
+    "amenity": "fuel",
+    "name": "Posto Ale, Cidade da Esperança"
+  }
+},
+{
+  "type": "way",
+  "id": 41113563,
+  "center": {
+    "lat": -5.8332644,
+    "lon": -35.2037433
+  },
+  "tags": {
+    "alt_name": "RU",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restaurante Universitário",
+    "ufrn:codigo_unidade": "11.37"
+  }
+},
+{
+  "type": "way",
+  "id": 41165784,
+  "center": {
+    "lat": -5.8561997,
+    "lon": -35.2408123
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Rio Paranapanema",
+    "addr:suburb": "Pitimbú",
+    "alt_name": "EEPAPM",
+    "amenity": "school",
+    "name": "Escola Estadual Professor Antônio Pinto de Medeiros",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 41165787,
+  "center": {
+    "lat": -5.8537712,
+    "lon": -35.2461712
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Serra da Jurema",
+    "addr:suburb": "Pitimbú",
+    "amenity": "school",
+    "name": "Escola Municipal Oto de Brito Guerra",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 45978776,
+  "center": {
+    "lat": -5.8412293,
+    "lon": -35.2096882
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Centro Médico Unimed"
+  }
+},
+{
+  "type": "way",
+  "id": 45978799,
+  "center": {
+    "lat": -5.8352187,
+    "lon": -35.2108997
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "university",
+    "healthcare": "clinic",
+    "name": "DAS"
+  }
+},
+{
+  "type": "way",
+  "id": 55691780,
+  "center": {
+    "lat": -5.8330706,
+    "lon": -35.2117700
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Premium Concursos"
+  }
+},
+{
+  "type": "way",
+  "id": 93197757,
+  "center": {
+    "lat": -5.8570053,
+    "lon": -35.2120106
+  },
+  "tags": {
+    "addr:city": "Natal - RN",
+    "addr:housenumber": "1021",
+    "addr:postcode": "59080-560",
+    "addr:street": "Alameda das Acácias",
+    "addr:suburb": "Neópolis",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hapvida Zona Sul",
+    "phone": "+55 84 4002 3633",
+    "website": "https://hapvida.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 93197775,
+  "center": {
+    "lat": -5.8578531,
+    "lon": -35.2123699
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "brand:wikipedia": "pt:Petrobras Distribuidora",
+    "compressed_air": "yes",
+    "name": "BR"
+  }
+},
+{
+  "type": "way",
+  "id": 93211282,
+  "center": {
+    "lat": -5.8390522,
+    "lon": -35.2179597
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Bento Gonçalves",
+    "addr:suburb": "Candelária",
+    "alt_name": "EEGWG",
+    "amenity": "school",
+    "name": "Escola Estadual Governador Walfredo Gurgel",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 93211358,
+  "center": {
+    "lat": -5.8229054,
+    "lon": -35.2300278
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1022",
+    "addr:postcode": "59060-400",
+    "addr:street": "Avenida Capitão Mor Gouveia",
+    "amenity": "fuel",
+    "building": "yes",
+    "name": "Posto Senador",
+    "operator": "Shell",
+    "phone": "+55 84 3234-7387"
+  }
+},
+{
+  "type": "way",
+  "id": 93676634,
+  "center": {
+    "lat": -5.8458750,
+    "lon": -35.2166737
+  },
+  "tags": {
+    "amenity": "fuel",
+    "source": "Survey"
+  }
+},
+{
+  "type": "way",
+  "id": 93676637,
+  "center": {
+    "lat": -5.8237971,
+    "lon": -35.2139054
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Lima e Silva",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "school",
+    "name": "Escola Estadual Desembargador Regulo Tinoco",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none",
+    "source": "Survey"
+  }
+},
+{
+  "type": "way",
+  "id": 95796414,
+  "center": {
+    "lat": -5.8216720,
+    "lon": -35.2158026
+  },
+  "tags": {
+    "addr:housenumber": "2185",
+    "addr:street": "Rua São José",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "fertility",
+    "name": "Clínica Fertile"
+  }
+},
+{
+  "type": "way",
+  "id": 96196817,
+  "center": {
+    "lat": -5.8899623,
+    "lon": -35.2659512
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 96816422,
+  "center": {
+    "lat": -5.8172864,
+    "lon": -35.2242583
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrobrás",
+    "building": "yes",
+    "name": "Posto Potiguares"
+  }
+},
+{
+  "type": "way",
+  "id": 112394691,
+  "center": {
+    "lat": -5.8259496,
+    "lon": -35.2414975
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 112395951,
+  "center": {
+    "lat": -5.8353435,
+    "lon": -35.2066363
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 129549476,
+  "center": {
+    "lat": -5.8833141,
+    "lon": -35.1826177
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "italian"
+  }
+},
+{
+  "type": "way",
+  "id": 129549902,
+  "center": {
+    "lat": -5.8422902,
+    "lon": -35.2208034
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 129549909,
+  "center": {
+    "lat": -5.8641001,
+    "lon": -35.2163460
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 129727274,
+  "center": {
+    "lat": -5.8629223,
+    "lon": -35.1900945
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 129727787,
+  "center": {
+    "lat": -5.8169379,
+    "lon": -35.2115362
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 130016998,
+  "center": {
+    "lat": -5.8209483,
+    "lon": -35.2047167
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Ale",
+    "brand:wikidata": "Q9600717",
+    "name": "Posto Ale"
+  }
+},
+{
+  "type": "way",
+  "id": 171728287,
+  "center": {
+    "lat": -5.8906383,
+    "lon": -35.2480423
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 181139716,
+  "center": {
+    "lat": -5.8106688,
+    "lon": -35.2316674
+  },
+  "tags": {
+    "addr:street": "Rua Coronel Ajax de Ribamar Dantas",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "internet_access": "no",
+    "name": "Bar do Cobra Choca",
+    "opening_hours": "11:00-15:00"
+  }
+},
+{
+  "type": "way",
+  "id": 201578068,
+  "center": {
+    "lat": -5.8744539,
+    "lon": -35.2167973
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "fuel:alcohol": "yes",
+    "name": "Posto Dudu II",
+    "payment:cash": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 275387217,
+  "center": {
+    "lat": -5.8236804,
+    "lon": -35.2161407
+  },
+  "tags": {
+    "addr:housenumber": "1979",
+    "addr:postcode": "59054-630",
+    "addr:street": "Rua São José",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "hospital",
+    "email": "promater@promater.com",
+    "emergency": "yes",
+    "fax": "+55 84 3204 0945",
+    "healthcare": "hospital",
+    "healthcare:speciality": "maternity",
+    "name": "Hospital e Maternidade Promater",
+    "phone": "+55 84 3204 0800",
+    "website": "https://www.promater.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 285778168,
+  "center": {
+    "lat": -5.8764655,
+    "lon": -35.2236558
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "ALE",
+    "name": "Posto Interlagos",
+    "operator": "ALE"
+  }
+},
+{
+  "type": "way",
+  "id": 303235066,
+  "center": {
+    "lat": -5.8829516,
+    "lon": -35.1812377
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "brand:wikipedia": "en:Royal Dutch Shell",
+    "name": "Shell"
+  }
+},
+{
+  "type": "way",
+  "id": 303400308,
+  "center": {
+    "lat": -5.8861675,
+    "lon": -35.1681256
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "contact:phone": "+55 84 22260086",
+    "source": "http://fieldpapers.org/snapshot.php?id=kbs7gtdh"
+  }
+},
+{
+  "type": "way",
+  "id": 334778090,
+  "center": {
+    "lat": -5.8577791,
+    "lon": -35.2071830
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Paraná",
+    "addr:suburb": "Neópolis",
+    "amenity": "school",
+    "name": "Escola Estadual Doutor Maia Neto",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "government",
+    "operator:wikidata": "Q10290785",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 401419155,
+  "center": {
+    "lat": -5.8105720,
+    "lon": -35.2045690
+  },
+  "tags": {
+    "amenity": "fuel",
+    "landuse": "retail"
+  }
+},
+{
+  "type": "way",
+  "id": 454044794,
+  "center": {
+    "lat": -5.8254487,
+    "lon": -35.2205402
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Carne Assada do Toinho"
+  }
+},
+{
+  "type": "way",
+  "id": 460754023,
+  "center": {
+    "lat": -5.8789980,
+    "lon": -35.2074200
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2024-12-30",
+    "name": "Overdose"
+  }
+},
+{
+  "type": "way",
+  "id": 464910289,
+  "center": {
+    "lat": -5.8634884,
+    "lon": -35.2123750
+  },
+  "tags": {
+    "amenity": "fuel",
+    "fuel:biodiesel": "yes",
+    "fuel:ethanol": "yes",
+    "fuel:octane_80": "yes",
+    "name": "Posto Monte Belo"
+  }
+},
+{
+  "type": "way",
+  "id": 475635387,
+  "center": {
+    "lat": -5.8661824,
+    "lon": -35.2064270
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida São Miguel dos Caribés",
+    "addr:suburb": "Neópolis",
+    "amenity": "school",
+    "name": "Escola Estadual Lourdes Guilherme",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "government",
+    "operator:wikidata": "Q10290785",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 475635389,
+  "center": {
+    "lat": -5.8664834,
+    "lon": -35.2050584
+  },
+  "tags": {
+    "building": "yes",
+    "name": "San Valle",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 475917860,
+  "center": {
+    "lat": -5.8642621,
+    "lon": -35.2091338
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Village Pizzaria"
+  }
+},
+{
+  "type": "way",
+  "id": 475917862,
+  "center": {
+    "lat": -5.8647505,
+    "lon": -35.2086948
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Panificadora Pão Kente",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 476114068,
+  "center": {
+    "lat": -5.8709301,
+    "lon": -35.2071657
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Ação"
+  }
+},
+{
+  "type": "way",
+  "id": 476125746,
+  "center": {
+    "lat": -5.8649635,
+    "lon": -35.2048471
+  },
+  "tags": {
+    "amenity": "fuel",
+    "building": "roof",
+    "layer": "1",
+    "name": "Ypiranga"
+  }
+},
+{
+  "type": "way",
+  "id": 476125748,
+  "center": {
+    "lat": -5.8633330,
+    "lon": -35.2051487
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Natal Pizzaria & Ristorante"
+  }
+},
+{
+  "type": "way",
+  "id": 476125749,
+  "center": {
+    "lat": -5.8625412,
+    "lon": -35.2054547
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "name": "BR",
+    "operator": "Petrobrás"
+  }
+},
+{
+  "type": "way",
+  "id": 476141546,
+  "center": {
+    "lat": -5.8704747,
+    "lon": -35.1998233
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida das Alagoas",
+    "addr:suburb": "Neópolis",
+    "amenity": "school",
+    "name": "Escola Estadual Stela Wanderley",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "government",
+    "operator:wikidata": "Q10290785",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 476296588,
+  "center": {
+    "lat": -5.8564131,
+    "lon": -35.2055176
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2024-12-08",
+    "name": "Colégio Master"
+  }
+},
+{
+  "type": "way",
+  "id": 476667961,
+  "center": {
+    "lat": -5.8828975,
+    "lon": -35.2036461
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Estrela"
+  }
+},
+{
+  "type": "way",
+  "id": 476687154,
+  "center": {
+    "lat": -5.8735538,
+    "lon": -35.2317365
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Instituto Brasil - Unidade II"
+  }
+},
+{
+  "type": "way",
+  "id": 477921122,
+  "center": {
+    "lat": -5.8739694,
+    "lon": -35.2181993
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 479613535,
+  "center": {
+    "lat": -5.8500237,
+    "lon": -35.2252389
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "barbecue",
+    "name": "Carne Assada do Éneas"
+  }
+},
+{
+  "type": "way",
+  "id": 479702582,
+  "center": {
+    "lat": -5.8789185,
+    "lon": -35.2016368
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "name": "Posto BR Petrobrás"
+  }
+},
+{
+  "type": "way",
+  "id": 479706011,
+  "center": {
+    "lat": -5.8626566,
+    "lon": -35.2129898
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "disused:name": "Restaurante do Makro"
+  }
+},
+{
+  "type": "way",
+  "id": 479713108,
+  "center": {
+    "lat": -5.8532393,
+    "lon": -35.2256735
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Marie Jost"
+  }
+},
+{
+  "type": "way",
+  "id": 480405245,
+  "center": {
+    "lat": -5.8578758,
+    "lon": -35.2105284
+  },
+  "tags": {
+    "building": "yes",
+    "email": "gcasadopao@yahoo.com.br",
+    "name": "Casa do Pão",
+    "phone": "+55 84 3217 7963",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 480620960,
+  "center": {
+    "lat": -5.8517651,
+    "lon": -35.2044914
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Petrobras",
+    "compressed_air": "yes",
+    "landuse": "commercial",
+    "name": "Posto Amigo",
+    "opening_hours": "Mo-Su 07:00-23:00"
+  }
+},
+{
+  "type": "way",
+  "id": 480729163,
+  "center": {
+    "lat": -5.8737934,
+    "lon": -35.2032710
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Sabor de Pão",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 480730612,
+  "center": {
+    "lat": -5.8773829,
+    "lon": -35.2015667
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 480865678,
+  "center": {
+    "lat": -5.8747676,
+    "lon": -35.1827641
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Executivo"
+  }
+},
+{
+  "type": "way",
+  "id": 481197385,
+  "center": {
+    "lat": -5.8786638,
+    "lon": -35.2170689
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 482073534,
+  "center": {
+    "lat": -5.8529233,
+    "lon": -35.2114294
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "Novo Horizonte"
+  }
+},
+{
+  "type": "way",
+  "id": 482114265,
+  "center": {
+    "lat": -5.8901893,
+    "lon": -35.1803704
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Cirne Postos"
+  }
+},
+{
+  "type": "way",
+  "id": 482114271,
+  "center": {
+    "lat": -5.8835305,
+    "lon": -35.1822740
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "italian",
+    "name": "Piazzale"
+  }
+},
+{
+  "type": "way",
+  "id": 482115646,
+  "center": {
+    "lat": -5.8691233,
+    "lon": -35.1811805
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "seafood",
+    "name": "Camarões Potiguar"
+  }
+},
+{
+  "type": "way",
+  "id": 482115841,
+  "center": {
+    "lat": -5.8810476,
+    "lon": -35.1752679
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Cipó Brasil"
+  }
+},
+{
+  "type": "way",
+  "id": 482840279,
+  "center": {
+    "lat": -5.8692171,
+    "lon": -35.2070002
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Governador Valadares",
+    "addr:suburb": "Neópolis",
+    "amenity": "school",
+    "name": "Escola Estadual Berilo Wanderley",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 483478620,
+  "center": {
+    "lat": -5.8239762,
+    "lon": -35.2224202
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Jerônimo Câmara",
+    "addr:suburb": "Lagoa Nova",
+    "alt_name": "CAIC Lagoa Nova",
+    "amenity": "school",
+    "name": "Centro de Atenção Integral a Criança e ao Adolescente Lagoa Nova",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 483560704,
+  "center": {
+    "lat": -5.8220341,
+    "lon": -35.2088090
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 483561431,
+  "center": {
+    "lat": -5.8204850,
+    "lon": -35.2117687
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 483561432,
+  "center": {
+    "lat": -5.8199263,
+    "lon": -35.2123684
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mangai"
+  }
+},
+{
+  "type": "way",
+  "id": 483656005,
+  "center": {
+    "lat": -5.8714676,
+    "lon": -35.2086377
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "Gostoso Sabor",
+    "phone": "+558432170949",
+    "website": "https://gostososabornatal.com"
+  }
+},
+{
+  "type": "way",
+  "id": 484146449,
+  "center": {
+    "lat": -5.8929689,
+    "lon": -35.1991054
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:postcode": "59151-903",
+    "addr:street": "Avenida Ayrton Senna",
+    "addr:suburb": "Nova Parnamirim",
+    "amenity": "school",
+    "name": "Salesiano Dom Bosco"
+  }
+},
+{
+  "type": "way",
+  "id": 484147444,
+  "center": {
+    "lat": -5.8922723,
+    "lon": -35.1969972
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Contemporâneo Cidade Verde"
+  }
+},
+{
+  "type": "way",
+  "id": 485182056,
+  "center": {
+    "lat": -5.8223943,
+    "lon": -35.2026055
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Xavier da Silveira",
+    "addr:suburb": "Nova Descoberta",
+    "amenity": "school",
+    "name": "Escola Estadual Castro Alves",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 485556105,
+  "center": {
+    "lat": -5.8822575,
+    "lon": -35.2497623
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 485583377,
+  "center": {
+    "lat": -5.8933620,
+    "lon": -35.2348001
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 489869432,
+  "center": {
+    "lat": -5.8414356,
+    "lon": -35.2133644
+  },
+  "tags": {
+    "amenity": "hospital",
+    "building": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Brasileiro da Visão",
+    "phone": "+55 84 3206-1221",
+    "website": "https://www.hospitalbrasileirodavisao.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 491117481,
+  "center": {
+    "lat": -5.9219145,
+    "lon": -35.2098663
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 498915073,
+  "center": {
+    "lat": -5.8469407,
+    "lon": -35.2000076
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "INFLUX"
+  }
+},
+{
+  "type": "way",
+  "id": 503381247,
+  "center": {
+    "lat": -5.8591582,
+    "lon": -35.1951081
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Shell",
+    "brand:wikidata": "Q110716465",
+    "brand:wikipedia": "en:Royal Dutch Shell",
+    "name": "Shell",
+    "operator": "Shell"
+  }
+},
+{
+  "type": "way",
+  "id": 503398824,
+  "center": {
+    "lat": -5.8559031,
+    "lon": -35.1991501
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Famiglia Reis Magos"
+  }
+},
+{
+  "type": "way",
+  "id": 503403674,
+  "center": {
+    "lat": -5.8708940,
+    "lon": -35.1819687
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "8952",
+    "addr:street": "Avenida Praia de Ponta Negra",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "Farofa D'Água",
+    "opening_hours": "Mo-Fr 11:30-23:00",
+    "phone": "+55 84 3219-0851",
+    "website": "http://www.farofadagua.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 503403677,
+  "center": {
+    "lat": -5.8699658,
+    "lon": -35.1820795
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Fogo & Chama Express",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 503403680,
+  "center": {
+    "lat": -5.8725753,
+    "lon": -35.1805419
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "Camarões"
+  }
+},
+{
+  "type": "way",
+  "id": 503403943,
+  "center": {
+    "lat": -5.8818895,
+    "lon": -35.1777347
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "396",
+    "addr:street": "Rua Doutor Manuel Augusto Bezerra de Araújo",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Curva do Vento"
+  }
+},
+{
+  "type": "way",
+  "id": 503407409,
+  "center": {
+    "lat": -5.8963212,
+    "lon": -35.1975039
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 506096503,
+  "center": {
+    "lat": -5.9135325,
+    "lon": -35.2716736
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Rua Doutor Sadi Mendes",
+    "addr:suburb": "Santos Reis",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Hospital Regional Doutor Deoclécio Marques de Lucena",
+    "opening_hours": "24/7",
+    "phone": "+55 84 3644 6491",
+    "short_name": "Dioclecio"
+  }
+},
+{
+  "type": "way",
+  "id": 511027431,
+  "center": {
+    "lat": -5.8171447,
+    "lon": -35.2112844
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "disused": "yes",
+    "disused:name": "Clínica Pediatrica UNIMED",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 516397599,
+  "center": {
+    "lat": -5.8290587,
+    "lon": -35.2162399
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Centro Estadual de Educação Especial"
+  }
+},
+{
+  "type": "way",
+  "id": 516397606,
+  "center": {
+    "lat": -5.8314217,
+    "lon": -35.2124128
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 516858254,
+  "center": {
+    "lat": -5.9197479,
+    "lon": -35.2160888
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto 13 de Maio"
+  }
+},
+{
+  "type": "way",
+  "id": 516858256,
+  "center": {
+    "lat": -5.9188994,
+    "lon": -35.2209372
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 517274550,
+  "center": {
+    "lat": -5.8551013,
+    "lon": -35.2004142
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Sal e Brasa Churrascaria",
+    "opening_hours": "Mo-Su 11:00-22:00",
+    "source": "survey (video)"
+  }
+},
+{
+  "type": "way",
+  "id": 517300153,
+  "center": {
+    "lat": -5.8975055,
+    "lon": -35.2039166
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Maria Francinete G. Maia"
+  }
+},
+{
+  "type": "way",
+  "id": 517300154,
+  "center": {
+    "lat": -5.8979301,
+    "lon": -35.2042612
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Centro Infantil Prof. Lúcia Maria dos Santos"
+  }
+},
+{
+  "type": "way",
+  "id": 517300156,
+  "center": {
+    "lat": -5.8981802,
+    "lon": -35.2044805
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde"
+  }
+},
+{
+  "type": "way",
+  "id": 517949320,
+  "center": {
+    "lat": -5.8183897,
+    "lon": -35.2059517
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Pirandelo´s"
+  }
+},
+{
+  "type": "way",
+  "id": 518694243,
+  "center": {
+    "lat": -5.8222040,
+    "lon": -35.2205129
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Villine Pizzas"
+  }
+},
+{
+  "type": "way",
+  "id": 518694414,
+  "center": {
+    "lat": -5.8249807,
+    "lon": -35.2171003
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Bidoca"
+  }
+},
+{
+  "type": "way",
+  "id": 519091241,
+  "center": {
+    "lat": -5.8661659,
+    "lon": -35.1817379
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Guinza"
+  }
+},
+{
+  "type": "way",
+  "id": 519091242,
+  "center": {
+    "lat": -5.8661472,
+    "lon": -35.1830910
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "2",
+    "addr:postcode": "59080-230",
+    "addr:street": "Rua Pedro Fonseca Filho",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "building": "yes",
+    "email": "rest_confrariadobode@hotmail.com",
+    "name": "Confraria do Bode",
+    "opening_hours": "Mo-Su 11:00-23:00",
+    "phone": "+55 84 2010-7036"
+  }
+},
+{
+  "type": "way",
+  "id": 526895895,
+  "center": {
+    "lat": -5.8241426,
+    "lon": -35.2069123
+  },
+  "tags": {
+    "addr:city": "Natal - RN",
+    "addr:housenumber": "235",
+    "addr:postcode": "59075-050",
+    "addr:street": "Rua Coronel Auris Coelho",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "hospital",
+    "building": "yes",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Hospital do Coração",
+    "phone": "+55 84 4009 2000",
+    "website": "https://hospitaldocoracao.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 526896850,
+  "center": {
+    "lat": -5.8220696,
+    "lon": -35.2019509
+  },
+  "tags": {
+    "alt_name": "Picanha do Quebra Osso",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "steak_house",
+    "name": "A Picanha"
+  }
+},
+{
+  "type": "way",
+  "id": 526896852,
+  "center": {
+    "lat": -5.8217843,
+    "lon": -35.2018078
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1047",
+    "addr:street": "Avenida Xavier da Silveira",
+    "addr:suburb": "Nova Descoberta",
+    "amenity": "restaurant",
+    "building": "yes",
+    "disused:name": "Lula Restaurante"
+  }
+},
+{
+  "type": "way",
+  "id": 526896853,
+  "center": {
+    "lat": -5.8220962,
+    "lon": -35.2008816
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1036",
+    "addr:street": "Rua Nélio Tavares",
+    "addr:suburb": "Nova Descoberta",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza;crepe",
+    "name": "Fratelli",
+    "phone": "+558432319223"
+  }
+},
+{
+  "type": "way",
+  "id": 526897371,
+  "center": {
+    "lat": -5.8141074,
+    "lon": -35.2007048
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:suburb": "Lagoa Seca",
+    "amenity": "school",
+    "name": "Balãozinho Mágico",
+    "name:pt": "Balãozinho Mágico",
+    "phone": "+55 84 3222-2991"
+  }
+},
+{
+  "type": "way",
+  "id": 527977323,
+  "center": {
+    "lat": -5.8520733,
+    "lon": -35.2028875
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "compressed_air": "yes",
+    "landuse": "commercial",
+    "name": "Posto 1002",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "way",
+  "id": 529465857,
+  "center": {
+    "lat": -5.8749698,
+    "lon": -35.1802007
+  },
+  "tags": {
+    "addr:housenumber": "9068",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "mexican",
+    "name": "Guac Mex y Co.",
+    "opening_hours": "18:30-23:30",
+    "phone": "+55 84 3219 3646",
+    "source": "survey; Facebook page do estabelecimento",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 531561766,
+  "center": {
+    "lat": -5.8320147,
+    "lon": -35.2178554
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 535215594,
+  "center": {
+    "lat": -5.8494969,
+    "lon": -35.2005798
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "O Sandwich"
+  }
+},
+{
+  "type": "way",
+  "id": 535215595,
+  "center": {
+    "lat": -5.8501094,
+    "lon": -35.1996566
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Camarão do Tuca"
+  }
+},
+{
+  "type": "way",
+  "id": 539052951,
+  "center": {
+    "lat": -5.9196926,
+    "lon": -35.2606769
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "7",
+    "addr:postcode": "59140-290",
+    "addr:street": "Avenida Edgar Dantas",
+    "addr:suburb": "Centro",
+    "amenity": "school",
+    "check_date": "2025-10-29",
+    "name": "Escola Estadual Presidente Roosevelt"
+  }
+},
+{
+  "type": "way",
+  "id": 540184517,
+  "center": {
+    "lat": -5.8464538,
+    "lon": -35.2130923
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "CAP Hipócrates"
+  }
+},
+{
+  "type": "way",
+  "id": 541951755,
+  "center": {
+    "lat": -5.8645669,
+    "lon": -35.2093497
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restaurante Soteropolitano"
+  }
+},
+{
+  "type": "way",
+  "id": 541954902,
+  "center": {
+    "lat": -5.8861326,
+    "lon": -35.2001049
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Ayrton Senna",
+    "addr:suburb": "Nova Parnamirim",
+    "amenity": "fuel",
+    "brand": "Ale",
+    "brand:wikidata": "Q9600717",
+    "landuse": "commercial",
+    "name": "Posto Ale"
+  }
+},
+{
+  "type": "way",
+  "id": 542457781,
+  "center": {
+    "lat": -5.8669856,
+    "lon": -35.2032927
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "O Chambaril"
+  }
+},
+{
+  "type": "way",
+  "id": 542482280,
+  "center": {
+    "lat": -5.8685950,
+    "lon": -35.1827394
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "8884",
+    "addr:postcode": "59094-100",
+    "addr:street": "Av. Praia de Ponta Negra",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "italian",
+    "name": "Gustto Praia",
+    "opening_hours": "Mo-Th 17:00-22:00; Fr 17:00-23:00; Sa 11:30-23:00; Su 11:30-22:00",
+    "phone": "+55 84 3027 2525",
+    "reservation": "yes",
+    "website": "https://www.instagram.com/gusttopraia"
+  }
+},
+{
+  "type": "way",
+  "id": 542482281,
+  "center": {
+    "lat": -5.8681688,
+    "lon": -35.1829986
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Gimioni"
+  }
+},
+{
+  "type": "way",
+  "id": 542482282,
+  "center": {
+    "lat": -5.8679889,
+    "lon": -35.1829600
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "check_date": "2023-04-08",
+    "name": "Casa de Taipa"
+  }
+},
+{
+  "type": "way",
+  "id": 543383380,
+  "center": {
+    "lat": -5.8818523,
+    "lon": -35.2334428
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 543383381,
+  "center": {
+    "lat": -5.8819764,
+    "lon": -35.2336915
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 543760448,
+  "center": {
+    "lat": -5.8373781,
+    "lon": -35.2119735
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 543761078,
+  "center": {
+    "lat": -5.8399230,
+    "lon": -35.2165492
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "disused:name": "Pizzaria Sabor Paulistano",
+    "name": "Suricato Pizzaria",
+    "phone": "+558420302023",
+    "website": "https://deliveryapp.neemo.com.br/franquia/722"
+  }
+},
+{
+  "type": "way",
+  "id": 545673419,
+  "center": {
+    "lat": -5.8652824,
+    "lon": -35.2066419
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Frango Crocante",
+    "takeaway": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 546798943,
+  "center": {
+    "lat": -5.8567991,
+    "lon": -35.2058849
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "barbecue",
+    "name": "Devore Sorveteria e Lanches"
+  }
+},
+{
+  "type": "way",
+  "id": 546798944,
+  "center": {
+    "lat": -5.8571171,
+    "lon": -35.2058818
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "barbecue",
+    "name": "Ponto do Frango"
+  }
+},
+{
+  "type": "way",
+  "id": 546798945,
+  "center": {
+    "lat": -5.8573025,
+    "lon": -35.2055822
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Recanto do Paraíba",
+    "opening_hours": "Tu-Su 11:00-15:00"
+  }
+},
+{
+  "type": "way",
+  "id": 546798948,
+  "center": {
+    "lat": -5.8580970,
+    "lon": -35.2058451
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "barbecue",
+    "disused:amenity": "tyres",
+    "name": "O Costelão Fogo de Chão"
+  }
+},
+{
+  "type": "way",
+  "id": 546798952,
+  "center": {
+    "lat": -5.8602717,
+    "lon": -35.2058351
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Bom Ki Só"
+  }
+},
+{
+  "type": "way",
+  "id": 547161546,
+  "center": {
+    "lat": -5.8245749,
+    "lon": -35.2355745
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 548656136,
+  "center": {
+    "lat": -5.9264820,
+    "lon": -35.2604112
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "455",
+    "addr:street": "Rua Manoel costa",
+    "addr:suburb": "Boa Esperança",
+    "amenity": "school",
+    "description": "Escola de ensino Fundamental e EJA",
+    "name": "Escola Estadual Maria Cristina"
+  }
+},
+{
+  "type": "way",
+  "id": 548656967,
+  "center": {
+    "lat": -5.9235347,
+    "lon": -35.2598064
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Estadual Eliah Maia do Rego"
+  }
+},
+{
+  "type": "way",
+  "id": 549627177,
+  "center": {
+    "lat": -5.9240461,
+    "lon": -35.2654975
+  },
+  "tags": {
+    "addr:street": "Avenida Castor Vieira Régis",
+    "amenity": "school",
+    "name": "Escola Municipal Ivanira de Vasconcelos"
+  }
+},
+{
+  "type": "way",
+  "id": 549683098,
+  "center": {
+    "lat": -5.8807869,
+    "lon": -35.2504109
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Aeroporto de Pelotas",
+    "addr:suburb": "Parque industrial",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "healthcare:speciality": "community;paediatrics;gynaecology;dentistry",
+    "name": "UBS - Unidade básica de saúde - Parque industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 549683099,
+  "center": {
+    "lat": -5.8803086,
+    "lon": -35.2502683
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Aeroporto de Pelotas",
+    "addr:suburb": "Parque industrial",
+    "amenity": "school",
+    "name": "Escola Municipal Manoel Machado"
+  }
+},
+{
+  "type": "way",
+  "id": 553309589,
+  "center": {
+    "lat": -5.8725278,
+    "lon": -35.2088210
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Pirangi Lanches"
+  }
+},
+{
+  "type": "way",
+  "id": 553309593,
+  "center": {
+    "lat": -5.8773500,
+    "lon": -35.2102658
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "psychiatry",
+    "name": "Resile"
+  }
+},
+{
+  "type": "way",
+  "id": 553309597,
+  "center": {
+    "lat": -5.8789740,
+    "lon": -35.2085905
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Panzzone",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 554525714,
+  "center": {
+    "lat": -5.8705573,
+    "lon": -35.1992083
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Ki-Pão Premium",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 554865848,
+  "center": {
+    "lat": -5.8956094,
+    "lon": -35.1953514
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Extensivo"
+  }
+},
+{
+  "type": "way",
+  "id": 554865849,
+  "center": {
+    "lat": -5.8921256,
+    "lon": -35.1925387
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "PH3"
+  }
+},
+{
+  "type": "way",
+  "id": 554913363,
+  "center": {
+    "lat": -5.8938717,
+    "lon": -35.1976327
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Salesiano - Quadras Poliesportivas"
+  }
+},
+{
+  "type": "way",
+  "id": 555223870,
+  "center": {
+    "lat": -5.8883379,
+    "lon": -35.1996698
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Ki-Pão",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 555223880,
+  "center": {
+    "lat": -5.8890079,
+    "lon": -35.1995914
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "brand:wikipedia": "pt:Petrobras Distribuidora",
+    "name": "BR",
+    "operator": "Petrobrás"
+  }
+},
+{
+  "type": "way",
+  "id": 558262271,
+  "center": {
+    "lat": -5.8276955,
+    "lon": -35.2064441
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Contemporâneo"
+  }
+},
+{
+  "type": "way",
+  "id": 558262272,
+  "center": {
+    "lat": -5.8283023,
+    "lon": -35.2063181
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 559082854,
+  "center": {
+    "lat": -5.8494405,
+    "lon": -35.2049288
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "disused:name": "Mambo",
+    "name": "Vila Rica Café",
+    "website": "https://www.instagram.com/vilarica.cafe/"
+  }
+},
+{
+  "type": "way",
+  "id": 559082855,
+  "center": {
+    "lat": -5.8500544,
+    "lon": -35.2049581
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "disused": "yes",
+    "disused:name": "Pirandelos"
+  }
+},
+{
+  "type": "way",
+  "id": 559082856,
+  "center": {
+    "lat": -5.8480672,
+    "lon": -35.2056103
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Wise Up"
+  }
+},
+{
+  "type": "way",
+  "id": 559082857,
+  "center": {
+    "lat": -5.8489478,
+    "lon": -35.2065733
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Prontoclínica Dr. Paulo Gurgel"
+  }
+},
+{
+  "type": "way",
+  "id": 559082862,
+  "center": {
+    "lat": -5.8477391,
+    "lon": -35.2063411
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Damásio Educacional"
+  }
+},
+{
+  "type": "way",
+  "id": 559557323,
+  "center": {
+    "lat": -5.8297198,
+    "lon": -35.2021302
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional;pizza",
+    "name": "Poty"
+  }
+},
+{
+  "type": "way",
+  "id": 563489241,
+  "center": {
+    "lat": -5.8612336,
+    "lon": -35.2097538
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "disused:name": "Igreja Cristã Evangélica",
+    "name": "Sabor da Zona Sul"
+  }
+},
+{
+  "type": "way",
+  "id": 565090554,
+  "center": {
+    "lat": -5.8637043,
+    "lon": -35.2069020
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Arapiraca",
+    "addr:suburb": "Neópolis",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Carlos Belo Moreno",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 565553423,
+  "center": {
+    "lat": -5.8251846,
+    "lon": -35.2346314
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Adolfo Gordo",
+    "addr:suburb": "Cidade da Esperança",
+    "amenity": "school",
+    "name": "Escola Municipal Professora Ivonete Maciel",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 565565726,
+  "center": {
+    "lat": -5.8670530,
+    "lon": -35.2105593
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Estrela de Natal",
+    "phone": "+55 84 3217 3195"
+  }
+},
+{
+  "type": "way",
+  "id": 566364185,
+  "center": {
+    "lat": -5.9276353,
+    "lon": -35.2698576
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Fênix"
+  }
+},
+{
+  "type": "way",
+  "id": 566364187,
+  "center": {
+    "lat": -5.9284642,
+    "lon": -35.2675129
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 567199685,
+  "center": {
+    "lat": -5.8154565,
+    "lon": -35.2137913
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza"
+  }
+},
+{
+  "type": "way",
+  "id": 570839266,
+  "center": {
+    "lat": -5.9182321,
+    "lon": -35.2699522
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Colégio Paulo Henrique Terceiro"
+  }
+},
+{
+  "type": "way",
+  "id": 570842857,
+  "center": {
+    "lat": -5.9163169,
+    "lon": -35.2714981
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 573297198,
+  "center": {
+    "lat": -5.8705486,
+    "lon": -35.2086829
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza;pastel",
+    "name": "Pastelaria e Pizzaria Cunhaú"
+  }
+},
+{
+  "type": "way",
+  "id": 582021099,
+  "center": {
+    "lat": -5.8723675,
+    "lon": -35.2035688
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Hemolab"
+  }
+},
+{
+  "type": "way",
+  "id": 583305856,
+  "center": {
+    "lat": -5.8741082,
+    "lon": -35.2128994
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Marmitaria Paladar Bem Bom",
+    "opening_hours": "Tu-Su 11:00-14:00",
+    "phone": "+55 84 98845 1570",
+    "takeaway": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 585752437,
+  "center": {
+    "lat": -5.8175539,
+    "lon": -35.2097995
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Mercatto",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 586392054,
+  "center": {
+    "lat": -5.8174607,
+    "lon": -35.2281254
+  },
+  "tags": {
+    "addr:street": "Avenida Interventor Mário Câmara",
+    "amenity": "fuel",
+    "brand": "Petrobras",
+    "name": "Posto Pasauto"
+  }
+},
+{
+  "type": "way",
+  "id": 587033881,
+  "center": {
+    "lat": -5.8511129,
+    "lon": -35.2023545
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "917",
+    "addr:street": "Avenida Governador José Varela",
+    "addr:suburb": "Capim Macio",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Suricato Pizzaria",
+    "opening_hours": "Mo-Su 11:00-12:00"
+  }
+},
+{
+  "type": "way",
+  "id": 591087605,
+  "center": {
+    "lat": -5.8317586,
+    "lon": -35.2226930
+  },
+  "tags": {
+    "addr:street": "Rua Israel Oliveira da Silva",
+    "amenity": "fuel",
+    "brand": "Ale",
+    "brand:wikidata": "Q9600717",
+    "operator": "ALE"
+  }
+},
+{
+  "type": "way",
+  "id": 595638457,
+  "center": {
+    "lat": -5.8179259,
+    "lon": -35.2178100
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Global Med Clínica"
+  }
+},
+{
+  "type": "way",
+  "id": 595638458,
+  "center": {
+    "lat": -5.8176346,
+    "lon": -35.2176755
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Ipiranga",
+    "brand:wikidata": "Q2081136",
+    "operator": "Ipiranga"
+  }
+},
+{
+  "type": "way",
+  "id": 595638459,
+  "center": {
+    "lat": -5.8162008,
+    "lon": -35.2172544
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Oral Estética"
+  }
+},
+{
+  "type": "way",
+  "id": 597919189,
+  "center": {
+    "lat": -5.8839223,
+    "lon": -35.2402210
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Jornalista Rubens Manuel Lemos"
+  }
+},
+{
+  "type": "way",
+  "id": 597919198,
+  "center": {
+    "lat": -5.8835176,
+    "lon": -35.2400945
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Centro Infantil Romana Santiago"
+  }
+},
+{
+  "type": "way",
+  "id": 597919206,
+  "center": {
+    "lat": -5.8811641,
+    "lon": -35.2381283
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Dom Nivaldo Monte"
+  }
+},
+{
+  "type": "way",
+  "id": 602250567,
+  "center": {
+    "lat": -5.8191471,
+    "lon": -35.2055881
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Overdose Curso"
+  }
+},
+{
+  "type": "way",
+  "id": 603500581,
+  "center": {
+    "lat": -5.8197453,
+    "lon": -35.2062777
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Casa Talento Escola de Música"
+  }
+},
+{
+  "type": "way",
+  "id": 610938439,
+  "center": {
+    "lat": -5.8805671,
+    "lon": -35.2013862
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "Taboleiro",
+    "phone": "+55 84 3322-6254",
+    "website": "http://www.taboleiro.com"
+  }
+},
+{
+  "type": "way",
+  "id": 617030070,
+  "center": {
+    "lat": -5.8212167,
+    "lon": -35.2141417
+  },
+  "tags": {
+    "addr:housenumber": "1329",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Pinga Fogo",
+    "opening_hours": "11:00-15:00",
+    "phone": "+55 84 3231 1977",
+    "url": "http://www.restaurantepingafogo.com.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 626406857,
+  "center": {
+    "lat": -5.8643084,
+    "lon": -35.2099393
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "retail",
+    "delivery": "yes",
+    "name": "Marmitaria Buffet",
+    "phone": "+55 84 988690555;+55 84 3207 5759",
+    "takeaway": "only"
+  }
+},
+{
+  "type": "way",
+  "id": 626760718,
+  "center": {
+    "lat": -5.8198986,
+    "lon": -35.2068319
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "APIS Clínica"
+  }
+},
+{
+  "type": "way",
+  "id": 627459265,
+  "center": {
+    "lat": -5.8880195,
+    "lon": -35.2495825
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Municipal Administrador Josafá Sisino Machado"
+  }
+},
+{
+  "type": "way",
+  "id": 628100254,
+  "center": {
+    "lat": -5.8167819,
+    "lon": -35.2184185
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Pizzaria Reis Magos"
+  }
+},
+{
+  "type": "way",
+  "id": 630258896,
+  "center": {
+    "lat": -5.8721491,
+    "lon": -35.2036146
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Brutu´s"
+  }
+},
+{
+  "type": "way",
+  "id": 638607385,
+  "center": {
+    "lat": -5.8915686,
+    "lon": -35.1962251
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Municipal Brigadeiro Eduardo Gomes"
+  }
+},
+{
+  "type": "way",
+  "id": 638607386,
+  "center": {
+    "lat": -5.8913423,
+    "lon": -35.1966124
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "UBS Cidade Verde"
+  }
+},
+{
+  "type": "way",
+  "id": 654737206,
+  "center": {
+    "lat": -5.8737116,
+    "lon": -35.1898029
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Praia de Muriú",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "school",
+    "name": "Escola Estadual Professor José Fernandes Machado",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 654737208,
+  "center": {
+    "lat": -5.8682495,
+    "lon": -35.1860202
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Bezzera"
+  }
+},
+{
+  "type": "way",
+  "id": 654737209,
+  "center": {
+    "lat": -5.8681227,
+    "lon": -35.1859309
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Ponta negra grill"
+  }
+},
+{
+  "type": "way",
+  "id": 654737210,
+  "center": {
+    "lat": -5.8676384,
+    "lon": -35.1855711
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Pedacinho do serido"
+  }
+},
+{
+  "type": "way",
+  "id": 654737211,
+  "center": {
+    "lat": -5.8675284,
+    "lon": -35.1854809
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "check_date": "2023-04-07",
+    "name": "Dunas Restaurante"
+  }
+},
+{
+  "type": "way",
+  "id": 654737212,
+  "center": {
+    "lat": -5.8667544,
+    "lon": -35.1850025
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Casa grande"
+  }
+},
+{
+  "type": "way",
+  "id": 654742441,
+  "center": {
+    "lat": -5.8677710,
+    "lon": -35.1813001
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Mina D' Água"
+  }
+},
+{
+  "type": "way",
+  "id": 657022376,
+  "center": {
+    "lat": -5.8673136,
+    "lon": -35.1815154
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "8861",
+    "addr:postcode": "59090060",
+    "addr:street": "RUA DES. JOÃO VICENTE DA COSTA",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restaurante Mangai"
+  }
+},
+{
+  "type": "way",
+  "id": 659740553,
+  "center": {
+    "lat": -5.8228048,
+    "lon": -35.2013806
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1102",
+    "addr:street": "Rua da Saudade",
+    "addr:suburb": "Nova Descoberta",
+    "amenity": "school",
+    "name": "Dentinho de Leite"
+  }
+},
+{
+  "type": "way",
+  "id": 659757745,
+  "center": {
+    "lat": -5.8176982,
+    "lon": -35.2008208
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Xavier da Silveira",
+    "addr:suburb": "Nova Descoberta",
+    "amenity": "school",
+    "name": "Escola Estadual Vigário Bartolomeu",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 661041759,
+  "center": {
+    "lat": -5.8176265,
+    "lon": -35.1996213
+  },
+  "tags": {
+    "addr:street": "Avenida Antônio Basílio",
+    "building": "yes",
+    "name": "Panificadora e Conveniência Morro Branco",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 661041761,
+  "center": {
+    "lat": -5.8173518,
+    "lon": -35.2002918
+  },
+  "tags": {
+    "addr:street": "Avenida Xavier da Silveira",
+    "building": "yes",
+    "name": "Casa di Grano",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 661041764,
+  "center": {
+    "lat": -5.8179288,
+    "lon": -35.2004801
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Panificadora Delicia de Pão",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 661772524,
+  "center": {
+    "lat": -5.8253689,
+    "lon": -35.2052336
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 661772526,
+  "center": {
+    "lat": -5.8245331,
+    "lon": -35.2074894
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "paediatrics",
+    "name": "Clínica da Criança"
+  }
+},
+{
+  "type": "way",
+  "id": 665220738,
+  "center": {
+    "lat": -5.8970660,
+    "lon": -35.2463617
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Esquadrão de Saúde",
+    "operator": "Base Aérea de Natal"
+  }
+},
+{
+  "type": "way",
+  "id": 665838925,
+  "center": {
+    "lat": -5.8752255,
+    "lon": -35.1788070
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Mazzano"
+  }
+},
+{
+  "type": "way",
+  "id": 665838926,
+  "center": {
+    "lat": -5.8766649,
+    "lon": -35.1777540
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Affogato Praia",
+    "phone": "+55 84 3301-7826"
+  }
+},
+{
+  "type": "way",
+  "id": 668639889,
+  "center": {
+    "lat": -5.8229224,
+    "lon": -35.2154974
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Over Kids"
+  }
+},
+{
+  "type": "way",
+  "id": 668640404,
+  "center": {
+    "lat": -5.8255180,
+    "lon": -35.2160527
+  },
+  "tags": {
+    "amenity": "fuel",
+    "name": "Posto Lagoa Nova"
+  }
+},
+{
+  "type": "way",
+  "id": 668686468,
+  "center": {
+    "lat": -5.8107158,
+    "lon": -35.1981170
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1700",
+    "addr:postcode": "59015-350",
+    "addr:street": "Avenida Almirante Alexandrino de Alencar",
+    "addr:suburb": "Tirol",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "psychiatry;general",
+    "name": "Hospital Geral Doutor João Machado - HGJM",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "website": "www.joaomachado.rn.gov.br",
+    "wikidata": "Q10298361",
+    "wikipedia": "pt:Hospital Colônia Doutor João Machado"
+  }
+},
+{
+  "type": "way",
+  "id": 668688314,
+  "center": {
+    "lat": -5.8101575,
+    "lon": -35.2030581
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:postcode": "59014-165",
+    "addr:street": "Avenida Senador Salgado Filho",
+    "addr:suburb": "Tirol",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "name": "Complexo Hospitalar Mosenhor Walfredo Gurgel",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "phone": "+55 84 3232 7500",
+    "website": "www.walfredogurgel.rn.gov.br",
+    "wikidata": "Q19609187",
+    "wikipedia": "pt:Complexo Hospitalar Monsenhor Walfredo Gurgel"
+  }
+},
+{
+  "type": "way",
+  "id": 671847674,
+  "center": {
+    "lat": -5.8129535,
+    "lon": -35.1992551
+  },
+  "tags": {
+    "amenity": "school",
+    "brand": "Maple Bear",
+    "brand:wikidata": "Q10324823",
+    "name": "Maple Bear",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 671867844,
+  "center": {
+    "lat": -5.8553494,
+    "lon": -35.2013638
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Primeira Infância"
+  }
+},
+{
+  "type": "way",
+  "id": 672190263,
+  "center": {
+    "lat": -5.8549096,
+    "lon": -35.2036805
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Pizzaria Maranata"
+  }
+},
+{
+  "type": "way",
+  "id": 672190264,
+  "center": {
+    "lat": -5.8552241,
+    "lon": -35.2038577
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Matraca´s Pizzaria"
+  }
+},
+{
+  "type": "way",
+  "id": 673577883,
+  "center": {
+    "lat": -5.8294414,
+    "lon": -35.2107357
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "disused:name": "Suricato Pizzaria",
+    "name": "Acarajé do Baiano"
+  }
+},
+{
+  "type": "way",
+  "id": 676156807,
+  "center": {
+    "lat": -5.8500418,
+    "lon": -35.2394084
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Visconde de Niterói",
+    "addr:suburb": "Pitimbú",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Ascendino Henrique de Almeida Júnior",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 677781752,
+  "center": {
+    "lat": -5.8281310,
+    "lon": -35.2102142
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Ortomed Ortopedia"
+  }
+},
+{
+  "type": "way",
+  "id": 680416538,
+  "center": {
+    "lat": -5.8428555,
+    "lon": -35.2044776
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua das Violetas",
+    "addr:suburb": "Capim Macio",
+    "alt_name": "UBS Mirassol",
+    "amenity": "clinic",
+    "barrier": "wall",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Mirassol",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 681307147,
+  "center": {
+    "lat": -5.8187041,
+    "lon": -35.2289541
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "21",
+    "addr:postcode": "59060-420",
+    "addr:street": "Avenida Interventor Mário Câmara",
+    "addr:suburb": "Nazaré",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "Louro Restaurante & Service",
+    "opening_hours": "10:30-14:30"
+  }
+},
+{
+  "type": "way",
+  "id": 685531861,
+  "center": {
+    "lat": -5.8206414,
+    "lon": -35.2299176
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Jerônimo Câmara",
+    "addr:suburb": "Nossa Senhora de Nazaré",
+    "amenity": "school",
+    "name": "Escola Estadual Professora Judith Bezerra",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 685532136,
+  "center": {
+    "lat": -5.8203753,
+    "lon": -35.2330075
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 688408094,
+  "center": {
+    "lat": -5.8636210,
+    "lon": -35.2072759
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Self Service da Cecília"
+  }
+},
+{
+  "type": "way",
+  "id": 697750947,
+  "center": {
+    "lat": -5.8556970,
+    "lon": -35.2112277
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Mestre Cuca"
+  }
+},
+{
+  "type": "way",
+  "id": 697750948,
+  "center": {
+    "lat": -5.8560400,
+    "lon": -35.2113451
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Bom Sabor Churrascaria"
+  }
+},
+{
+  "type": "way",
+  "id": 697750962,
+  "center": {
+    "lat": -5.8549546,
+    "lon": -35.2081004
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Paçoca do Lavô"
+  }
+},
+{
+  "type": "way",
+  "id": 697750964,
+  "center": {
+    "lat": -5.8551186,
+    "lon": -35.2066851
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Ouro Branco",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 700925229,
+  "center": {
+    "lat": -5.8628522,
+    "lon": -35.2058210
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "UniversiCursos",
+    "phone": "+55 84 4141 7090"
+  }
+},
+{
+  "type": "way",
+  "id": 700925240,
+  "center": {
+    "lat": -5.8619752,
+    "lon": -35.2070901
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Célula Educacional"
+  }
+},
+{
+  "type": "way",
+  "id": 701216495,
+  "center": {
+    "lat": -5.9188673,
+    "lon": -35.2703251
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "35",
+    "addr:postcode": "59140-690",
+    "addr:street": "Rua Pedro Bezerra Filho",
+    "addr:suburb": "Santos Reis",
+    "amenity": "school",
+    "name": "Colégio PH3"
+  }
+},
+{
+  "type": "way",
+  "id": 708494650,
+  "center": {
+    "lat": -5.8813527,
+    "lon": -35.1829460
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "A Cozinharia"
+  }
+},
+{
+  "type": "way",
+  "id": 709222724,
+  "center": {
+    "lat": -5.9287691,
+    "lon": -35.2660533
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Japão Panificadora",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 709222725,
+  "center": {
+    "lat": -5.9269577,
+    "lon": -35.2701781
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 709222726,
+  "center": {
+    "lat": -5.9295941,
+    "lon": -35.2653148
+  },
+  "tags": {
+    "addr:street": "Avenida Dourtor Átila Paiva",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Rainha do pastel",
+    "name:pt": "Rainha do pastel"
+  }
+},
+{
+  "type": "way",
+  "id": 709222728,
+  "center": {
+    "lat": -5.9239911,
+    "lon": -35.2660185
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola estadual prof Antônio Basílio de Souza"
+  }
+},
+{
+  "type": "way",
+  "id": 709222731,
+  "center": {
+    "lat": -5.9213833,
+    "lon": -35.2654874
+  },
+  "tags": {
+    "addr:street": "Rua Tenente Ferreira Maldos",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Gosto e sabor",
+    "phone": "+55 84 3272 3885"
+  }
+},
+{
+  "type": "way",
+  "id": 709222733,
+  "center": {
+    "lat": -5.9211681,
+    "lon": -35.2698400
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 709223598,
+  "center": {
+    "lat": -5.9201185,
+    "lon": -35.2653942
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "Rei do caldo"
+  }
+},
+{
+  "type": "way",
+  "id": 710218088,
+  "center": {
+    "lat": -5.9209276,
+    "lon": -35.2693797
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Rei do bode"
+  }
+},
+{
+  "type": "way",
+  "id": 710218090,
+  "center": {
+    "lat": -5.9209313,
+    "lon": -35.2652636
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "diner",
+    "name": "Mega lanche"
+  }
+},
+{
+  "type": "way",
+  "id": 710623259,
+  "center": {
+    "lat": -5.8547218,
+    "lon": -35.2463305
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Serra da Jurema",
+    "addr:suburb": "Pitimbú",
+    "amenity": "school",
+    "name": "Escola Municipal Professora Tereza Satsuqui Aoqui de Carvalho",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 710623264,
+  "center": {
+    "lat": -5.8582156,
+    "lon": -35.2523889
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 710629562,
+  "center": {
+    "lat": -5.8579774,
+    "lon": -35.2507669
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Clínica de Diagnóstica Integrada"
+  }
+},
+{
+  "type": "way",
+  "id": 710633987,
+  "center": {
+    "lat": -5.8942039,
+    "lon": -35.2580506
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Bode Sertanejo"
+  }
+},
+{
+  "type": "way",
+  "id": 710635576,
+  "center": {
+    "lat": -5.9022610,
+    "lon": -35.2591313
+  },
+  "tags": {
+    "amenity": "fuel",
+    "operator": "BR"
+  }
+},
+{
+  "type": "way",
+  "id": 711024033,
+  "center": {
+    "lat": -5.8627236,
+    "lon": -35.2023437
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Joanna´s Sabor",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 711031481,
+  "center": {
+    "lat": -5.9167429,
+    "lon": -35.2626011
+  },
+  "tags": {
+    "addr:street": "Rua Sargento Norberto Marquês",
+    "amenity": "school",
+    "name": "Escola municipal Augusto severo",
+    "name:pt": "Escola municipal Augusto severo"
+  }
+},
+{
+  "type": "way",
+  "id": 721157927,
+  "center": {
+    "lat": -5.8651700,
+    "lon": -35.2093972
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Sushi Urbano",
+    "opening_hours": "Mo-Sa 18:00-23:00"
+  }
+},
+{
+  "type": "way",
+  "id": 721157932,
+  "center": {
+    "lat": -5.8700491,
+    "lon": -35.2108050
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "disused": "yes",
+    "disused:name": "Casa do Chambaril"
+  }
+},
+{
+  "type": "way",
+  "id": 721182550,
+  "center": {
+    "lat": -5.8607275,
+    "lon": -35.2041396
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Clínica Santa Maria"
+  }
+},
+{
+  "type": "way",
+  "id": 721182554,
+  "center": {
+    "lat": -5.8554913,
+    "lon": -35.1996582
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "brand:wikipedia": "pt:Petrobras Distribuidora",
+    "name": "BR",
+    "source": "survey (video)"
+  }
+},
+{
+  "type": "way",
+  "id": 721198534,
+  "center": {
+    "lat": -5.8282250,
+    "lon": -35.2350301
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1339",
+    "addr:postcode": "59070-100",
+    "addr:street": "Rua Adolfo Gordo",
+    "addr:suburb": "Cidade da Esperança",
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Centro de Nefrologia de Natal",
+    "phone": "+55 84 3205-1191"
+  }
+},
+{
+  "type": "way",
+  "id": 732400332,
+  "center": {
+    "lat": -5.8134122,
+    "lon": -35.2017118
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Clínica Marco Almeida"
+  }
+},
+{
+  "type": "way",
+  "id": 740948199,
+  "center": {
+    "lat": -5.8502868,
+    "lon": -35.2047085
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Pirandelos"
+  }
+},
+{
+  "type": "way",
+  "id": 740948201,
+  "center": {
+    "lat": -5.8491141,
+    "lon": -35.2038785
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Meu Cantinho"
+  }
+},
+{
+  "type": "way",
+  "id": 742025361,
+  "center": {
+    "lat": -5.8909791,
+    "lon": -35.2482557
+  },
+  "tags": {
+    "amenity": "fuel"
+  }
+},
+{
+  "type": "way",
+  "id": 747394602,
+  "center": {
+    "lat": -5.8097074,
+    "lon": -35.1959997
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Tenente Cerqueira",
+    "addr:suburb": "Tirol",
+    "amenity": "school",
+    "name": "Escola Estadual General Antônio Visingtainer Santos Rocha",
+    "operator": "Governo do Estasdo do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 748887519,
+  "center": {
+    "lat": -5.9296751,
+    "lon": -35.2568427
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Rua Salgueiro",
+    "addr:suburb": "Jardim Planalto",
+    "amenity": "school",
+    "name": "Escola Municipal Neilza Gomes de Figueiredo (CMEI)"
+  }
+},
+{
+  "type": "way",
+  "id": 748887520,
+  "center": {
+    "lat": -5.9296150,
+    "lon": -35.2570603
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Rua Caprichosos de Pilares",
+    "addr:suburb": "Jardim Planalto",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde-UBS Jardim Planalto"
+  }
+},
+{
+  "type": "way",
+  "id": 755687893,
+  "center": {
+    "lat": -5.9198870,
+    "lon": -35.2573215
+  },
+  "tags": {
+    "amenity": "school",
+    "check_date": "2025-10-28",
+    "name": "Escola Estadual Santos Dumont"
+  }
+},
+{
+  "type": "way",
+  "id": 774938094,
+  "center": {
+    "lat": -5.8709516,
+    "lon": -35.2215047
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Piaget"
+  }
+},
+{
+  "type": "way",
+  "id": 775011806,
+  "center": {
+    "lat": -5.8717829,
+    "lon": -35.2315873
+  },
+  "tags": {
+    "addr:street": "Rua do Falcão",
+    "amenity": "school",
+    "name": "Instituto Brasil"
+  }
+},
+{
+  "type": "way",
+  "id": 775331026,
+  "center": {
+    "lat": -5.8602535,
+    "lon": -35.2554076
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Casa da Pizza"
+  }
+},
+{
+  "type": "way",
+  "id": 808991760,
+  "center": {
+    "lat": -5.8893489,
+    "lon": -35.2501278
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Rio Água Vermelha",
+    "addr:suburb": "Parque industrial",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Pirão de queijo"
+  }
+},
+{
+  "type": "way",
+  "id": 808991771,
+  "center": {
+    "lat": -5.8860996,
+    "lon": -35.2495982
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Rua Rio Nilo",
+    "addr:suburb": "Parque industrial",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restaurante Da galera"
+  }
+},
+{
+  "type": "way",
+  "id": 808991782,
+  "center": {
+    "lat": -5.8835834,
+    "lon": -35.2493573
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Rua Rio Trairi",
+    "addr:suburb": "Parque industrial",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Puro tempero"
+  }
+},
+{
+  "type": "way",
+  "id": 808991783,
+  "center": {
+    "lat": -5.8834326,
+    "lon": -35.2493493
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Avenida Rio Água Vermelha",
+    "addr:suburb": "Parque industrial",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restaurante Canaã"
+  }
+},
+{
+  "type": "way",
+  "id": 842620648,
+  "center": {
+    "lat": -5.8128199,
+    "lon": -35.2272520
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Travessa Santo Apolo",
+    "addr:suburb": "Dix-Sept Rosado",
+    "amenity": "school",
+    "building:levels": "1",
+    "grades": "7-12",
+    "height": "3",
+    "name": "Jardim Escola Cantinho do Saber"
+  }
+},
+{
+  "type": "way",
+  "id": 852673268,
+  "center": {
+    "lat": -5.8257368,
+    "lon": -35.2184436
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Climetran - Clínica Médica do Transito do RN"
+  }
+},
+{
+  "type": "way",
+  "id": 865167799,
+  "center": {
+    "lat": -5.8584914,
+    "lon": -35.2340335
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida dos Xavantes",
+    "addr:suburb": "Pitimbu",
+    "alt_name": "UPA Cidade Satélite",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Pronto Atendimento Cidade Satélite",
+    "opening_hours": "24/7",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 865167800,
+  "center": {
+    "lat": -5.8584679,
+    "lon": -35.2339848
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 871920705,
+  "center": {
+    "lat": -5.8170946,
+    "lon": -35.2032578
+  },
+  "tags": {
+    "addr:housenumber": "1117",
+    "addr:street": "Avenida Rui Barbosa",
+    "amenity": "school",
+    "name": "Colégio Objetivo",
+    "phone": "+55 84 3215 9900",
+    "website": "https://www.colegioobjetivonatal.com/"
+  }
+},
+{
+  "type": "way",
+  "id": 877598317,
+  "center": {
+    "lat": -5.8584366,
+    "lon": -35.2085849
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Restaurante Caicó",
+    "opening_hours": "Tu-Su 10:00-15:00+"
+  }
+},
+{
+  "type": "way",
+  "id": 877609402,
+  "center": {
+    "lat": -5.8667697,
+    "lon": -35.1842979
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "check_date": "2023-04-08",
+    "cuisine": "italian",
+    "name": "Pizza & Pasta da Walter"
+  }
+},
+{
+  "type": "way",
+  "id": 894938637,
+  "center": {
+    "lat": -5.8227233,
+    "lon": -35.2158216
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1337",
+    "addr:postcode": "59062-300",
+    "addr:street": "Avenida Lima e Silva",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "clinic",
+    "brand": "http://traumacenter.com.br/wp-content/themes/trauma-center/dist/img/image/logo.png",
+    "building": "yes",
+    "contact:facebook": "https://www.facebook.com/traumacenter.com.br",
+    "contact:instagram": "traumacenternatal",
+    "contact:whatsapp": "+55 84 99983 0043",
+    "healthcare": "clinic",
+    "healthcare:speciality": "orthopaedics;physiotherapy",
+    "name": "Trauma Center",
+    "opening_hours": "Mo-Fr 07:00-21:00; Sa 08:00-12:00",
+    "phone": "+55 84 4009 8100",
+    "website": "https://traumacenter.com.br/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 894938638,
+  "center": {
+    "lat": -5.8226723,
+    "lon": -35.2160154
+  },
+  "tags": {
+    "addr:housenumber": "1275",
+    "addr:street": "Avenida Lima e Silva",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Clínica Dr. Paulo Gonçalves de Medeiros"
+  }
+},
+{
+  "type": "way",
+  "id": 894944321,
+  "center": {
+    "lat": -5.8220950,
+    "lon": -35.2159560
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "healthcare:speciality": "fertility",
+    "name": "BIOS Centro de Medicina Reprodutiva"
+  }
+},
+{
+  "type": "way",
+  "id": 894959197,
+  "center": {
+    "lat": -5.8188294,
+    "lon": -35.2144175
+  },
+  "tags": {
+    "addr:housenumber": "3036",
+    "addr:street": "Avenida Amintas Barros",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Effó Restaurante"
+  }
+},
+{
+  "type": "way",
+  "id": 894960394,
+  "center": {
+    "lat": -5.8185247,
+    "lon": -35.2141005
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "name": "Suricato"
+  }
+},
+{
+  "type": "way",
+  "id": 907089352,
+  "center": {
+    "lat": -5.8180951,
+    "lon": -35.2439570
+  },
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Laboratório de Anatomia Patológica do Estado"
+  }
+},
+{
+  "type": "way",
+  "id": 907123487,
+  "center": {
+    "lat": -5.8165621,
+    "lon": -35.2409807
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Barão de Mauá",
+    "addr:suburb": "Bom Pastor",
+    "amenity": "school",
+    "name": "Escola Estadual Jean Mermoz",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 907477840,
+  "center": {
+    "lat": -5.8237546,
+    "lon": -35.2584955
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Antonio Carolino",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Municipal Professora Maria Cristina Osório Tavares",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 946585349,
+  "center": {
+    "lat": -5.8370533,
+    "lon": -35.2060283
+  },
+  "tags": {
+    "alt_name": "Núcleo de Educação Infantil",
+    "amenity": "school",
+    "name": "NEI UFRN",
+    "url": "http://www.nei.ufrn.br/"
+  }
+},
+{
+  "type": "way",
+  "id": 984031163,
+  "center": {
+    "lat": -5.8806033,
+    "lon": -35.2057188
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "pastry",
+    "name": "Pastelouco"
+  }
+},
+{
+  "type": "way",
+  "id": 988993498,
+  "center": {
+    "lat": -5.8436894,
+    "lon": -35.2739775
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Novo Guarapés",
+    "addr:suburb": "Guarapes",
+    "amenity": "school",
+    "name": "Escola Municipa Professora Almerinda Bezerra Furtado",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 988993517,
+  "center": {
+    "lat": -5.8705277,
+    "lon": -35.2146456
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Ouro Preto",
+    "addr:suburb": "Neópolis",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Antônio Severiano",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 988993523,
+  "center": {
+    "lat": -5.8690481,
+    "lon": -35.1973525
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Aracitaba",
+    "addr:suburb": "Neópolis",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Arnaldo Monteiro Bezerra",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 988993547,
+  "center": {
+    "lat": -5.8246613,
+    "lon": -35.2538741
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Nossa Senhora do Livramento",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Bernardo Nascimento",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 989117763,
+  "center": {
+    "lat": -5.8252923,
+    "lon": -35.2361431
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Pernambuco",
+    "addr:suburb": "Cidade da Esperança",
+    "amenity": "school",
+    "name": "Escola Municipal Celestino Pimentel",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 989117773,
+  "center": {
+    "lat": -5.8301109,
+    "lon": -35.2476457
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Santa Verônica",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Municipal Djalma Maranhão",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 989163831,
+  "center": {
+    "lat": -5.8484024,
+    "lon": -35.2552407
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Mira Mangue",
+    "addr:suburb": "Planalto",
+    "amenity": "school",
+    "name": "Escola Municipal Estudante Emmanuel Bezerra",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 989163846,
+  "center": {
+    "lat": -5.8414443,
+    "lon": -35.2751765
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua da Lagoa Seca",
+    "addr:suburb": "Guarapes",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Francisco de Assis Varela Cavalcante",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 989240975,
+  "center": {
+    "lat": -5.8908936,
+    "lon": -35.1697864
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Manoel Congo",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "school",
+    "name": "Escola Municipal Professora Josefa Botelho",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 989253749,
+  "center": {
+    "lat": -5.8324302,
+    "lon": -35.2400675
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Solange Nunes do Nascimento",
+    "addr:suburb": "Cidade Nova",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Luiz Maranhão Filho",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1028660483,
+  "center": {
+    "lat": -5.8166013,
+    "lon": -35.2450634
+  },
+  "tags": {
+    "addr:street": "Avenida Capitão Mor-Gouveia",
+    "addr:suburb": "Bom Pastor",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Comida caseira da vó Sónia",
+    "name:pt": "Bar e restaurante Comida caseira da vó Sónia"
+  }
+},
+{
+  "type": "way",
+  "id": 1033545332,
+  "center": {
+    "lat": -5.8141998,
+    "lon": -35.2348595
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Miguel Castro",
+    "addr:suburb": "Nossa Senhora de Nazaré",
+    "amenity": "school",
+    "name": "Escola Municipal São Francisco de Assis",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033559935,
+  "center": {
+    "lat": -5.8255907,
+    "lon": -35.1995874
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Padre Raimundo Brasil",
+    "addr:suburb": "Nova Descoberta",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Ulisses de Góis",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033574541,
+  "center": {
+    "lat": -5.8252949,
+    "lon": -35.2609012
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Rainha do Mar",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Veríssimo de Melo",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033574551,
+  "center": {
+    "lat": -5.8329169,
+    "lon": -35.2404709
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Solange Nunes do Nascimento",
+    "addr:suburb": "Cidade Nova",
+    "amenity": "school",
+    "name": "Escola Municipal Zeneide Igino de Moura",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1033574556,
+  "center": {
+    "lat": -5.8146149,
+    "lon": -35.2309818
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Coronel Estevam",
+    "addr:suburb": "Nossa Senhora de Nazaré",
+    "amenity": "school",
+    "name": "Escola Municipal Professor Zuza",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033588771,
+  "center": {
+    "lat": -5.8115340,
+    "lon": -35.2228974
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua dos Potiguares",
+    "addr:suburb": "Dix-Sept Rosado",
+    "alt_name": "CAP Professora Iapssara Aguiar",
+    "amenity": "school",
+    "name": "Centro de Apoio Pedagógico para Atendimento às Pessoas com Deficiência Visual Professora Iapssara Aguiar",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none",
+    "website": "www.cap.rn.gov.br"
+  }
+},
+{
+  "type": "way",
+  "id": 1033613079,
+  "center": {
+    "lat": -5.8219063,
+    "lon": -35.2258321
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua dos Potiguares",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "school",
+    "name": "Escola Estadual de Educação em Tempo Integral Professor Joaquim Torres",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033613082,
+  "center": {
+    "lat": -5.8154770,
+    "lon": -35.2496167
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Travessa São Domingos",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Estadual 12 de Outubro",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033635233,
+  "center": {
+    "lat": -5.8262859,
+    "lon": -35.2398412
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Lajes",
+    "addr:suburb": "Cidade da Esperança",
+    "amenity": "school",
+    "name": "Escola Estadual Belém Câmara",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033635249,
+  "center": {
+    "lat": -5.8225868,
+    "lon": -35.2611952
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Itamar Maciel",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Estadual Clara Camarão",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033654164,
+  "center": {
+    "lat": -5.8125943,
+    "lon": -35.2447780
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Tenente Petronilo Diogo Silva",
+    "addr:suburb": "Bom Pastor",
+    "amenity": "school",
+    "name": "Escola Estadual Deputado Márcio Marinho",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033654173,
+  "center": {
+    "lat": -5.8690861,
+    "lon": -35.2343640
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida dos Caiapós",
+    "addr:suburb": "Pitimbu",
+    "amenity": "school",
+    "name": "Escola Estadual Djalma Aranha Marinho",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033658159,
+  "center": {
+    "lat": -5.8189625,
+    "lon": -35.2194105
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Miguel Castro",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "school",
+    "name": "Escola Estadual Professor Edgar Barbosa",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1033658191,
+  "center": {
+    "lat": -5.8181507,
+    "lon": -35.2204706
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Miguel Castro",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "school",
+    "name": "Escola Estadual Doutor Manoel Villaça",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1035217335,
+  "center": {
+    "lat": -5.8407354,
+    "lon": -35.2737518
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua da Lagoa Seca",
+    "addr:suburb": "Guarapes",
+    "alt_name": "USF Guarapes",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Guarapes",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1035486184,
+  "center": {
+    "lat": -5.8554779,
+    "lon": -35.2099844
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Roraima",
+    "addr:suburb": "Neopolis",
+    "amenity": "school",
+    "name": "Escola Estadual Ferreira Itajubá",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "government",
+    "operator:wikidata": "Q10290785",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1035755947,
+  "center": {
+    "lat": -5.8274506,
+    "lon": -35.2023461
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Claudionor Figueiredo",
+    "addr:suburb": "Nova Descoberta",
+    "amenity": "school",
+    "name": "Escola Estadual Hegesippo Reis",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1035755961,
+  "center": {
+    "lat": -5.8837613,
+    "lon": -35.1728137
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Manoel Coringa de Lemos",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "school",
+    "name": "Escola Estadual Jerônimo de Albuquerque",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1035799452,
+  "center": {
+    "lat": -5.8284745,
+    "lon": -35.2084646
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua do Cristal de Rocha",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "school",
+    "name": "Escola Estadual Jorge Fernandes",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1035799459,
+  "center": {
+    "lat": -5.8222757,
+    "lon": -35.2358928
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Souza",
+    "addr:suburb": "Cidade da Esperança",
+    "amenity": "school",
+    "name": "Escola Estadual Lauro de Castro",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1035823190,
+  "center": {
+    "lat": -5.8226525,
+    "lon": -35.2419230
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Guaíba",
+    "addr:suburb": "Cidade Esperança",
+    "amenity": "school",
+    "name": "Escola Estadual Monsenhor Mata",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1035823200,
+  "center": {
+    "lat": -5.8118043,
+    "lon": -35.2117656
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua São José",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "school",
+    "name": "Escola Estadual Nestor Lima",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1035881461,
+  "center": {
+    "lat": -5.8241562,
+    "lon": -35.2536968
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Nossa Senhora do Rosário",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Estadual Professora Maria Luíza Alves Costa",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1035881482,
+  "center": {
+    "lat": -5.8232650,
+    "lon": -35.2544986
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua da Tamarineira",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Estadual Professora Maria Queiroz",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1037366471,
+  "center": {
+    "lat": -5.8369768,
+    "lon": -35.2203629
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Alamanda",
+    "addr:suburb": "Candelária",
+    "amenity": "school",
+    "name": "Escola Estadual Professor Luís Antônio",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1037772466,
+  "center": {
+    "lat": -5.8337392,
+    "lon": -35.2296008
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Travessa Potiguares",
+    "addr:suburb": "Cidade Nova",
+    "amenity": "school",
+    "name": "Escola Estadual Professor Luiz da Câmara Cascudo",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1037791508,
+  "center": {
+    "lat": -5.8225351,
+    "lon": -35.2353261
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Patos",
+    "addr:suburb": "Cidade da Esperança",
+    "amenity": "school",
+    "name": "Escola Estadual Raimundo Soares",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1037791554,
+  "center": {
+    "lat": -5.8130809,
+    "lon": -35.2302684
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Amintas Barros",
+    "addr:suburb": "Nossa Senhora de Nazaré",
+    "amenity": "school",
+    "name": "Escola Estadual Soldado Luiz Gonzaga",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1039614344,
+  "center": {
+    "lat": -5.8284300,
+    "lon": -35.2561547
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Professor Coutinho",
+    "addr:suburb": "Felipe Camarão",
+    "amenity": "school",
+    "name": "Escola Estadual União",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1039614352,
+  "center": {
+    "lat": -5.8350863,
+    "lon": -35.2423591
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Estadual União do Povo de Cidade Nova",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "public",
+    "religion": "none"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896823,
+  "center": {
+    "lat": -5.8359125,
+    "lon": -35.2202893
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896824,
+  "center": {
+    "lat": -5.8359564,
+    "lon": -35.2203246
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Barão do Açu",
+    "addr:suburb": "Candelária",
+    "alt_name": "UBS Candelária",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Candelária",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896827,
+  "center": {
+    "lat": -5.8541281,
+    "lon": -35.2599066
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896828,
+  "center": {
+    "lat": -5.8541541,
+    "lon": -35.2599462
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Desportista Arthur Veiga",
+    "addr:suburb": "Planalto",
+    "alt_name": "USF Ronaldo Machado",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Ronaldo Machado Bezerra Cavalcanti",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896831,
+  "center": {
+    "lat": -5.8687069,
+    "lon": -35.2237349
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896836,
+  "center": {
+    "lat": -5.8684989,
+    "lon": -35.2237988
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua das Carnaúbas",
+    "addr:suburb": "Pitimbu",
+    "alt_name": "UBS Cidade Satélite",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Cidade Satélite Doutor Paulo Bernardino de Medeiros",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896839,
+  "center": {
+    "lat": -5.8580404,
+    "lon": -35.2532780
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896842,
+  "center": {
+    "lat": -5.8581039,
+    "lon": -35.2533851
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Santa Beatriz",
+    "addr:suburb": "Planalto",
+    "alt_name": "UBS Rosângela Lima",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Rosângela Lima",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896846,
+  "center": {
+    "lat": -5.8255366,
+    "lon": -35.2037603
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Xavier da Silveira",
+    "addr:suburb": "Nova Descoberta",
+    "alt_name": "UBS Nova Descoberta",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Nova Descoberta",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896847,
+  "center": {
+    "lat": -5.8701841,
+    "lon": -35.2078768
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896848,
+  "center": {
+    "lat": -5.8699547,
+    "lon": -35.2077919
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896849,
+  "center": {
+    "lat": -5.8700905,
+    "lon": -35.2077765
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida São Miguel dos Caribés",
+    "addr:suburb": "Neópolis",
+    "alt_name": "UBS Pirangi",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Pirangi Maria Nazaré Silva dos Santos",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896851,
+  "center": {
+    "lat": -5.8653387,
+    "lon": -35.2087645
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039896852,
+  "center": {
+    "lat": -5.8653413,
+    "lon": -35.2087507
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua União dos Palmares",
+    "addr:suburb": "Neópolis",
+    "alt_name": "UBS Jiqui",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Jiqui",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912355,
+  "center": {
+    "lat": -5.8582054,
+    "lon": -35.2419044
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912356,
+  "center": {
+    "lat": -5.8582359,
+    "lon": -35.2420631
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Serra do Piracambú",
+    "addr:suburb": "Pitimbú",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Pitimbú Doutor Abelardo Calafange",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912358,
+  "center": {
+    "lat": -5.8657584,
+    "lon": -35.2584535
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912359,
+  "center": {
+    "lat": -5.8657491,
+    "lon": -35.2584374
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:street": "Rua Comunidade Shalom",
+    "addr:suburb": "Encanto Verde",
+    "alt_name": "USF Planalto",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Planalto",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912363,
+  "center": {
+    "lat": -5.8843520,
+    "lon": -35.1726237
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912364,
+  "center": {
+    "lat": -5.8841824,
+    "lon": -35.1727017
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912365,
+  "center": {
+    "lat": -5.8843104,
+    "lon": -35.1726200
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua José Medeiros",
+    "addr:suburb": "Ponta Negra",
+    "alt_name": "USF Ponta Negra",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Ponta Negra",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912370,
+  "center": {
+    "lat": -5.8428542,
+    "lon": -35.2044539
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912373,
+  "center": {
+    "lat": -5.8585227,
+    "lon": -35.2059607
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade Básica de Saúde Pirangi"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912374,
+  "center": {
+    "lat": -5.8588148,
+    "lon": -35.2059481
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1039912376,
+  "center": {
+    "lat": -5.8585649,
+    "lon": -35.2059759
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Ayrton Senna",
+    "addr:suburb": "Neópolis",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Policlínica Sul",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040193644,
+  "center": {
+    "lat": -5.8910321,
+    "lon": -35.2097889
+  },
+  "tags": {
+    "addr:street": "Avenida Gandhi",
+    "amenity": "school",
+    "grades": "0-6",
+    "name": "Escola Municipal",
+    "operator": "Município de Parnamirim",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645925,
+  "center": {
+    "lat": -5.8155287,
+    "lon": -35.2336229
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Rubens Mariz",
+    "addr:suburb": "Nossa Senhora de Nazaré",
+    "alt_name": "USF Nazaré",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Nazaré",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645937,
+  "center": {
+    "lat": -5.8345852,
+    "lon": -35.2445738
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645938,
+  "center": {
+    "lat": -5.8345044,
+    "lon": -35.2444931
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645939,
+  "center": {
+    "lat": -5.8345756,
+    "lon": -35.2445185
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Laranjal",
+    "addr:suburb": "Cidade Nova",
+    "alt_name": "USF Cidade Nova",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Cidade Nova",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645949,
+  "center": {
+    "lat": -5.8237926,
+    "lon": -35.2544116
+  },
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645955,
+  "center": {
+    "lat": -5.8298590,
+    "lon": -35.2475844
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645956,
+  "center": {
+    "lat": -5.8298234,
+    "lon": -35.2475805
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Santa Cristina",
+    "addr:suburb": "Felipe Camarão",
+    "alt_name": "USF Felipe Camarão II",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Felipe Camarão II",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645960,
+  "center": {
+    "lat": -5.8245502,
+    "lon": -35.2638829
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645961,
+  "center": {
+    "lat": -5.8245141,
+    "lon": -35.2639060
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Itamar Maciel",
+    "addr:suburb": "Felipe Camarão",
+    "alt_name": "USF Felipe Camarão III",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Felipe Camarão III",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040645977,
+  "center": {
+    "lat": -5.8360462,
+    "lon": -35.2312092
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Francisco Martins de Assis",
+    "addr:suburb": "Cidade da Esperança",
+    "alt_name": "USF Nova Cidade",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Nova Cidade",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040820772,
+  "center": {
+    "lat": -5.8154345,
+    "lon": -35.2493793
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040820773,
+  "center": {
+    "lat": -5.8154080,
+    "lon": -35.2493738
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua Belo Rio",
+    "addr:suburb": "Felipe Camarão",
+    "alt_name": "USF KM-06",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família KM-06",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040820778,
+  "center": {
+    "lat": -5.8255189,
+    "lon": -35.2356014
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040820779,
+  "center": {
+    "lat": -5.8254886,
+    "lon": -35.2356300
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040820780,
+  "center": {
+    "lat": -5.8252645,
+    "lon": -35.2355945
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic"
+  }
+},
+{
+  "type": "way",
+  "id": 1040820783,
+  "center": {
+    "lat": -5.8255572,
+    "lon": -35.2356046
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Pernambuco",
+    "addr:suburb": "Cidade da Esperança",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Policlínica Oeste",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1040820787,
+  "center": {
+    "lat": -5.8246454,
+    "lon": -35.2355765
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Avenida Paraíba",
+    "addr:suburb": "Cidade da Esperança",
+    "alt_name": "UPA Esperança",
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Unidade de Pronto Atendimento Esperança",
+    "opening_hours": "24/7",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1042044864,
+  "center": {
+    "lat": -5.8471986,
+    "lon": -35.1996076
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "2061",
+    "addr:street": "Avenida Odilon Gomes de Lima",
+    "addr:suburb": "Capim Macio",
+    "amenity": "clinic",
+    "name": "APS CAURN"
+  }
+},
+{
+  "type": "way",
+  "id": 1042044869,
+  "center": {
+    "lat": -5.8463980,
+    "lon": -35.1995657
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "seafood",
+    "landuse": "commercial",
+    "name": "Nau Frutos do Mar"
+  }
+},
+{
+  "type": "way",
+  "id": 1058198683,
+  "center": {
+    "lat": -5.8156246,
+    "lon": -35.2132103
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "2395",
+    "addr:postcode": "59056-450",
+    "addr:street": "Avenida Nascimento de Castro",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Clinica Bionance",
+    "operator:type": "private",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1059102450,
+  "center": {
+    "lat": -5.8523373,
+    "lon": -35.2040273
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "dentist"
+  }
+},
+{
+  "type": "way",
+  "id": 1085336795,
+  "center": {
+    "lat": -5.8209673,
+    "lon": -35.2021007
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Lula Restaurante"
+  }
+},
+{
+  "type": "way",
+  "id": 1111544346,
+  "center": {
+    "lat": -5.9219107,
+    "lon": -35.2102364
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pastel",
+    "name": "Sr. Pastel"
+  }
+},
+{
+  "type": "way",
+  "id": 1111544347,
+  "center": {
+    "lat": -5.9226453,
+    "lon": -35.2098818
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pastel;burger",
+    "name": "Pastelouco"
+  }
+},
+{
+  "type": "way",
+  "id": 1118636253,
+  "center": {
+    "lat": -5.8150250,
+    "lon": -35.2062308
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "BR",
+    "brand:wikidata": "Q4836468",
+    "name": "BR"
+  }
+},
+{
+  "type": "way",
+  "id": 1119067777,
+  "center": {
+    "lat": -5.8169642,
+    "lon": -35.2095026
+  },
+  "tags": {
+    "addr:housenumber": "1901",
+    "addr:street": "Avenida Nascimento de Castro",
+    "amenity": "restaurant",
+    "cuisine": "asian;chinese",
+    "name": "Sushi & Seafood House",
+    "wheelchair": "designated"
+  }
+},
+{
+  "type": "way",
+  "id": 1119370593,
+  "center": {
+    "lat": -5.8128201,
+    "lon": -35.2017049
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "cuisine": "japanese",
+    "name": "Japa em Casa",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1125666774,
+  "center": {
+    "lat": -5.8172486,
+    "lon": -35.2064890
+  },
+  "tags": {
+    "addr:housenumber": "1687",
+    "addr:street": "Avenida Senador Salgado Filho",
+    "amenity": "restaurant",
+    "name": "Gusto Forneria"
+  }
+},
+{
+  "type": "way",
+  "id": 1126105443,
+  "center": {
+    "lat": -5.8741223,
+    "lon": -35.2250648
+  },
+  "tags": {
+    "amenity": "school",
+    "contact:phone": "+55 84 3218-1912",
+    "name": "Escola Boa Ideia",
+    "operator:type": "private"
+  }
+},
+{
+  "type": "way",
+  "id": 1128131635,
+  "center": {
+    "lat": -5.8743977,
+    "lon": -35.2250336
+  },
+  "tags": {
+    "alt_name": "Restaurante Terra e Mar",
+    "amenity": "restaurant",
+    "name": "Restaurante Terra & Mar"
+  }
+},
+{
+  "type": "way",
+  "id": 1128131642,
+  "center": {
+    "lat": -5.8744798,
+    "lon": -35.2251030
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "name": "Comedoria"
+  }
+},
+{
+  "type": "way",
+  "id": 1131065362,
+  "center": {
+    "lat": -5.8713474,
+    "lon": -35.2230256
+  },
+  "tags": {
+    "name": "Padaria Quitanda e Pães",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 1131065365,
+  "center": {
+    "lat": -5.8715677,
+    "lon": -35.2231748
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "contact:whatsapp": "+55 84 99695-7484",
+    "cuisine": "barbecue;pizza",
+    "mobile": "+55 84 99695-7484",
+    "name": "Churrasco e Pizza"
+  }
+},
+{
+  "type": "way",
+  "id": 1212265472,
+  "center": {
+    "lat": -5.8332715,
+    "lon": -35.2104646
+  },
+  "tags": {
+    "building": "yes",
+    "name": "Panificadora Rainha",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 1228726737,
+  "center": {
+    "lat": -5.8787656,
+    "lon": -35.1738821
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "garage"
+  }
+},
+{
+  "type": "way",
+  "id": 1228942398,
+  "center": {
+    "lat": -5.8801702,
+    "lon": -35.1743271
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:suburb": "Ponta Negra",
+    "amenity": "restaurant",
+    "building": "yes",
+    "internet_access": "wlan",
+    "name": "La Cachette",
+    "opening_hours": "Mo-Su 11:00-23:00"
+  }
+},
+{
+  "type": "way",
+  "id": 1249906392,
+  "center": {
+    "lat": -5.8165110,
+    "lon": -35.2049361
+  },
+  "tags": {
+    "amenity": "hospital",
+    "healthcare": "hospital",
+    "name": "Complexo de Saúde Unimed Natal"
+  }
+},
+{
+  "type": "way",
+  "id": 1271591715,
+  "center": {
+    "lat": -5.8152892,
+    "lon": -35.2290552
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "1355",
+    "addr:postcode": "59062-000",
+    "addr:street": "Avenida Miguel Castro",
+    "addr:suburb": "Nossa Senhora de Nazaré",
+    "alt_name": "Centro Avançado de Oncologia; Liga Contra o Câncer",
+    "amenity": "hospital",
+    "name": "Liga - Unidade Centro Avançado de Oncologia",
+    "short_name": "CECAN"
+  }
+},
+{
+  "type": "way",
+  "id": 1298893109,
+  "center": {
+    "lat": -5.8600930,
+    "lon": -35.2548109
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1298893110,
+  "center": {
+    "lat": -5.8604030,
+    "lon": -35.2549231
+  },
+  "tags": {
+    "amenity": "school"
+  }
+},
+{
+  "type": "way",
+  "id": 1298893111,
+  "center": {
+    "lat": -5.8540509,
+    "lon": -35.2611380
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "Escola Paulo Freire"
+  }
+},
+{
+  "type": "way",
+  "id": 1298899713,
+  "center": {
+    "lat": -5.8609463,
+    "lon": -35.2568584
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 1298899714,
+  "center": {
+    "lat": -5.8609497,
+    "lon": -35.2575016
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1298899721,
+  "center": {
+    "lat": -5.8593255,
+    "lon": -35.2558983
+  },
+  "tags": {
+    "building": "yes",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "way",
+  "id": 1361290198,
+  "center": {
+    "lat": -5.8307534,
+    "lon": -35.2212985
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Candel Sopas e Caldos"
+  }
+},
+{
+  "type": "way",
+  "id": 1361302052,
+  "center": {
+    "lat": -5.8280762,
+    "lon": -35.2214503
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "2581",
+    "addr:postcode": "59064-500",
+    "addr:street": "Rua Jaguarari",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Paladar Tropical Restaurante"
+  }
+},
+{
+  "type": "way",
+  "id": 1361302056,
+  "center": {
+    "lat": -5.8284505,
+    "lon": -35.2215892
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:housenumber": "2597",
+    "addr:postcode": "59064-500",
+    "addr:street": "Rua Jaguarari",
+    "addr:suburb": "Lagoa Nova",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Personnalité - Clínica Integrada"
+  }
+},
+{
+  "type": "way",
+  "id": 1393946518,
+  "center": {
+    "lat": -5.8923707,
+    "lon": -35.1943936
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1417614092,
+  "center": {
+    "lat": -5.9304142,
+    "lon": -35.2384309
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "Sem número",
+    "addr:postcode": "59155-710",
+    "addr:street": "Rua José Bonifacio",
+    "addr:suburb": "Liberdade",
+    "amenity": "clinic",
+    "name": "UBS Liberdade",
+    "operator": "Secretaria Municipal de Saúde de Parnamirim"
+  }
+},
+{
+  "type": "way",
+  "id": 1417614095,
+  "center": {
+    "lat": -5.9314092,
+    "lon": -35.2385542
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "Sem número",
+    "addr:postcode": "59155710",
+    "addr:street": "Rua José Bonifacio",
+    "addr:suburb": "Liberdade",
+    "amenity": "school",
+    "name": "Escola Municipal João Gomes da Costa Neta",
+    "operator": "Secretaria Municipal de Educação de Parnamirim"
+  }
+},
+{
+  "type": "way",
+  "id": 1435218244,
+  "center": {
+    "lat": -5.8415650,
+    "lon": -35.2473351
+  },
+  "tags": {
+    "amenity": "fuel",
+    "brand": "Independent",
+    "fuel:cng": "yes",
+    "fuel:diesel": "yes",
+    "fuel:octane_80": "yes",
+    "name": "Posto Dantas",
+    "opening_hours": "24/7",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "way",
+  "id": 1441685464,
+  "center": {
+    "lat": -5.8624722,
+    "lon": -35.1908899
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "name": "Tábua de Carne",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 1467881057,
+  "center": {
+    "lat": -5.9101608,
+    "lon": -35.2602234
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "145",
+    "addr:postcode": "59140-020",
+    "addr:street": "Avenida Tenente Medeiros",
+    "addr:suburb": "Centro",
+    "amenity": "hospital",
+    "emergency": "yes",
+    "healthcare": "hospital",
+    "healthcare:speciality": "gynaecology",
+    "name": "Hospital Maternidade do Divino Amor",
+    "operator": "Secretaria Municipal de Parnamirim",
+    "operator:type": "public"
+  }
+},
+{
+  "type": "way",
+  "id": 1558602051,
+  "center": {
+    "lat": -5.9197848,
+    "lon": -35.2694609
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "635",
+    "addr:postcode": "59140-690",
+    "addr:street": "Av. João XXIII",
+    "addr:suburb": "Cohabinal",
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "pizza",
+    "delivery": "yes",
+    "indoor_seating": "yes",
+    "name": "Boutique de Massas União",
+    "opening_hours": "Mo-Su 17:00-23:00",
+    "outdoor_seating": "no",
+    "phone": "+55 84 986037313",
+    "takeaway": "yes",
+    "website": "https://app.cardapioweb.com/boutique_de_massas_uniao_"
+  }
+},
+{
+  "type": "way",
+  "id": 1558603096,
+  "center": {
+    "lat": -5.9072285,
+    "lon": -35.2700684
+  },
+  "tags": {
+    "addr:city": "Parnamirim",
+    "addr:housenumber": "1023",
+    "addr:postcode": "59146-070",
+    "addr:street": "Av. Paulo Afonso",
+    "addr:suburb": "Monte Castelo",
+    "air_conditioning": "no",
+    "building": "yes",
+    "name": "Ôxe Panificação e Conveniência",
+    "opening_hours": "Mo-Sa 05:30-20:00; Su 05:30-11:00",
+    "outdoor_seating": "no",
+    "payment:apple_pay": "yes",
+    "payment:cash": "yes",
+    "payment:credit_cards": "yes",
+    "payment:debit_cards": "yes",
+    "payment:google_pay": "yes",
+    "payment:pix": "yes",
+    "phone": "+55 84 20300543",
+    "shop": "bakery",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "relation",
+  "id": 8049995,
+  "center": {
+    "lat": -5.8385501,
+    "lon": -35.2115892
+  },
+  "tags": {
+    "amenity": "fuel",
+    "landuse": "retail",
+    "name": "Posto Planalto",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8270907,
+  "center": {
+    "lat": -5.8395904,
+    "lon": -35.2079982
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "CEI",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8280057,
+  "center": {
+    "lat": -5.8383479,
+    "lon": -35.2132786
+  },
+  "tags": {
+    "addr:housenumber": "1915",
+    "amenity": "restaurant",
+    "landuse": "retail",
+    "name": "Vixe Maria!",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8280089,
+  "center": {
+    "lat": -5.8389291,
+    "lon": -35.2144456
+  },
+  "tags": {
+    "addr:housenumber": "1884",
+    "amenity": "restaurant",
+    "landuse": "commercial",
+    "name": "Kalaz",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 8828090,
+  "center": {
+    "lat": -5.8384664,
+    "lon": -35.2144277
+  },
+  "tags": {
+    "addr:housenumber": "1889",
+    "amenity": "restaurant",
+    "name": "Nutre",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443121,
+  "center": {
+    "lat": -5.8431376,
+    "lon": -35.2088484
+  },
+  "tags": {
+    "addr:housenumber": "331",
+    "addr:street": "Rua Miosótis",
+    "amenity": "restaurant",
+    "building": "retail",
+    "cuisine": "italian",
+    "name": "Massa Finna",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443126,
+  "center": {
+    "lat": -5.8450094,
+    "lon": -35.2078431
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "yes",
+    "cuisine": "regional",
+    "name": "Matulão",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443194,
+  "center": {
+    "lat": -5.8425760,
+    "lon": -35.2091481
+  },
+  "tags": {
+    "addr:housenumber": "250",
+    "addr:street": "Rua das Camélias",
+    "amenity": "restaurant",
+    "landuse": "commercial",
+    "name": "Mirassol Grill",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443206,
+  "center": {
+    "lat": -5.8439860,
+    "lon": -35.2068175
+  },
+  "tags": {
+    "amenity": "clinic",
+    "healthcare": "clinic",
+    "name": "Clínica AFURN",
+    "name:pt": "associação dos funcionários da UFRN",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443283,
+  "center": {
+    "lat": -5.8454704,
+    "lon": -35.2075971
+  },
+  "tags": {
+    "amenity": "school",
+    "description": "Escola de idiomas",
+    "fee": "yes",
+    "name": "Wizard",
+    "operator": "Wizard",
+    "phone": "+55 84 32030300",
+    "training": "language",
+    "type": "multipolygon",
+    "website": "http://ww2.wizard.com.br/B/natalmirassol/",
+    "wikidata": "Q10393925",
+    "wikipedia": "pt:Wizard (escola de idiomas)"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443285,
+  "center": {
+    "lat": -5.8415687,
+    "lon": -35.2065370
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua das Verbenas",
+    "addr:suburb": "Capim Macio",
+    "alt_name": "FLOCA",
+    "amenity": "school",
+    "name": "Escola Estadual Desembargador Floriano Cavalcanti",
+    "operator": "Governo do Estado do Rio Grande do Norte",
+    "operator:type": "government",
+    "operator:wikidata": "Q10290785",
+    "religion": "none",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443290,
+  "center": {
+    "lat": -5.8431503,
+    "lon": -35.2072201
+  },
+  "tags": {
+    "name": "Panificadora Mirassol",
+    "shop": "bakery",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443291,
+  "center": {
+    "lat": -5.8438185,
+    "lon": -35.2084850
+  },
+  "tags": {
+    "amenity": "restaurant",
+    "building": "retail",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443292,
+  "center": {
+    "lat": -5.8439790,
+    "lon": -35.2083993
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "AMI Vacinas",
+    "operator": "AMI",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 9443293,
+  "center": {
+    "lat": -5.8437746,
+    "lon": -35.2084019
+  },
+  "tags": {
+    "addr:street": "Avenida Santos Dumont",
+    "amenity": "restaurant",
+    "building": "retail",
+    "name": "Paladar Sertanejo",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13857648,
+  "center": {
+    "lat": -5.8408087,
+    "lon": -35.2737934
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13928410,
+  "center": {
+    "lat": -5.8237028,
+    "lon": -35.2545645
+  },
+  "tags": {
+    "addr:city": "Natal",
+    "addr:street": "Rua da Tamarineira",
+    "addr:suburb": "Felipe Camarão",
+    "alt_name": "USF Felipe Camarão I",
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "name": "Unidade de Saúde da Família Felipe Camarão I",
+    "operator": "Prefeitura do Natal",
+    "operator:type": "public",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13928413,
+  "center": {
+    "lat": -5.8360863,
+    "lon": -35.2312092
+  },
+  "tags": {
+    "amenity": "clinic",
+    "building": "yes",
+    "healthcare": "clinic",
+    "type": "multipolygon"
+  }
+},
+{
+  "type": "relation",
+  "id": 13964473,
+  "center": {
+    "lat": -5.8511130,
+    "lon": -35.2077741
+  },
+  "tags": {
+    "amenity": "school",
+    "name": "FACEX",
+    "type": "multipolygon"
+  }
+}
+
+  ]
+}

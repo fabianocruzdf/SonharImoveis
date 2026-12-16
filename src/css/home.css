@@ -1,0 +1,583 @@
+.hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(26rem, 72vh, 40rem);
+  padding: 3.2rem 0 2.2rem;
+  color: var(--offwhite);
+  background-color: var(--navy);
+  background-image:
+    linear-gradient(
+      105deg,
+      rgba(11, 35, 64, 0.92) 0%,
+      rgba(11, 35, 64, 0.78) 46%,
+      rgba(11, 35, 64, 0.55) 100%
+    ),
+    url("/assets/imoveis/imovel-01-1.jpg");
+  background-size: cover;
+  background-position: center 42%;
+  background-repeat: no-repeat;
+}
+
+.hero-inner {
+  display: grid;
+  gap: 0.95rem;
+  width: var(--wrap);
+  margin-inline: auto;
+  min-width: 0;
+}
+
+.hero h1 {
+  max-width: min(16em, 100%);
+  margin: 0;
+  color: var(--offwhite);
+  font-size: clamp(1.85rem, 4.2vw, 2.85rem);
+  overflow-wrap: break-word;
+}
+
+.hero-lead {
+  max-width: 36rem;
+  margin: 0;
+  color: rgba(248, 246, 241, 0.9);
+  font-size: 1.08rem;
+}
+
+.hero-busca {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) minmax(8.5rem, auto);
+  gap: 0.75rem;
+  align-items: end;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  margin-top: 0.7rem;
+  padding: 0.95rem;
+  border-radius: var(--radius);
+  background: rgba(248, 246, 241, 0.97);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.hero-campo {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.hero-campo label {
+  font-family: var(--font-title);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.hero-campo select {
+  width: 100%;
+  height: 3rem;
+  min-height: 3rem;
+  padding: 0 2.2rem 0 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.2 6 6.2 11 1.2' fill='none' stroke='%230B2340' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+  color: var(--navy);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  appearance: none;
+}
+
+.hero-campo select:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.hero-busca .btn {
+  height: 3rem;
+  min-height: 3rem;
+  min-width: 8.5rem;
+  align-self: end;
+  white-space: nowrap;
+}
+
+.stats {
+  background: var(--navy);
+  color: var(--offwhite);
+  border-top: 3px solid var(--gold);
+  padding: 1.45rem 0 1.55rem;
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: 0.7fr 0.7fr 1.4fr;
+  gap: 1rem;
+}
+
+.stat {
+  display: grid;
+  align-content: center;
+  gap: 0.2rem;
+  margin: 0;
+}
+
+.stat + .stat {
+  padding-left: 1.25rem;
+  border-left: 1px solid rgba(212, 166, 66, 0.4);
+}
+
+.stat strong {
+  font-family: var(--font-title);
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  color: var(--gold);
+}
+
+.stat span {
+  color: rgba(248, 246, 241, 0.78);
+  font-size: 0.95rem;
+}
+
+.stat-area strong {
+  font-size: clamp(1.15rem, 2vw, 1.45rem);
+  max-width: 22ch;
+  line-height: 1.25;
+}
+
+.home-section {
+  padding: 3.3rem 0;
+}
+
+.section-head {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  column-gap: 1.5rem;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.section-head > div {
+  display: contents;
+}
+
+.section-head .section-kicker {
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.section-head h2 {
+  grid-column: 1;
+  grid-row: 2;
+  margin: 0;
+  font-size: clamp(1.45rem, 2.5vw, 1.9rem);
+}
+
+.section-head .section-lead {
+  grid-column: 1;
+  grid-row: 3;
+}
+
+.section-head .link-discreto {
+  grid-column: 2;
+  grid-row: 2;
+  align-self: center;
+}
+
+.section-lead {
+  max-width: 36rem;
+  margin: 0.45rem 0 0;
+  color: var(--muted);
+}
+
+.link-discreto {
+  flex: none;
+  font-family: var(--font-title);
+  font-size: 0.86rem;
+  color: var(--navy);
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 0.12rem;
+}
+
+.link-discreto:hover,
+.link-discreto:focus-visible {
+  color: var(--gold-deep);
+}
+
+.destaques-trilho {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(17.25rem, 19.25rem);
+  gap: 1rem;
+  margin: 0;
+  padding: 0.35rem 1.25rem 0.85rem 0;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 0 1.25rem;
+  overscroll-behavior-x: contain;
+  scrollbar-width: thin;
+  scrollbar-color: #0b2340 #e8dcc7;
+}
+
+.destaques-trilho:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.destaques-trilho::-webkit-scrollbar {
+  height: 10px;
+}
+
+.destaques-trilho::-webkit-scrollbar-button {
+  display: block;
+  width: 0;
+  height: 0;
+  background-color: #e8dcc7;
+}
+
+.destaques-trilho::-webkit-scrollbar-track {
+  background-color: #e8dcc7;
+  border-radius: 999px;
+}
+
+.destaques-trilho::-webkit-scrollbar-thumb {
+  background-color: #0b2340;
+  border-radius: 999px;
+}
+
+.destaques-trilho::-webkit-scrollbar-thumb:hover {
+  background-color: #d4a642;
+}
+
+.destaques-trilho > li {
+  display: flex;
+  scroll-snap-align: start;
+}
+
+.destaque-card {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+  color: inherit;
+  transition: transform 0.2s ease;
+}
+
+.destaque-card:hover,
+.destaque-card:focus-visible {
+  transform: translateY(-2px);
+}
+
+.destaque-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: -3px;
+}
+
+.destaque-foto {
+  position: relative;
+  display: block;
+  aspect-ratio: 3 / 2;
+  background: var(--beige);
+}
+
+.destaque-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+.selo {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  padding: 0.28rem 0.62rem;
+  border-radius: 999px;
+  font-family: var(--font-title);
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.selo-alugar {
+  background: var(--offwhite);
+  color: var(--sage);
+}
+
+.selo-comprar {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.destaque-corpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.28rem;
+  min-width: 0;
+  padding: 0.95rem 1rem 1.1rem;
+}
+
+.destaque-corpo h3 {
+  margin: 0;
+  min-height: 2.45em;
+  font-size: 1.02rem;
+  overflow-wrap: break-word;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+.destaque-bairro,
+.destaque-meta,
+.destaque-preco {
+  margin: 0;
+}
+
+.destaque-bairro,
+.destaque-meta {
+  color: var(--muted);
+  font-size: 0.92rem;
+}
+
+.destaque-preco {
+  margin-top: auto;
+  padding-top: 0.35rem;
+  font-family: var(--font-title);
+  font-size: 1.02rem;
+  color: var(--navy);
+}
+
+.vazio {
+  margin: 0.4rem 0 0;
+  color: var(--muted);
+}
+
+.bairros {
+  padding-top: 0.4rem;
+}
+
+.bairros-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.bairros-grid > li {
+  display: flex;
+  min-width: 0;
+}
+
+.bairro-card {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  width: 100%;
+  height: 100%;
+  min-height: 11.5rem;
+  overflow: hidden;
+  border-radius: var(--radius);
+  background: var(--navy);
+  color: var(--offwhite);
+}
+
+.bairro-card:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+.bairro-foto {
+  position: absolute;
+  inset: 0;
+}
+
+.bairro-foto img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+  transition: transform 0.35s ease;
+}
+
+.bairro-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(11, 35, 64, 0.05) 15%, rgba(11, 35, 64, 0.88) 100%);
+}
+
+.bairro-card:hover img,
+.bairro-card:focus-visible img {
+  transform: scale(1.05);
+}
+
+.bairro-info {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.12rem;
+  padding: 0.95rem 1rem;
+}
+
+.bairro-info h3 {
+  margin: 0;
+  color: var(--offwhite);
+  font-size: 1.08rem;
+  overflow-wrap: break-word;
+}
+
+.bairro-info p {
+  margin: 0;
+  color: var(--beige);
+  font-size: 0.92rem;
+}
+
+.contato-faixa {
+  padding: 3.1rem 0;
+  border-top: 4px solid var(--gold);
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy-soft) 78%);
+  color: var(--offwhite);
+}
+
+.contato-inner {
+  display: grid;
+  grid-template-columns: 1.45fr 0.9fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.contato-faixa .section-kicker {
+  color: var(--gold);
+}
+
+.contato-faixa h2 {
+  max-width: 16em;
+  margin-bottom: 0.7rem;
+  color: var(--offwhite);
+  font-size: clamp(1.5rem, 3vw, 2.05rem);
+}
+
+.contato-faixa p {
+  max-width: 36rem;
+  margin: 0;
+  color: rgba(248, 246, 241, 0.84);
+}
+
+.contato-lista {
+  display: grid;
+  justify-items: start;
+  gap: 0.85rem;
+}
+
+.contato-lista li {
+  display: grid;
+  gap: 0.1rem;
+}
+
+.contato-lista span {
+  font-family: var(--font-title);
+  font-size: 0.68rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.contato-lista a:not(.btn) {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  color: var(--offwhite);
+  overflow-wrap: anywhere;
+}
+
+.contato-lista a:not(.btn):hover,
+.contato-lista a:not(.btn):focus-visible {
+  color: var(--gold);
+}
+
+.contato-lista a:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@media (max-width: 1000px) {
+  .bairros-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 800px) {
+  .hero {
+    align-items: stretch;
+    min-height: 0;
+    padding: 2.3rem 0 1.5rem;
+    background-image:
+      linear-gradient(180deg, rgba(11, 35, 64, 0.8) 0%, rgba(11, 35, 64, 0.92) 100%),
+      url("/assets/imoveis/imovel-01-1.jpg");
+  }
+
+  .hero-busca {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .hero-busca .btn {
+    width: 100%;
+    justify-self: stretch;
+  }
+
+  .stats-grid {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .stat + .stat {
+    margin-top: 0.85rem;
+    padding: 0.85rem 0 0;
+    border-left: 0;
+    border-top: 1px solid rgba(212, 166, 66, 0.4);
+  }
+
+  .section-head {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .section-head .link-discreto {
+    grid-column: 1;
+    grid-row: 4;
+    justify-self: start;
+    margin-top: 0.15rem;
+  }
+
+  .destaques-trilho {
+    grid-auto-columns: minmax(78%, 85%);
+  }
+
+  .bairros-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .contato-inner {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .destaque-card,
+  .bairro-foto img,
+  .btn {
+    transition: none;
+  }
+
+  .destaque-card:hover,
+  .destaque-card:focus-visible,
+  .bairro-card:hover img,
+  .bairro-card:focus-visible img {
+    transform: none;
+  }
+}

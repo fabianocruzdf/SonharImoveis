@@ -1,0 +1,911 @@
+[
+  {
+    "id": 1,
+    "titulo": "Apartamento frente-mar em Ponta Negra",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Rua das Tartarugas, 142",
+    "lat": -5.8746,
+    "lng": -35.1789,
+    "preco": 4800,
+    "condominio": 920,
+    "area": 86,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Apartamento iluminado a poucos minutos da praia, com varanda e vista parcial do mar.",
+    "comodidades": [
+      "Varanda",
+      "Piscina",
+      "Portaria 24h",
+      "Elevador",
+      "Área gourmet"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-01-1.jpg",
+      "/assets/imoveis/imovel-01-2.jpg",
+      "/assets/imoveis/imovel-01-3.jpg"
+    ]
+  },
+  {
+    "id": 2,
+    "titulo": "Cobertura duplex na orla de Ponta Negra",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Rua dos Corais, 58",
+    "lat": -5.8812,
+    "lng": -35.1794,
+    "preco": 980000,
+    "condominio": 1450,
+    "area": 142,
+    "quartos": 3,
+    "banheiros": 3,
+    "vagas": 2,
+    "descricao": "Cobertura com terraço amplo, churrasqueira privativa e fácil acesso ao calçadão.",
+    "comodidades": [
+      "Terraço",
+      "Churrasqueira",
+      "Piscina",
+      "Academia",
+      "2 vagas"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-02-1.jpg",
+      "/assets/imoveis/imovel-02-2.jpg",
+      "/assets/imoveis/imovel-02-3.jpg"
+    ]
+  },
+  {
+    "id": 3,
+    "titulo": "Casa térrea com quintal em Ponta Negra",
+    "finalidade": "alugar",
+    "tipo": "casa",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Rua do Coqueiral, 310",
+    "lat": -5.8769,
+    "lng": -35.1851,
+    "preco": 4200,
+    "condominio": 0,
+    "area": 160,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Casa ventilada, quintal arborizado e rua tranquila próxima a padarias e escolas.",
+    "comodidades": [
+      "Quintal",
+      "Área de serviço",
+      "Garagem coberta",
+      "Churrasqueira"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-03-1.jpg",
+      "/assets/imoveis/imovel-03-2.jpg",
+      "/assets/imoveis/imovel-03-3.jpg"
+    ]
+  },
+  {
+    "id": 4,
+    "titulo": "Studio mobiliado perto da Vila de Ponta Negra",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Travessa do Farol, 27",
+    "lat": -5.8854,
+    "lng": -35.1808,
+    "preco": 2200,
+    "condominio": 480,
+    "area": 38,
+    "quartos": 1,
+    "banheiros": 1,
+    "vagas": 1,
+    "descricao": "Studio mobiliado, ideal para quem busca praticidade e vida a pé no bairro.",
+    "comodidades": [
+      "Mobiliado",
+      "Ar-condicionado",
+      "Portaria 24h",
+      "Elevador"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-04-1.jpg",
+      "/assets/imoveis/imovel-04-2.jpg",
+      "/assets/imoveis/imovel-04-3.jpg"
+    ]
+  },
+  {
+    "id": 5,
+    "titulo": "Casa em condomínio fechado em Ponta Negra",
+    "finalidade": "comprar",
+    "tipo": "casa",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Rua das Andorinhas, 88",
+    "lat": -5.8721,
+    "lng": -35.1876,
+    "preco": 1250000,
+    "condominio": 780,
+    "area": 220,
+    "quartos": 4,
+    "banheiros": 4,
+    "vagas": 3,
+    "descricao": "Casa ampla em condomínio, com suíte master, piscina e espaço gourmet.",
+    "comodidades": [
+      "Piscina",
+      "Suíte master",
+      "Espaço gourmet",
+      "Condomínio fechado",
+      "Área de lazer"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-05-1.jpg",
+      "/assets/imoveis/imovel-05-2.jpg",
+      "/assets/imoveis/imovel-05-3.jpg"
+    ]
+  },
+  {
+    "id": 6,
+    "titulo": "Apartamento 3 quartos em Ponta Negra",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Rua Poço da Panela, 205",
+    "lat": -5.8798,
+    "lng": -35.1824,
+    "preco": 620000,
+    "condominio": 710,
+    "area": 98,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Planta bem distribuída, sala em dois ambientes e condomínio com lazer completo.",
+    "comodidades": [
+      "Piscina",
+      "Salão de festas",
+      "Playground",
+      "Elevador",
+      "Portaria 24h"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-06-1.jpg",
+      "/assets/imoveis/imovel-06-2.jpg",
+      "/assets/imoveis/imovel-06-3.jpg"
+    ]
+  },
+  {
+    "id": 7,
+    "titulo": "Apartamento 2 quartos no alto de Ponta Negra",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Rua da Jangada, 76",
+    "lat": -5.8878,
+    "lng": -35.1836,
+    "preco": 3100,
+    "condominio": 640,
+    "area": 72,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Unidade no 6º andar, com sol da manhã e comércio de bairro na porta.",
+    "comodidades": [
+      "Varanda",
+      "Elevador",
+      "Playground",
+      "Bicicletário"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-07-1.jpg",
+      "/assets/imoveis/imovel-07-2.jpg",
+      "/assets/imoveis/imovel-07-3.jpg"
+    ]
+  },
+  {
+    "id": 8,
+    "titulo": "Casa duplex com área gourmet em Ponta Negra",
+    "finalidade": "alugar",
+    "tipo": "casa",
+    "bairro": "Ponta Negra",
+    "cidade": "Natal",
+    "endereco": "Rua das Dunas, 419",
+    "lat": -5.8818,
+    "lng": -35.1862,
+    "preco": 6800,
+    "condominio": 0,
+    "area": 190,
+    "quartos": 4,
+    "banheiros": 3,
+    "vagas": 2,
+    "descricao": "Duplex recém-pintado, suíte com closet e área gourmet nos fundos.",
+    "comodidades": [
+      "Área gourmet",
+      "Closet",
+      "Quintal",
+      "Ar-condicionado",
+      "Escritório"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-08-1.jpg",
+      "/assets/imoveis/imovel-08-2.jpg",
+      "/assets/imoveis/imovel-08-3.jpg"
+    ]
+  },
+  {
+    "id": 9,
+    "titulo": "Apartamento com varanda em Capim Macio",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Capim Macio",
+    "cidade": "Natal",
+    "endereco": "Rua Serra do Mel, 154",
+    "lat": -5.8496,
+    "lng": -35.2048,
+    "preco": 2800,
+    "condominio": 590,
+    "area": 68,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Apartamento bem localizado, próximo a escolas, mercados e à Roberto Freire.",
+    "comodidades": [
+      "Varanda",
+      "Elevador",
+      "Portaria 24h",
+      "Salão de festas"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-09-1.jpg",
+      "/assets/imoveis/imovel-09-2.jpg",
+      "/assets/imoveis/imovel-09-3.jpg"
+    ]
+  },
+  {
+    "id": 10,
+    "titulo": "Casa ampla em Capim Macio",
+    "finalidade": "comprar",
+    "tipo": "casa",
+    "bairro": "Capim Macio",
+    "cidade": "Natal",
+    "endereco": "Rua Monte das Gameleiras, 92",
+    "lat": -5.8544,
+    "lng": -35.2096,
+    "preco": 890000,
+    "condominio": 0,
+    "area": 210,
+    "quartos": 4,
+    "banheiros": 3,
+    "vagas": 3,
+    "descricao": "Casa de família com jardim frontal, sala ampla e três vagas na garagem.",
+    "comodidades": [
+      "Jardim",
+      "Escritório",
+      "Área de serviço",
+      "Churrasqueira",
+      "3 vagas"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-10-1.jpg",
+      "/assets/imoveis/imovel-10-2.jpg",
+      "/assets/imoveis/imovel-10-3.jpg"
+    ]
+  },
+  {
+    "id": 11,
+    "titulo": "Apartamento 3 suítes em Capim Macio",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Capim Macio",
+    "cidade": "Natal",
+    "endereco": "Rua Serra de Santana, 61",
+    "lat": -5.8513,
+    "lng": -35.2064,
+    "preco": 740000,
+    "condominio": 860,
+    "area": 110,
+    "quartos": 3,
+    "banheiros": 3,
+    "vagas": 2,
+    "descricao": "Três suítes, cozinha planejada e lazer completo no condomínio.",
+    "comodidades": [
+      "3 suítes",
+      "Cozinha planejada",
+      "Piscina",
+      "Academia",
+      "Espaço kids"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-11-1.jpg",
+      "/assets/imoveis/imovel-11-2.jpg",
+      "/assets/imoveis/imovel-11-3.jpg"
+    ]
+  },
+  {
+    "id": 12,
+    "titulo": "Casa térrea para alugar em Capim Macio",
+    "finalidade": "alugar",
+    "tipo": "casa",
+    "bairro": "Capim Macio",
+    "cidade": "Natal",
+    "endereco": "Rua Vale do Açu, 228",
+    "lat": -5.8561,
+    "lng": -35.2118,
+    "preco": 3500,
+    "condominio": 0,
+    "area": 145,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Casa térrea com quintal e fácil acesso a padarias e restaurantes do bairro.",
+    "comodidades": [
+      "Quintal",
+      "Garagem",
+      "Área de serviço",
+      "Pet friendly"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-12-1.jpg",
+      "/assets/imoveis/imovel-12-2.jpg",
+      "/assets/imoveis/imovel-12-3.jpg"
+    ]
+  },
+  {
+    "id": 13,
+    "titulo": "Apartamento 1 quarto em Capim Macio",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Capim Macio",
+    "cidade": "Natal",
+    "endereco": "Rua Serra do Martins, 19",
+    "lat": -5.8478,
+    "lng": -35.2086,
+    "preco": 1950,
+    "condominio": 420,
+    "area": 46,
+    "quartos": 1,
+    "banheiros": 1,
+    "vagas": 1,
+    "descricao": "Opção compacta e econômica, com portaria e vaga coberta.",
+    "comodidades": [
+      "Portaria 24h",
+      "Vaga coberta",
+      "Elevador",
+      "Lavanderia coletiva"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-13-1.jpg",
+      "/assets/imoveis/imovel-13-2.jpg",
+      "/assets/imoveis/imovel-13-3.jpg"
+    ]
+  },
+  {
+    "id": 14,
+    "titulo": "Apartamento garden em Capim Macio",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Capim Macio",
+    "cidade": "Natal",
+    "endereco": "Rua Serra da Formiga, 133",
+    "lat": -5.8532,
+    "lng": -35.2037,
+    "preco": 510000,
+    "condominio": 680,
+    "area": 92,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Garden com quintal privativo, dois quartos e condomínio arborizado.",
+    "comodidades": [
+      "Garden",
+      "Quintal privativo",
+      "Piscina",
+      "Churrasqueira coletiva"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-14-1.jpg",
+      "/assets/imoveis/imovel-14-2.jpg",
+      "/assets/imoveis/imovel-14-3.jpg"
+    ]
+  },
+  {
+    "id": 15,
+    "titulo": "Casa em condomínio em Nova Parnamirim",
+    "finalidade": "alugar",
+    "tipo": "casa",
+    "bairro": "Nova Parnamirim",
+    "cidade": "Parnamirim",
+    "endereco": "Rua dos Ipês, 45",
+    "lat": -5.8854,
+    "lng": -35.2048,
+    "preco": 3200,
+    "condominio": 450,
+    "area": 130,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Casa em condomínio com área de lazer, segurança e ruas internas tranquilas.",
+    "comodidades": [
+      "Condomínio fechado",
+      "Piscina coletiva",
+      "Playground",
+      "Portaria 24h"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-15-1.jpg",
+      "/assets/imoveis/imovel-15-2.jpg",
+      "/assets/imoveis/imovel-15-3.jpg"
+    ]
+  },
+  {
+    "id": 16,
+    "titulo": "Apartamento novo em Nova Parnamirim",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Nova Parnamirim",
+    "cidade": "Parnamirim",
+    "endereco": "Rua Campo das Flores, 180",
+    "lat": -5.8886,
+    "lng": -35.2016,
+    "preco": 365000,
+    "condominio": 390,
+    "area": 62,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Empreendimento recente, planta funcional e condomínio com área gourmet.",
+    "comodidades": [
+      "Área gourmet",
+      "Elevador",
+      "Playground",
+      "Bicicletário"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-16-1.jpg",
+      "/assets/imoveis/imovel-16-2.jpg",
+      "/assets/imoveis/imovel-16-3.jpg"
+    ]
+  },
+  {
+    "id": 17,
+    "titulo": "Casa com piscina em Nova Parnamirim",
+    "finalidade": "comprar",
+    "tipo": "casa",
+    "bairro": "Nova Parnamirim",
+    "cidade": "Parnamirim",
+    "endereco": "Rua Bosque das Palmeiras, 72",
+    "lat": -5.8868,
+    "lng": -35.2094,
+    "preco": 780000,
+    "condominio": 520,
+    "area": 240,
+    "quartos": 4,
+    "banheiros": 4,
+    "vagas": 3,
+    "descricao": "Casa de alto padrão com piscina, suíte com closet e varanda gourmet.",
+    "comodidades": [
+      "Piscina",
+      "Closet",
+      "Varanda gourmet",
+      "Escritório",
+      "Jardim"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-17-1.jpg",
+      "/assets/imoveis/imovel-17-2.jpg",
+      "/assets/imoveis/imovel-17-3.jpg"
+    ]
+  },
+  {
+    "id": 18,
+    "titulo": "Casa térrea em rua calma de Nova Parnamirim",
+    "finalidade": "alugar",
+    "tipo": "casa",
+    "bairro": "Nova Parnamirim",
+    "cidade": "Parnamirim",
+    "endereco": "Rua Recanto Verde, 96",
+    "lat": -5.8912,
+    "lng": -35.2066,
+    "preco": 2700,
+    "condominio": 0,
+    "area": 120,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Casa térrea arejada, quintal com espaço para pets e vizinhança residencial.",
+    "comodidades": [
+      "Quintal",
+      "Pet friendly",
+      "Garagem",
+      "Área de serviço"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-18-1.jpg",
+      "/assets/imoveis/imovel-18-2.jpg",
+      "/assets/imoveis/imovel-18-3.jpg"
+    ]
+  },
+  {
+    "id": 19,
+    "titulo": "Apartamento 2 quartos em Nova Parnamirim",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Nova Parnamirim",
+    "cidade": "Parnamirim",
+    "endereco": "Rua Parque dos Eucaliptos, 34",
+    "lat": -5.8838,
+    "lng": -35.2112,
+    "preco": 1850,
+    "condominio": 350,
+    "area": 55,
+    "quartos": 2,
+    "banheiros": 1,
+    "vagas": 1,
+    "descricao": "Apartamento prático, próximo a escolas e ao comércio de Nova Parnamirim.",
+    "comodidades": [
+      "Portaria",
+      "Playground",
+      "Salão de festas"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-19-1.jpg",
+      "/assets/imoveis/imovel-19-2.jpg",
+      "/assets/imoveis/imovel-19-3.jpg"
+    ]
+  },
+  {
+    "id": 20,
+    "titulo": "Casa duplex em Nova Parnamirim",
+    "finalidade": "comprar",
+    "tipo": "casa",
+    "bairro": "Nova Parnamirim",
+    "cidade": "Parnamirim",
+    "endereco": "Rua Alameda das Acácias, 118",
+    "lat": -5.8888,
+    "lng": -35.2108,
+    "preco": 620000,
+    "condominio": 0,
+    "area": 175,
+    "quartos": 3,
+    "banheiros": 3,
+    "vagas": 2,
+    "descricao": "Duplex com três suítes, sala integrada e churrasqueira nos fundos.",
+    "comodidades": [
+      "3 suítes",
+      "Churrasqueira",
+      "Sala integrada",
+      "Lavabo"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-20-1.jpg",
+      "/assets/imoveis/imovel-20-2.jpg",
+      "/assets/imoveis/imovel-20-3.jpg"
+    ]
+  },
+  {
+    "id": 21,
+    "titulo": "Apartamento próximo à UFRN em Lagoa Nova",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Lagoa Nova",
+    "cidade": "Natal",
+    "endereco": "Rua Bosque da Lagoa, 240",
+    "lat": -5.8264,
+    "lng": -35.2091,
+    "preco": 455000,
+    "condominio": 620,
+    "area": 78,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Boa opção para quem estuda ou trabalha na região da UFRN e da Prudente.",
+    "comodidades": [
+      "Elevador",
+      "Portaria 24h",
+      "Academia",
+      "Bicicletário"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-21-1.jpg",
+      "/assets/imoveis/imovel-21-2.jpg",
+      "/assets/imoveis/imovel-21-3.jpg"
+    ]
+  },
+  {
+    "id": 22,
+    "titulo": "Casa residencial em Lagoa Nova",
+    "finalidade": "alugar",
+    "tipo": "casa",
+    "bairro": "Lagoa Nova",
+    "cidade": "Natal",
+    "endereco": "Rua dos Tororós, 67",
+    "lat": -5.8296,
+    "lng": -35.2138,
+    "preco": 3900,
+    "condominio": 0,
+    "area": 155,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Casa em rua residencial, com escritório e fácil acesso a hospitais da região.",
+    "comodidades": [
+      "Escritório",
+      "Quintal",
+      "Garagem coberta",
+      "Ar-condicionado"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-22-1.jpg",
+      "/assets/imoveis/imovel-22-2.jpg",
+      "/assets/imoveis/imovel-22-3.jpg"
+    ]
+  },
+  {
+    "id": 23,
+    "titulo": "Apartamento 3 quartos em Lagoa Nova",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Lagoa Nova",
+    "cidade": "Natal",
+    "endereco": "Rua Jardim Universitário, 512",
+    "lat": -5.8251,
+    "lng": -35.2114,
+    "preco": 3400,
+    "condominio": 740,
+    "area": 94,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Apartamento espaçoso, condomínio com lazer e comércio variado ao redor.",
+    "comodidades": [
+      "Piscina",
+      "Salão de festas",
+      "Elevador",
+      "2 vagas"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-23-1.jpg",
+      "/assets/imoveis/imovel-23-2.jpg",
+      "/assets/imoveis/imovel-23-3.jpg"
+    ]
+  },
+  {
+    "id": 24,
+    "titulo": "Apartamento alto padrão em Candelária",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Candelária",
+    "cidade": "Natal",
+    "endereco": "Rua Jardim Candelária, 89",
+    "lat": -5.8407,
+    "lng": -35.2144,
+    "preco": 820000,
+    "condominio": 980,
+    "area": 118,
+    "quartos": 3,
+    "banheiros": 3,
+    "vagas": 2,
+    "descricao": "Unidade reformada, vista livre e condomínio com academia e piscina.",
+    "comodidades": [
+      "Vista livre",
+      "Academia",
+      "Piscina",
+      "Varanda gourmet",
+      "Portaria 24h"
+    ],
+    "destaque": true,
+    "fotos": [
+      "/assets/imoveis/imovel-24-1.jpg",
+      "/assets/imoveis/imovel-24-2.jpg",
+      "/assets/imoveis/imovel-24-3.jpg"
+    ]
+  },
+  {
+    "id": 25,
+    "titulo": "Casa com jardim em Candelária",
+    "finalidade": "comprar",
+    "tipo": "casa",
+    "bairro": "Candelária",
+    "cidade": "Natal",
+    "endereco": "Rua Recanto da Paz, 41",
+    "lat": -5.8439,
+    "lng": -35.2182,
+    "preco": 1100000,
+    "condominio": 0,
+    "area": 260,
+    "quartos": 4,
+    "banheiros": 4,
+    "vagas": 3,
+    "descricao": "Casa ampla em Candelária, com jardim, escritório e área gourmet coberta.",
+    "comodidades": [
+      "Jardim",
+      "Escritório",
+      "Área gourmet",
+      "Dependência",
+      "3 vagas"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-25-1.jpg",
+      "/assets/imoveis/imovel-25-2.jpg",
+      "/assets/imoveis/imovel-25-3.jpg"
+    ]
+  },
+  {
+    "id": 26,
+    "titulo": "Casa em condomínio no Pitimbu",
+    "finalidade": "alugar",
+    "tipo": "casa",
+    "bairro": "Pitimbu",
+    "cidade": "Natal",
+    "endereco": "Rua Lagoa do Pitimbu, 53",
+    "lat": -5.8668,
+    "lng": -35.2306,
+    "preco": 4500,
+    "condominio": 610,
+    "area": 180,
+    "quartos": 3,
+    "banheiros": 3,
+    "vagas": 2,
+    "descricao": "Casa em condomínio arborizado, com lazer e segurança 24 horas.",
+    "comodidades": [
+      "Condomínio fechado",
+      "Piscina coletiva",
+      "Quadra",
+      "Portaria 24h"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-26-1.jpg",
+      "/assets/imoveis/imovel-26-2.jpg",
+      "/assets/imoveis/imovel-26-3.jpg"
+    ]
+  },
+  {
+    "id": 27,
+    "titulo": "Apartamento 2 quartos no Pitimbu",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Pitimbu",
+    "cidade": "Natal",
+    "endereco": "Rua dos Cajueiros, 170",
+    "lat": -5.8694,
+    "lng": -35.2342,
+    "preco": 298000,
+    "condominio": 410,
+    "area": 64,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Apartamento com bom custo-benefício, perto de escolas e padarias do Pitimbu.",
+    "comodidades": [
+      "Elevador",
+      "Playground",
+      "Salão de festas",
+      "Portaria"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-27-1.jpg",
+      "/assets/imoveis/imovel-27-2.jpg",
+      "/assets/imoveis/imovel-27-3.jpg"
+    ]
+  },
+  {
+    "id": 28,
+    "titulo": "Apartamento 2 quartos em Neópolis",
+    "finalidade": "alugar",
+    "tipo": "apartamento",
+    "bairro": "Neópolis",
+    "cidade": "Natal",
+    "endereco": "Rua das Acácias, 101",
+    "lat": -5.8658,
+    "lng": -35.2096,
+    "preco": 2400,
+    "condominio": 510,
+    "area": 70,
+    "quartos": 2,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Apartamento silencioso, com varanda e comércio de bairro a poucos metros.",
+    "comodidades": [
+      "Varanda",
+      "Elevador",
+      "Portaria 24h",
+      "Área de lazer"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-28-1.jpg",
+      "/assets/imoveis/imovel-28-2.jpg",
+      "/assets/imoveis/imovel-28-3.jpg"
+    ]
+  },
+  {
+    "id": 29,
+    "titulo": "Casa térrea em Neópolis",
+    "finalidade": "comprar",
+    "tipo": "casa",
+    "bairro": "Neópolis",
+    "cidade": "Natal",
+    "endereco": "Rua dos Ipês Amarelos, 28",
+    "lat": -5.8684,
+    "lng": -35.2124,
+    "preco": 695000,
+    "condominio": 0,
+    "area": 168,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 2,
+    "descricao": "Casa térrea bem conservada, com quintal e rua residencial em Neópolis.",
+    "comodidades": [
+      "Quintal",
+      "Garagem",
+      "Área de serviço",
+      "Churrasqueira"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-29-1.jpg",
+      "/assets/imoveis/imovel-29-2.jpg",
+      "/assets/imoveis/imovel-29-3.jpg"
+    ]
+  },
+  {
+    "id": 30,
+    "titulo": "Apartamento com vista livre em Nova Descoberta",
+    "finalidade": "comprar",
+    "tipo": "apartamento",
+    "bairro": "Nova Descoberta",
+    "cidade": "Natal",
+    "endereco": "Rua Alto da Colina, 315",
+    "lat": -5.8274,
+    "lng": -35.1978,
+    "preco": 540000,
+    "condominio": 690,
+    "area": 84,
+    "quartos": 3,
+    "banheiros": 2,
+    "vagas": 1,
+    "descricao": "Apartamento no alto do bairro, com vista livre e fácil acesso à Salgado Filho.",
+    "comodidades": [
+      "Vista livre",
+      "Elevador",
+      "Portaria 24h",
+      "Salão de festas"
+    ],
+    "destaque": false,
+    "fotos": [
+      "/assets/imoveis/imovel-30-1.jpg",
+      "/assets/imoveis/imovel-30-2.jpg",
+      "/assets/imoveis/imovel-30-3.jpg"
+    ]
+  }
+]

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sonhar Imóveis | Zona Sul de Natal</title>
+    <meta
+      name="description"
+      content="Sonhar Imóveis: mais que imóveis, conquistamos sonhos com você. Atuação na Zona Sul de Natal e em Nova Parnamirim."
+    />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preload" as="image" href="/assets/imoveis/imovel-01-1.jpg" />
+    <link rel="stylesheet" href="/src/css/base.css" />
+    <link rel="stylesheet" href="/src/css/home.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="Sonhar Imóveis — início">
+          <img src="/assets/brand/simbolo.png" alt="" width="58" height="29" />
+          <span class="brand-text">
+            <strong>Sonhar</strong>
+            <span>Imóveis</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="menu-principal" aria-label="Principal">
+          <a href="/">Início</a>
+          <a href="/imoveis">Imóveis</a>
+          <a href="/sobre">Sobre</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo">
+      <section class="hero" aria-labelledby="hero-titulo">
+        <div class="wrap hero-inner">
+          <h1 id="hero-titulo">Mais que imóveis, conquistamos sonhos com você.</h1>
+          <p class="hero-lead">
+            A Sonhar Imóveis atua na Zona Sul de Natal e em Nova Parnamirim.
+          </p>
+          <form
+            id="busca-home"
+            class="hero-busca"
+            action="/imoveis"
+            method="get"
+            aria-label="Buscar imóveis"
+          >
+            <div class="hero-campo">
+              <label for="busca-finalidade">Finalidade</label>
+              <select id="busca-finalidade" name="finalidade">
+                <option value="">Todas</option>
+                <option value="alugar">Alugar</option>
+                <option value="comprar">Comprar</option>
+              </select>
+            </div>
+            <div class="hero-campo">
+              <label for="busca-tipo">Tipo</label>
+              <select id="busca-tipo" name="tipo">
+                <option value="">Todos</option>
+                <option value="casa">Casa</option>
+                <option value="apartamento">Apartamento</option>
+              </select>
+            </div>
+            <div class="hero-campo">
+              <label for="busca-bairro">Bairro</label>
+              <select id="busca-bairro" name="bairro">
+                <option value="">Todos</option>
+                <option value="Lagoa Nova">Lagoa Nova</option>
+                <option value="Nova Descoberta">Nova Descoberta</option>
+                <option value="Candelária">Candelária</option>
+                <option value="Capim Macio">Capim Macio</option>
+                <option value="Pitimbu">Pitimbu</option>
+                <option value="Neópolis">Neópolis</option>
+                <option value="Ponta Negra">Ponta Negra</option>
+                <option value="Nova Parnamirim">Nova Parnamirim</option>
+              </select>
+            </div>
+            <button class="btn btn-gold" type="submit">Buscar</button>
+          </form>
+        </div>
+      </section>
+
+      <section class="stats" aria-label="Carteira na região">
+        <ul class="wrap stats-grid">
+          <li class="stat">
+            <strong id="stat-imoveis">—</strong>
+            <span>imóveis na carteira</span>
+          </li>
+          <li class="stat">
+            <strong id="stat-bairros">—</strong>
+            <span>bairros com imóveis</span>
+          </li>
+          <li class="stat stat-area">
+            <strong>Zona Sul e Nova Parnamirim</strong>
+            <span>área de atuação</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="home-section destaques" aria-labelledby="titulo-destaques">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Seleção</p>
+              <h2 id="titulo-destaques">Imóveis em destaque</h2>
+              <p class="section-lead">Uma seleção da carteira para começar a busca.</p>
+            </div>
+            <a class="link-discreto" href="/imoveis">Ver todos</a>
+          </div>
+          <ul
+            id="lista-destaques"
+            class="destaques-trilho"
+            tabindex="0"
+            aria-label="Imóveis em destaque. Use as setas para rolar."
+          ></ul>
+          <p id="destaques-vazio" class="vazio" hidden>Nenhum imóvel em destaque no momento.</p>
+        </div>
+      </section>
+
+      <section class="home-section bairros" aria-labelledby="titulo-bairros">
+        <div class="wrap">
+          <div class="section-head">
+            <div>
+              <p class="section-kicker">Região</p>
+              <h2 id="titulo-bairros">Bairros</h2>
+              <p class="section-lead">
+                Oito bairros da Zona Sul e de Nova Parnamirim, com a carteira de cada um.
+              </p>
+            </div>
+            <a class="link-discreto" href="/imoveis">Ver no mapa</a>
+          </div>
+          <ul id="lista-bairros" class="bairros-grid"></ul>
+        </div>
+      </section>
+
+      <section class="contato-faixa" aria-labelledby="titulo-contato">
+        <div class="wrap contato-inner">
+          <div>
+            <p class="section-kicker">Por que a Sonhar</p>
+            <h2 id="titulo-contato">Atendimento próximo em cada etapa.</h2>
+            <p>
+              Alugar ou comprar com escuta atenta, na Zona Sul de Natal e em Nova Parnamirim.
+            </p>
+          </div>
+          <ul class="contato-lista">
+            <li>
+              <span>Telefone</span>
+              <a href="tel:+5584991653336">(84) 99165-3336</a>
+            </li>
+            <li>
+              <span>E-mail</span>
+              <a href="mailto:contato@sonharimoveis.site">contato@sonharimoveis.site</a>
+            </li>
+            <li>
+              <a class="btn btn-gold" href="/sobre">Conheça a Sonhar</a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <img
+              src="/assets/brand/logo-principal-claro.png"
+              alt="Sonhar Imóveis"
+              width="220"
+              height="141"
+            />
+            <p>Realizando sonhos, construindo histórias.</p>
+          </div>
+          <div>
+            <h2>Contato</h2>
+            <ul class="footer-list">
+              <li><a href="tel:+5584991653336">(84) 99165-3336</a></li>
+              <li>
+                <a href="mailto:contato@sonharimoveis.site">contato@sonharimoveis.site</a>
+              </li>
+              <li>
+                <a href="https://sonharimoveis.site">sonharimoveis.site</a>
+              </li>
+            </ul>
+          </div>
+          <div>
+            <h2>Onde estamos</h2>
+            <ul class="footer-list">
+              <li>Natal, RN</li>
+              <li>Zona Sul e Nova Parnamirim</li>
+              <li><a href="/imoveis">Ver imóveis</a></li>
+              <li><a href="/sobre">Sobre a imobiliária</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <span>© <span data-year>2026</span> Sonhar Imóveis</span>
+          <span>Mais que imóveis, conquistamos sonhos com você.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script type="module" src="/src/js/nav.js"></script>
+    <script type="module" src="/src/js/home.js"></script>
+  </body>
+</html>

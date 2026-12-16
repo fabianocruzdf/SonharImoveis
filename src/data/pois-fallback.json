@@ -1,0 +1,3314 @@
+[
+  {
+    "nome": "Balãozinho Mágico",
+    "tipo": "escola",
+    "lat": -5.814107,
+    "lng": -35.200705
+  },
+  {
+    "nome": "Call",
+    "tipo": "escola",
+    "lat": -5.834811,
+    "lng": -35.212645
+  },
+  {
+    "nome": "CAP Hipócrates",
+    "tipo": "escola",
+    "lat": -5.846454,
+    "lng": -35.213092
+  },
+  {
+    "nome": "Casa Talento Escola de Música",
+    "tipo": "escola",
+    "lat": -5.819745,
+    "lng": -35.206278
+  },
+  {
+    "nome": "CEI",
+    "tipo": "escola",
+    "lat": -5.816136,
+    "lng": -35.209928
+  },
+  {
+    "nome": "CEI",
+    "tipo": "escola",
+    "lat": -5.83959,
+    "lng": -35.207998
+  },
+  {
+    "nome": "CEI Mirassol 1",
+    "tipo": "escola",
+    "lat": -5.838309,
+    "lng": -35.207701
+  },
+  {
+    "nome": "CEI Mirassol 2",
+    "tipo": "escola",
+    "lat": -5.839574,
+    "lng": -35.208
+  },
+  {
+    "nome": "CEI Zona Sul",
+    "tipo": "escola",
+    "lat": -5.878671,
+    "lng": -35.216539
+  },
+  {
+    "nome": "Célula Educacional",
+    "tipo": "escola",
+    "lat": -5.861975,
+    "lng": -35.20709
+  },
+  {
+    "nome": "Centro de Apoio Pedagógico para Atendimento às Pessoas com Deficiência Visual Professora Iapssara Aguiar",
+    "tipo": "escola",
+    "lat": -5.811534,
+    "lng": -35.222897
+  },
+  {
+    "nome": "Centro de Aprendizagem Sul",
+    "tipo": "escola",
+    "lat": -5.888746,
+    "lng": -35.176731
+  },
+  {
+    "nome": "Centro de Atenção Integral a Criança e ao Adolescente Lagoa Nova",
+    "tipo": "escola",
+    "lat": -5.823976,
+    "lng": -35.22242
+  },
+  {
+    "nome": "Centro de Educação de Jovens e Adultos Professor Reginaldo Teófilo",
+    "tipo": "escola",
+    "lat": -5.823208,
+    "lng": -35.222384
+  },
+  {
+    "nome": "Centro Educacional Tereza Lisieux",
+    "tipo": "escola",
+    "lat": -5.882306,
+    "lng": -35.201648
+  },
+  {
+    "nome": "Centro Educacional União",
+    "tipo": "escola",
+    "lat": -5.865867,
+    "lng": -35.221748
+  },
+  {
+    "nome": "Centro Estadual de Educação Especial",
+    "tipo": "escola",
+    "lat": -5.829059,
+    "lng": -35.21624
+  },
+  {
+    "nome": "Centro Infantil Prof. Lúcia Maria dos Santos",
+    "tipo": "escola",
+    "lat": -5.89793,
+    "lng": -35.204261
+  },
+  {
+    "nome": "Centro Infantil Romana Santiago",
+    "tipo": "escola",
+    "lat": -5.883518,
+    "lng": -35.240094
+  },
+  {
+    "nome": "Colégio Ação",
+    "tipo": "escola",
+    "lat": -5.87093,
+    "lng": -35.207166
+  },
+  {
+    "nome": "Colégio Executivo",
+    "tipo": "escola",
+    "lat": -5.874768,
+    "lng": -35.182764
+  },
+  {
+    "nome": "Colégio Extensivo",
+    "tipo": "escola",
+    "lat": -5.895609,
+    "lng": -35.195351
+  },
+  {
+    "nome": "Colégio Marie Jost",
+    "tipo": "escola",
+    "lat": -5.853239,
+    "lng": -35.225673
+  },
+  {
+    "nome": "Colégio Master",
+    "tipo": "escola",
+    "lat": -5.856413,
+    "lng": -35.205518
+  },
+  {
+    "nome": "Colégio Objetivo",
+    "tipo": "escola",
+    "lat": -5.817095,
+    "lng": -35.203258
+  },
+  {
+    "nome": "Colégio Paulo Henrique Terceiro",
+    "tipo": "escola",
+    "lat": -5.918232,
+    "lng": -35.269952
+  },
+  {
+    "nome": "Colégio PH3",
+    "tipo": "escola",
+    "lat": -5.918428,
+    "lng": -35.270029
+  },
+  {
+    "nome": "Colégio PH3",
+    "tipo": "escola",
+    "lat": -5.918717,
+    "lng": -35.270371
+  },
+  {
+    "nome": "Colégio PH3",
+    "tipo": "escola",
+    "lat": -5.918867,
+    "lng": -35.270325
+  },
+  {
+    "nome": "Conceito Colégio e Curso",
+    "tipo": "escola",
+    "lat": -5.88413,
+    "lng": -35.200134
+  },
+  {
+    "nome": "Contemporâneo",
+    "tipo": "escola",
+    "lat": -5.827695,
+    "lng": -35.206444
+  },
+  {
+    "nome": "Contemporâneo Cidade Verde",
+    "tipo": "escola",
+    "lat": -5.892272,
+    "lng": -35.196997
+  },
+  {
+    "nome": "Creche Escola Aquarela",
+    "tipo": "escola",
+    "lat": -5.825367,
+    "lng": -35.205226
+  },
+  {
+    "nome": "CTI Aluízio Alves",
+    "tipo": "escola",
+    "lat": -5.81529,
+    "lng": -35.20568
+  },
+  {
+    "nome": "Cursinho O Matemático",
+    "tipo": "escola",
+    "lat": -5.917107,
+    "lng": -35.268839
+  },
+  {
+    "nome": "Damásio Educacional",
+    "tipo": "escola",
+    "lat": -5.847739,
+    "lng": -35.206341
+  },
+  {
+    "nome": "Dentinho de Leite",
+    "tipo": "escola",
+    "lat": -5.822805,
+    "lng": -35.201381
+  },
+  {
+    "nome": "Escola Boa Ideia",
+    "tipo": "escola",
+    "lat": -5.874122,
+    "lng": -35.225065
+  },
+  {
+    "nome": "Escola Dom Nivaldo Monte",
+    "tipo": "escola",
+    "lat": -5.881164,
+    "lng": -35.238128
+  },
+  {
+    "nome": "Escola Estadual 12 de Outubro",
+    "tipo": "escola",
+    "lat": -5.815477,
+    "lng": -35.249617
+  },
+  {
+    "nome": "Escola Estadual Belém Câmara",
+    "tipo": "escola",
+    "lat": -5.826286,
+    "lng": -35.239841
+  },
+  {
+    "nome": "Escola Estadual Berilo Wanderley",
+    "tipo": "escola",
+    "lat": -5.869217,
+    "lng": -35.207
+  },
+  {
+    "nome": "Escola Estadual Castro Alves",
+    "tipo": "escola",
+    "lat": -5.822394,
+    "lng": -35.202605
+  },
+  {
+    "nome": "Escola Estadual Clara Camarão",
+    "tipo": "escola",
+    "lat": -5.822587,
+    "lng": -35.261195
+  },
+  {
+    "nome": "Escola Estadual de Educação em Tempo Integral Professor Joaquim Torres",
+    "tipo": "escola",
+    "lat": -5.821906,
+    "lng": -35.225832
+  },
+  {
+    "nome": "Escola Estadual Deputado Márcio Marinho",
+    "tipo": "escola",
+    "lat": -5.812594,
+    "lng": -35.244778
+  },
+  {
+    "nome": "Escola Estadual Desembargador Floriano Cavalcanti",
+    "tipo": "escola",
+    "lat": -5.841569,
+    "lng": -35.206537
+  },
+  {
+    "nome": "Escola Estadual Desembargador Regulo Tinoco",
+    "tipo": "escola",
+    "lat": -5.823797,
+    "lng": -35.213905
+  },
+  {
+    "nome": "Escola Estadual Djalma Aranha Marinho",
+    "tipo": "escola",
+    "lat": -5.869086,
+    "lng": -35.234364
+  },
+  {
+    "nome": "Escola Estadual Doutor Maia Neto",
+    "tipo": "escola",
+    "lat": -5.857779,
+    "lng": -35.207183
+  },
+  {
+    "nome": "Escola Estadual Doutor Manoel Villaça",
+    "tipo": "escola",
+    "lat": -5.818151,
+    "lng": -35.220471
+  },
+  {
+    "nome": "Escola Estadual Eliah Maia do Rego",
+    "tipo": "escola",
+    "lat": -5.923535,
+    "lng": -35.259806
+  },
+  {
+    "nome": "Escola Estadual Ferreira Itajubá",
+    "tipo": "escola",
+    "lat": -5.855478,
+    "lng": -35.209984
+  },
+  {
+    "nome": "Escola Estadual General Antônio Visingtainer Santos Rocha",
+    "tipo": "escola",
+    "lat": -5.809707,
+    "lng": -35.196
+  },
+  {
+    "nome": "Escola Estadual Governador Walfredo Gurgel",
+    "tipo": "escola",
+    "lat": -5.839052,
+    "lng": -35.21796
+  },
+  {
+    "nome": "Escola Estadual Hegesippo Reis",
+    "tipo": "escola",
+    "lat": -5.827451,
+    "lng": -35.202346
+  },
+  {
+    "nome": "Escola Estadual Jean Mermoz",
+    "tipo": "escola",
+    "lat": -5.816562,
+    "lng": -35.240981
+  },
+  {
+    "nome": "Escola Estadual Jerônimo de Albuquerque",
+    "tipo": "escola",
+    "lat": -5.883761,
+    "lng": -35.172814
+  },
+  {
+    "nome": "Escola Estadual Jorge Fernandes",
+    "tipo": "escola",
+    "lat": -5.828474,
+    "lng": -35.208465
+  },
+  {
+    "nome": "Escola Estadual Lauro de Castro",
+    "tipo": "escola",
+    "lat": -5.822276,
+    "lng": -35.235893
+  },
+  {
+    "nome": "Escola Estadual Lourdes Guilherme",
+    "tipo": "escola",
+    "lat": -5.866182,
+    "lng": -35.206427
+  },
+  {
+    "nome": "Escola Estadual Maria Cristina",
+    "tipo": "escola",
+    "lat": -5.926482,
+    "lng": -35.260411
+  },
+  {
+    "nome": "Escola Estadual Monsenhor Mata",
+    "tipo": "escola",
+    "lat": -5.822653,
+    "lng": -35.241923
+  },
+  {
+    "nome": "Escola Estadual Nestor Lima",
+    "tipo": "escola",
+    "lat": -5.811804,
+    "lng": -35.211766
+  },
+  {
+    "nome": "Escola Estadual Presidente Kennedy",
+    "tipo": "escola",
+    "lat": -5.818615,
+    "lng": -35.218637
+  },
+  {
+    "nome": "Escola Estadual Presidente Roosevelt",
+    "tipo": "escola",
+    "lat": -5.919693,
+    "lng": -35.260677
+  },
+  {
+    "nome": "Escola estadual prof Antônio Basílio de Souza",
+    "tipo": "escola",
+    "lat": -5.923991,
+    "lng": -35.266019
+  },
+  {
+    "nome": "Escola Estadual Professor Antônio Pinto de Medeiros",
+    "tipo": "escola",
+    "lat": -5.8562,
+    "lng": -35.240812
+  },
+  {
+    "nome": "Escola Estadual Professor Edgar Barbosa",
+    "tipo": "escola",
+    "lat": -5.818962,
+    "lng": -35.219411
+  },
+  {
+    "nome": "Escola Estadual Professor José Fernandes Machado",
+    "tipo": "escola",
+    "lat": -5.873712,
+    "lng": -35.189803
+  },
+  {
+    "nome": "Escola Estadual Professor Luís Antônio",
+    "tipo": "escola",
+    "lat": -5.836977,
+    "lng": -35.220363
+  },
+  {
+    "nome": "Escola Estadual Professor Luiz da Câmara Cascudo",
+    "tipo": "escola",
+    "lat": -5.833739,
+    "lng": -35.229601
+  },
+  {
+    "nome": "Escola Estadual Professora Judith Bezerra",
+    "tipo": "escola",
+    "lat": -5.820641,
+    "lng": -35.229918
+  },
+  {
+    "nome": "Escola Estadual Professora Maria Luíza Alves Costa",
+    "tipo": "escola",
+    "lat": -5.824156,
+    "lng": -35.253697
+  },
+  {
+    "nome": "Escola Estadual Professora Maria Queiroz",
+    "tipo": "escola",
+    "lat": -5.823265,
+    "lng": -35.254499
+  },
+  {
+    "nome": "Escola Estadual Raimundo Soares",
+    "tipo": "escola",
+    "lat": -5.822535,
+    "lng": -35.235326
+  },
+  {
+    "nome": "Escola Estadual Santos Dumont",
+    "tipo": "escola",
+    "lat": -5.919887,
+    "lng": -35.257322
+  },
+  {
+    "nome": "Escola Estadual Soldado Luiz Gonzaga",
+    "tipo": "escola",
+    "lat": -5.813081,
+    "lng": -35.230268
+  },
+  {
+    "nome": "Escola Estadual Stela Wanderley",
+    "tipo": "escola",
+    "lat": -5.870475,
+    "lng": -35.199823
+  },
+  {
+    "nome": "Escola Estadual União",
+    "tipo": "escola",
+    "lat": -5.82843,
+    "lng": -35.256155
+  },
+  {
+    "nome": "Escola Estadual União do Povo de Cidade Nova",
+    "tipo": "escola",
+    "lat": -5.835086,
+    "lng": -35.242359
+  },
+  {
+    "nome": "Escola Estadual Vigário Bartolomeu",
+    "tipo": "escola",
+    "lat": -5.817698,
+    "lng": -35.200821
+  },
+  {
+    "nome": "Escola Jornalista Rubens Manuel Lemos",
+    "tipo": "escola",
+    "lat": -5.883922,
+    "lng": -35.240221
+  },
+  {
+    "nome": "Escola Maria Francinete G. Maia",
+    "tipo": "escola",
+    "lat": -5.897506,
+    "lng": -35.203917
+  },
+  {
+    "nome": "Escola Municipa Professora Almerinda Bezerra Furtado",
+    "tipo": "escola",
+    "lat": -5.843689,
+    "lng": -35.273978
+  },
+  {
+    "nome": "Escola Municipal",
+    "tipo": "escola",
+    "lat": -5.891032,
+    "lng": -35.209789
+  },
+  {
+    "nome": "Escola Municipal Administrador Josafá Sisino Machado",
+    "tipo": "escola",
+    "lat": -5.88802,
+    "lng": -35.249583
+  },
+  {
+    "nome": "Escola municipal Augusto severo",
+    "tipo": "escola",
+    "lat": -5.916743,
+    "lng": -35.262601
+  },
+  {
+    "nome": "Escola Municipal Brigadeiro Eduardo Gomes",
+    "tipo": "escola",
+    "lat": -5.891569,
+    "lng": -35.196225
+  },
+  {
+    "nome": "Escola Municipal Celestino Pimentel",
+    "tipo": "escola",
+    "lat": -5.825292,
+    "lng": -35.236143
+  },
+  {
+    "nome": "Escola Municipal Djalma Maranhão",
+    "tipo": "escola",
+    "lat": -5.830111,
+    "lng": -35.247646
+  },
+  {
+    "nome": "Escola Municipal Estudante Emmanuel Bezerra",
+    "tipo": "escola",
+    "lat": -5.848402,
+    "lng": -35.255241
+  },
+  {
+    "nome": "Escola municipal Ivanira de Vasconcelos",
+    "tipo": "escola",
+    "lat": -5.924059,
+    "lng": -35.265465
+  },
+  {
+    "nome": "Escola Municipal Ivanira de Vasconcelos",
+    "tipo": "escola",
+    "lat": -5.924046,
+    "lng": -35.265498
+  },
+  {
+    "nome": "Escola Municipal João Gomes da Costa Neta",
+    "tipo": "escola",
+    "lat": -5.931409,
+    "lng": -35.238554
+  },
+  {
+    "nome": "Escola Municipal Manoel Machado",
+    "tipo": "escola",
+    "lat": -5.880309,
+    "lng": -35.250268
+  },
+  {
+    "nome": "Escola Municipal Neilza Gomes de Figueiredo (CMEI)",
+    "tipo": "escola",
+    "lat": -5.929675,
+    "lng": -35.256843
+  },
+  {
+    "nome": "Escola Municipal Oto de Brito Guerra",
+    "tipo": "escola",
+    "lat": -5.853771,
+    "lng": -35.246171
+  },
+  {
+    "nome": "Escola Municipal Professor Antônio Severiano",
+    "tipo": "escola",
+    "lat": -5.870528,
+    "lng": -35.214646
+  },
+  {
+    "nome": "Escola Municipal Professor Arnaldo Monteiro Bezerra",
+    "tipo": "escola",
+    "lat": -5.869048,
+    "lng": -35.197353
+  },
+  {
+    "nome": "Escola Municipal Professor Ascendino Henrique de Almeida Júnior",
+    "tipo": "escola",
+    "lat": -5.850042,
+    "lng": -35.239408
+  },
+  {
+    "nome": "Escola Municipal Professor Bernardo Nascimento",
+    "tipo": "escola",
+    "lat": -5.824661,
+    "lng": -35.253874
+  },
+  {
+    "nome": "Escola Municipal Professor Carlos Belo Moreno",
+    "tipo": "escola",
+    "lat": -5.863704,
+    "lng": -35.206902
+  },
+  {
+    "nome": "Escola Municipal Professor Francisco de Assis Varela Cavalcante",
+    "tipo": "escola",
+    "lat": -5.841444,
+    "lng": -35.275177
+  },
+  {
+    "nome": "Escola Municipal Professor Luiz Maranhão Filho",
+    "tipo": "escola",
+    "lat": -5.83243,
+    "lng": -35.240068
+  },
+  {
+    "nome": "Escola Municipal Professor Ulisses de Góis",
+    "tipo": "escola",
+    "lat": -5.825591,
+    "lng": -35.199587
+  },
+  {
+    "nome": "Escola Municipal Professor Veríssimo de Melo",
+    "tipo": "escola",
+    "lat": -5.825295,
+    "lng": -35.260901
+  },
+  {
+    "nome": "Escola Municipal Professor Zuza",
+    "tipo": "escola",
+    "lat": -5.814615,
+    "lng": -35.230982
+  },
+  {
+    "nome": "Escola Municipal Professora Ivonete Maciel",
+    "tipo": "escola",
+    "lat": -5.825185,
+    "lng": -35.234631
+  },
+  {
+    "nome": "Escola Municipal Professora Josefa Botelho",
+    "tipo": "escola",
+    "lat": -5.890894,
+    "lng": -35.169786
+  },
+  {
+    "nome": "Escola Municipal Professora Maria Cristina Osório Tavares",
+    "tipo": "escola",
+    "lat": -5.823755,
+    "lng": -35.258496
+  },
+  {
+    "nome": "Escola Municipal Professora Tereza Satsuqui Aoqui de Carvalho",
+    "tipo": "escola",
+    "lat": -5.854722,
+    "lng": -35.24633
+  },
+  {
+    "nome": "Escola Municipal São Francisco de Assis",
+    "tipo": "escola",
+    "lat": -5.8142,
+    "lng": -35.234859
+  },
+  {
+    "nome": "Escola Municipal Zeneide Igino de Moura",
+    "tipo": "escola",
+    "lat": -5.832917,
+    "lng": -35.240471
+  },
+  {
+    "nome": "Escola Paulo Freire",
+    "tipo": "escola",
+    "lat": -5.854051,
+    "lng": -35.261138
+  },
+  {
+    "nome": "Estrela de Natal",
+    "tipo": "escola",
+    "lat": -5.867053,
+    "lng": -35.210559
+  },
+  {
+    "nome": "FACEX",
+    "tipo": "escola",
+    "lat": -5.851113,
+    "lng": -35.207774
+  },
+  {
+    "nome": "Facex Unidade 1",
+    "tipo": "escola",
+    "lat": -5.851085,
+    "lng": -35.207485
+  },
+  {
+    "nome": "Facex Unidade 2",
+    "tipo": "escola",
+    "lat": -5.851532,
+    "lng": -35.207212
+  },
+  {
+    "nome": "Facex Unidade 3",
+    "tipo": "escola",
+    "lat": -5.851303,
+    "lng": -35.207026
+  },
+  {
+    "nome": "Fênix",
+    "tipo": "escola",
+    "lat": -5.927635,
+    "lng": -35.269858
+  },
+  {
+    "nome": "Gênesis colégio e curso",
+    "tipo": "escola",
+    "lat": -5.921318,
+    "lng": -35.261998
+  },
+  {
+    "nome": "Ícaro",
+    "tipo": "escola",
+    "lat": -5.92343,
+    "lng": -35.266467
+  },
+  {
+    "nome": "INFLUX",
+    "tipo": "escola",
+    "lat": -5.846941,
+    "lng": -35.200008
+  },
+  {
+    "nome": "Instituto Brasil",
+    "tipo": "escola",
+    "lat": -5.871783,
+    "lng": -35.231587
+  },
+  {
+    "nome": "Instituto Brasil - Unidade II",
+    "tipo": "escola",
+    "lat": -5.873554,
+    "lng": -35.231736
+  },
+  {
+    "nome": "Instituto Metrópole Digital",
+    "tipo": "escola",
+    "lat": -5.845903,
+    "lng": -35.201574
+  },
+  {
+    "nome": "Jardim Escola Cantinho do Saber",
+    "tipo": "escola",
+    "lat": -5.81282,
+    "lng": -35.227252
+  },
+  {
+    "nome": "Maple Bear",
+    "tipo": "escola",
+    "lat": -5.812953,
+    "lng": -35.199255
+  },
+  {
+    "nome": "Meu Cantinho",
+    "tipo": "escola",
+    "lat": -5.849114,
+    "lng": -35.203879
+  },
+  {
+    "nome": "NEI UFRN",
+    "tipo": "escola",
+    "lat": -5.837053,
+    "lng": -35.206028
+  },
+  {
+    "nome": "Nossa senhora da guia",
+    "tipo": "escola",
+    "lat": -5.887956,
+    "lng": -35.231342
+  },
+  {
+    "nome": "Nucleo Educacional Semear",
+    "tipo": "escola",
+    "lat": -5.928959,
+    "lng": -35.269819
+  },
+  {
+    "nome": "Over Colégio e curso",
+    "tipo": "escola",
+    "lat": -5.868869,
+    "lng": -35.193201
+  },
+  {
+    "nome": "Over Kids",
+    "tipo": "escola",
+    "lat": -5.822922,
+    "lng": -35.215497
+  },
+  {
+    "nome": "Overdose",
+    "tipo": "escola",
+    "lat": -5.878998,
+    "lng": -35.20742
+  },
+  {
+    "nome": "Overdose Curso",
+    "tipo": "escola",
+    "lat": -5.819147,
+    "lng": -35.205588
+  },
+  {
+    "nome": "PH3",
+    "tipo": "escola",
+    "lat": -5.892126,
+    "lng": -35.192539
+  },
+  {
+    "nome": "Piaget",
+    "tipo": "escola",
+    "lat": -5.870952,
+    "lng": -35.221505
+  },
+  {
+    "nome": "Politécnica",
+    "tipo": "escola",
+    "lat": -5.817226,
+    "lng": -35.208921
+  },
+  {
+    "nome": "Premium Concursos",
+    "tipo": "escola",
+    "lat": -5.833071,
+    "lng": -35.21177
+  },
+  {
+    "nome": "Primeira Infância",
+    "tipo": "escola",
+    "lat": -5.855349,
+    "lng": -35.201364
+  },
+  {
+    "nome": "Renascer Colégio e Curso",
+    "tipo": "escola",
+    "lat": -5.882645,
+    "lng": -35.200385
+  },
+  {
+    "nome": "Salesiano - Quadras Poliesportivas",
+    "tipo": "escola",
+    "lat": -5.893872,
+    "lng": -35.197633
+  },
+  {
+    "nome": "Salesiano Dom Bosco",
+    "tipo": "escola",
+    "lat": -5.892969,
+    "lng": -35.199105
+  },
+  {
+    "nome": "SEST/SENAT",
+    "tipo": "escola",
+    "lat": -5.857164,
+    "lng": -35.229619
+  },
+  {
+    "nome": "Sistema Colégio e Curso",
+    "tipo": "escola",
+    "lat": -5.915681,
+    "lng": -35.265981
+  },
+  {
+    "nome": "UniversiCursos",
+    "tipo": "escola",
+    "lat": -5.862852,
+    "lng": -35.205821
+  },
+  {
+    "nome": "Watford",
+    "tipo": "escola",
+    "lat": -5.836092,
+    "lng": -35.218922
+  },
+  {
+    "nome": "Wise Up",
+    "tipo": "escola",
+    "lat": -5.848067,
+    "lng": -35.20561
+  },
+  {
+    "nome": "Wizard",
+    "tipo": "escola",
+    "lat": -5.84547,
+    "lng": -35.207597
+  },
+  {
+    "nome": "Yazigi",
+    "tipo": "escola",
+    "lat": -5.823079,
+    "lng": -35.212455
+  },
+  {
+    "nome": "AMI Vacinas",
+    "tipo": "hospital",
+    "lat": -5.843979,
+    "lng": -35.208399
+  },
+  {
+    "nome": "APIS Clínica",
+    "tipo": "hospital",
+    "lat": -5.819899,
+    "lng": -35.206832
+  },
+  {
+    "nome": "APS CAURN",
+    "tipo": "hospital",
+    "lat": -5.847199,
+    "lng": -35.199608
+  },
+  {
+    "nome": "Articulare Ortopedia",
+    "tipo": "hospital",
+    "lat": -5.8178,
+    "lng": -35.207199
+  },
+  {
+    "nome": "BIOS Centro de Medicina Reprodutiva",
+    "tipo": "hospital",
+    "lat": -5.822095,
+    "lng": -35.215956
+  },
+  {
+    "nome": "Centro Corpus Clínica de Fisioterapia",
+    "tipo": "hospital",
+    "lat": -5.826499,
+    "lng": -35.209484
+  },
+  {
+    "nome": "Centro de Nefrologia de Natal",
+    "tipo": "hospital",
+    "lat": -5.828225,
+    "lng": -35.23503
+  },
+  {
+    "nome": "Centro Médico Unimed",
+    "tipo": "hospital",
+    "lat": -5.841229,
+    "lng": -35.209688
+  },
+  {
+    "nome": "Centro Pediatrico da Unimed",
+    "tipo": "hospital",
+    "lat": -5.816189,
+    "lng": -35.204484
+  },
+  {
+    "nome": "Climetran - Clínica Médica do Transito do RN",
+    "tipo": "hospital",
+    "lat": -5.825737,
+    "lng": -35.218444
+  },
+  {
+    "nome": "Clínica AFURN",
+    "tipo": "hospital",
+    "lat": -5.843986,
+    "lng": -35.206817
+  },
+  {
+    "nome": "Clinica Bionance",
+    "tipo": "hospital",
+    "lat": -5.815625,
+    "lng": -35.21321
+  },
+  {
+    "nome": "Clínica da Criança",
+    "tipo": "hospital",
+    "lat": -5.824533,
+    "lng": -35.207489
+  },
+  {
+    "nome": "Clínica da mulher",
+    "tipo": "hospital",
+    "lat": -5.82212,
+    "lng": -35.216414
+  },
+  {
+    "nome": "Clínica de Diagnóstica Integrada",
+    "tipo": "hospital",
+    "lat": -5.857977,
+    "lng": -35.250767
+  },
+  {
+    "nome": "Clínica de Fraturas",
+    "tipo": "hospital",
+    "lat": -5.81413,
+    "lng": -35.208445
+  },
+  {
+    "nome": "Clínica Dr. Paulo Gonçalves de Medeiros",
+    "tipo": "hospital",
+    "lat": -5.822672,
+    "lng": -35.216015
+  },
+  {
+    "nome": "Clínica Fertile",
+    "tipo": "hospital",
+    "lat": -5.821672,
+    "lng": -35.215803
+  },
+  {
+    "nome": "Clínica Marco Almeida",
+    "tipo": "hospital",
+    "lat": -5.813412,
+    "lng": -35.201712
+  },
+  {
+    "nome": "Clínica Pedro Cavalcanti",
+    "tipo": "hospital",
+    "lat": -5.857882,
+    "lng": -35.196765
+  },
+  {
+    "nome": "Clinica Promater",
+    "tipo": "hospital",
+    "lat": -5.819271,
+    "lng": -35.215697
+  },
+  {
+    "nome": "Clínica Santa Maria",
+    "tipo": "hospital",
+    "lat": -5.860728,
+    "lng": -35.20414
+  },
+  {
+    "nome": "Complexo de Saúde Unimed Natal",
+    "tipo": "hospital",
+    "lat": -5.816511,
+    "lng": -35.204936
+  },
+  {
+    "nome": "Complexo Hospitalar Mosenhor Walfredo Gurgel",
+    "tipo": "hospital",
+    "lat": -5.810157,
+    "lng": -35.203058
+  },
+  {
+    "nome": "DAS",
+    "tipo": "hospital",
+    "lat": -5.835219,
+    "lng": -35.2109
+  },
+  {
+    "nome": "DNA center",
+    "tipo": "hospital",
+    "lat": -5.853867,
+    "lng": -35.200821
+  },
+  {
+    "nome": "DNA Center Eco Cardio",
+    "tipo": "hospital",
+    "lat": -5.870239,
+    "lng": -35.203124
+  },
+  {
+    "nome": "Esquadrão de Saúde",
+    "tipo": "hospital",
+    "lat": -5.897066,
+    "lng": -35.246362
+  },
+  {
+    "nome": "Global Med Clínica",
+    "tipo": "hospital",
+    "lat": -5.817926,
+    "lng": -35.21781
+  },
+  {
+    "nome": "Hapvida Zona Sul",
+    "tipo": "hospital",
+    "lat": -5.857005,
+    "lng": -35.212011
+  },
+  {
+    "nome": "Hemolab",
+    "tipo": "hospital",
+    "lat": -5.872368,
+    "lng": -35.203569
+  },
+  {
+    "nome": "Hospital Brasileiro da Visão",
+    "tipo": "hospital",
+    "lat": -5.841436,
+    "lng": -35.213364
+  },
+  {
+    "nome": "Hospital do Coração",
+    "tipo": "hospital",
+    "lat": -5.824143,
+    "lng": -35.206912
+  },
+  {
+    "nome": "Hospital e Maternidade Promater",
+    "tipo": "hospital",
+    "lat": -5.82368,
+    "lng": -35.216141
+  },
+  {
+    "nome": "Hospital Geral Doutor João Machado - HGJM",
+    "tipo": "hospital",
+    "lat": -5.810716,
+    "lng": -35.198117
+  },
+  {
+    "nome": "Hospital Maternidade do Divino Amor",
+    "tipo": "hospital",
+    "lat": -5.910161,
+    "lng": -35.260223
+  },
+  {
+    "nome": "Hospital Regional Doutor Deoclécio Marques de Lucena",
+    "tipo": "hospital",
+    "lat": -5.913532,
+    "lng": -35.271674
+  },
+  {
+    "nome": "Integral Saúde",
+    "tipo": "hospital",
+    "lat": -5.817695,
+    "lng": -35.211994
+  },
+  {
+    "nome": "Laboratório de Anatomia Patológica do Estado",
+    "tipo": "hospital",
+    "lat": -5.818095,
+    "lng": -35.243957
+  },
+  {
+    "nome": "Liga - Unidade Centro Avançado de Oncologia",
+    "tipo": "hospital",
+    "lat": -5.815289,
+    "lng": -35.229055
+  },
+  {
+    "nome": "Maternidade Divino Amor",
+    "tipo": "hospital",
+    "lat": -5.910122,
+    "lng": -35.260004
+  },
+  {
+    "nome": "Medtran",
+    "tipo": "hospital",
+    "lat": -5.870134,
+    "lng": -35.180724
+  },
+  {
+    "nome": "Multifisio",
+    "tipo": "hospital",
+    "lat": -5.820687,
+    "lng": -35.206499
+  },
+  {
+    "nome": "Natal Oral Center",
+    "tipo": "hospital",
+    "lat": -5.848438,
+    "lng": -35.205297
+  },
+  {
+    "nome": "Oral Estética",
+    "tipo": "hospital",
+    "lat": -5.816201,
+    "lng": -35.217254
+  },
+  {
+    "nome": "Ortomed Ortopedia",
+    "tipo": "hospital",
+    "lat": -5.828131,
+    "lng": -35.210214
+  },
+  {
+    "nome": "Pedro Cavalcanti",
+    "tipo": "hospital",
+    "lat": -5.866028,
+    "lng": -35.18553
+  },
+  {
+    "nome": "Pérola Diagnóstico da mulher",
+    "tipo": "hospital",
+    "lat": -5.822081,
+    "lng": -35.216408
+  },
+  {
+    "nome": "Personnalité - Clínica Integrada",
+    "tipo": "hospital",
+    "lat": -5.82845,
+    "lng": -35.221589
+  },
+  {
+    "nome": "Policlínica Oeste",
+    "tipo": "hospital",
+    "lat": -5.825557,
+    "lng": -35.235605
+  },
+  {
+    "nome": "Policlínica Sul",
+    "tipo": "hospital",
+    "lat": -5.858565,
+    "lng": -35.205976
+  },
+  {
+    "nome": "Prontoclinica dr. Paulo Gurgel",
+    "tipo": "hospital",
+    "lat": -5.84894,
+    "lng": -35.206608
+  },
+  {
+    "nome": "Prontoclínica Dr. Paulo Gurgel",
+    "tipo": "hospital",
+    "lat": -5.848948,
+    "lng": -35.206573
+  },
+  {
+    "nome": "Renale",
+    "tipo": "hospital",
+    "lat": -5.817467,
+    "lng": -35.199906
+  },
+  {
+    "nome": "Resile",
+    "tipo": "hospital",
+    "lat": -5.87735,
+    "lng": -35.210266
+  },
+  {
+    "nome": "Salute",
+    "tipo": "hospital",
+    "lat": -5.824663,
+    "lng": -35.206933
+  },
+  {
+    "nome": "SESI Clínica",
+    "tipo": "hospital",
+    "lat": -5.824762,
+    "lng": -35.225195
+  },
+  {
+    "nome": "Singular Reabilitação",
+    "tipo": "hospital",
+    "lat": -5.874815,
+    "lng": -35.221108
+  },
+  {
+    "nome": "Sua Clínica",
+    "tipo": "hospital",
+    "lat": -5.859557,
+    "lng": -35.254137
+  },
+  {
+    "nome": "Trauma Center",
+    "tipo": "hospital",
+    "lat": -5.822723,
+    "lng": -35.215822
+  },
+  {
+    "nome": "UBS - Unidade básica de saúde - Parque industrial",
+    "tipo": "hospital",
+    "lat": -5.880787,
+    "lng": -35.250411
+  },
+  {
+    "nome": "UBS Cidade Verde",
+    "tipo": "hospital",
+    "lat": -5.891342,
+    "lng": -35.196612
+  },
+  {
+    "nome": "UBS Liberdade",
+    "tipo": "hospital",
+    "lat": -5.930414,
+    "lng": -35.238431
+  },
+  {
+    "nome": "UMS Cidade Satélite",
+    "tipo": "hospital",
+    "lat": -5.866935,
+    "lng": -35.224186
+  },
+  {
+    "nome": "Unidade Básica de Saúde Candelária",
+    "tipo": "hospital",
+    "lat": -5.835956,
+    "lng": -35.220325
+  },
+  {
+    "nome": "Unidade Básica de Saúde Cidade Satélite Doutor Paulo Bernardino de Medeiros",
+    "tipo": "hospital",
+    "lat": -5.868499,
+    "lng": -35.223799
+  },
+  {
+    "nome": "Unidade Básica de Saúde Esperança",
+    "tipo": "hospital",
+    "lat": -5.825353,
+    "lng": -35.235549
+  },
+  {
+    "nome": "Unidade Básica de Saúde Jiqui",
+    "tipo": "hospital",
+    "lat": -5.865341,
+    "lng": -35.208751
+  },
+  {
+    "nome": "Unidade Básica de Saúde Mirassol",
+    "tipo": "hospital",
+    "lat": -5.842855,
+    "lng": -35.204478
+  },
+  {
+    "nome": "Unidade Básica de Saúde Nova Descoberta",
+    "tipo": "hospital",
+    "lat": -5.825537,
+    "lng": -35.20376
+  },
+  {
+    "nome": "Unidade Básica de Saúde Pirangi",
+    "tipo": "hospital",
+    "lat": -5.858523,
+    "lng": -35.205961
+  },
+  {
+    "nome": "Unidade Básica de Saúde Pirangi Maria Nazaré Silva dos Santos",
+    "tipo": "hospital",
+    "lat": -5.87009,
+    "lng": -35.207777
+  },
+  {
+    "nome": "Unidade Básica de Saúde Pitimbú Doutor Abelardo Calafange",
+    "tipo": "hospital",
+    "lat": -5.858236,
+    "lng": -35.242063
+  },
+  {
+    "nome": "Unidade Básica de Saúde Rosângela Lima",
+    "tipo": "hospital",
+    "lat": -5.858104,
+    "lng": -35.253385
+  },
+  {
+    "nome": "Unidade Básica de Saúde-UBS Jardim Planalto",
+    "tipo": "hospital",
+    "lat": -5.929615,
+    "lng": -35.25706
+  },
+  {
+    "nome": "Unidade de Pronto Atendimento Cidade Satélite",
+    "tipo": "hospital",
+    "lat": -5.858491,
+    "lng": -35.234034
+  },
+  {
+    "nome": "Unidade de Pronto Atendimento Esperança",
+    "tipo": "hospital",
+    "lat": -5.824645,
+    "lng": -35.235577
+  },
+  {
+    "nome": "Unidade de Saúde",
+    "tipo": "hospital",
+    "lat": -5.89818,
+    "lng": -35.204481
+  },
+  {
+    "nome": "Unidade de Saúde da Família Cidade Nova",
+    "tipo": "hospital",
+    "lat": -5.834576,
+    "lng": -35.244518
+  },
+  {
+    "nome": "Unidade de Saúde da Família Felipe Camarão I",
+    "tipo": "hospital",
+    "lat": -5.823703,
+    "lng": -35.254565
+  },
+  {
+    "nome": "Unidade de Saúde da Família Felipe Camarão II",
+    "tipo": "hospital",
+    "lat": -5.829823,
+    "lng": -35.24758
+  },
+  {
+    "nome": "Unidade de Saúde da Família Felipe Camarão III",
+    "tipo": "hospital",
+    "lat": -5.824514,
+    "lng": -35.263906
+  },
+  {
+    "nome": "Unidade de Saúde da Família Guarapes",
+    "tipo": "hospital",
+    "lat": -5.840735,
+    "lng": -35.273752
+  },
+  {
+    "nome": "Unidade de Saúde da Família KM-06",
+    "tipo": "hospital",
+    "lat": -5.815408,
+    "lng": -35.249374
+  },
+  {
+    "nome": "Unidade de Saúde da Família Nazaré",
+    "tipo": "hospital",
+    "lat": -5.815529,
+    "lng": -35.233623
+  },
+  {
+    "nome": "Unidade de Saúde da Família Nova Cidade",
+    "tipo": "hospital",
+    "lat": -5.836046,
+    "lng": -35.231209
+  },
+  {
+    "nome": "Unidade de Saúde da Família Planalto",
+    "tipo": "hospital",
+    "lat": -5.865749,
+    "lng": -35.258437
+  },
+  {
+    "nome": "Unidade de Saúde da Família Ponta Negra",
+    "tipo": "hospital",
+    "lat": -5.88431,
+    "lng": -35.17262
+  },
+  {
+    "nome": "Unidade de Saúde da Família Ronaldo Machado Bezerra Cavalcanti",
+    "tipo": "hospital",
+    "lat": -5.854154,
+    "lng": -35.259946
+  },
+  {
+    "nome": "Casa di Grano",
+    "tipo": "padaria",
+    "lat": -5.817352,
+    "lng": -35.200292
+  },
+  {
+    "nome": "Casa do Pão",
+    "tipo": "padaria",
+    "lat": -5.857876,
+    "lng": -35.210528
+  },
+  {
+    "nome": "Doce Portugal",
+    "tipo": "padaria",
+    "lat": -5.877272,
+    "lng": -35.178307
+  },
+  {
+    "nome": "Fran's bolos",
+    "tipo": "padaria",
+    "lat": -5.868563,
+    "lng": -35.186713
+  },
+  {
+    "nome": "Hora do Pão",
+    "tipo": "padaria",
+    "lat": -5.823112,
+    "lng": -35.21234
+  },
+  {
+    "nome": "Japão Panificadora",
+    "tipo": "padaria",
+    "lat": -5.928769,
+    "lng": -35.266053
+  },
+  {
+    "nome": "Joanna´s Sabor",
+    "tipo": "padaria",
+    "lat": -5.862724,
+    "lng": -35.202344
+  },
+  {
+    "nome": "Ki-Pão",
+    "tipo": "padaria",
+    "lat": -5.888338,
+    "lng": -35.19967
+  },
+  {
+    "nome": "Ki-Pão Premium",
+    "tipo": "padaria",
+    "lat": -5.870557,
+    "lng": -35.199208
+  },
+  {
+    "nome": "Manah",
+    "tipo": "padaria",
+    "lat": -5.894565,
+    "lng": -35.204433
+  },
+  {
+    "nome": "Mercatto",
+    "tipo": "padaria",
+    "lat": -5.817554,
+    "lng": -35.2098
+  },
+  {
+    "nome": "Ouro Branco",
+    "tipo": "padaria",
+    "lat": -5.855119,
+    "lng": -35.206685
+  },
+  {
+    "nome": "Ôxe Panificação e Conveniência",
+    "tipo": "padaria",
+    "lat": -5.907229,
+    "lng": -35.270068
+  },
+  {
+    "nome": "Padaria Belém Kalis",
+    "tipo": "padaria",
+    "lat": -5.815615,
+    "lng": -35.248906
+  },
+  {
+    "nome": "Padaria e Conveniência Panorama",
+    "tipo": "padaria",
+    "lat": -5.874176,
+    "lng": -35.212414
+  },
+  {
+    "nome": "Padaria e Self-Service Laryssa",
+    "tipo": "padaria",
+    "lat": -5.82473,
+    "lng": -35.206767
+  },
+  {
+    "nome": "Padaria Quitanda e Pães",
+    "tipo": "padaria",
+    "lat": -5.871347,
+    "lng": -35.223026
+  },
+  {
+    "nome": "Padaria São Miguel",
+    "tipo": "padaria",
+    "lat": -5.826391,
+    "lng": -35.220909
+  },
+  {
+    "nome": "Pani Pizza",
+    "tipo": "padaria",
+    "lat": -5.885259,
+    "lng": -35.20059
+  },
+  {
+    "nome": "Panificadora Bomfim",
+    "tipo": "padaria",
+    "lat": -5.83623,
+    "lng": -35.219266
+  },
+  {
+    "nome": "Panificadora Delicia de Pão",
+    "tipo": "padaria",
+    "lat": -5.817929,
+    "lng": -35.20048
+  },
+  {
+    "nome": "Panificadora e Conveniência Morro Branco",
+    "tipo": "padaria",
+    "lat": -5.817627,
+    "lng": -35.199621
+  },
+  {
+    "nome": "Panificadora Mello",
+    "tipo": "padaria",
+    "lat": -5.84809,
+    "lng": -35.200027
+  },
+  {
+    "nome": "Panificadora Mirassol",
+    "tipo": "padaria",
+    "lat": -5.84315,
+    "lng": -35.20722
+  },
+  {
+    "nome": "Panificadora nordeste",
+    "tipo": "padaria",
+    "lat": -5.918846,
+    "lng": -35.269652
+  },
+  {
+    "nome": "Panificadora Pão Kente",
+    "tipo": "padaria",
+    "lat": -5.864751,
+    "lng": -35.208695
+  },
+  {
+    "nome": "Panificadora Pão na Hora",
+    "tipo": "padaria",
+    "lat": -5.830802,
+    "lng": -35.207967
+  },
+  {
+    "nome": "Panificadora Rainha",
+    "tipo": "padaria",
+    "lat": -5.833272,
+    "lng": -35.210465
+  },
+  {
+    "nome": "Panificadora San Vale",
+    "tipo": "padaria",
+    "lat": -5.866599,
+    "lng": -35.224735
+  },
+  {
+    "nome": "Panzzone",
+    "tipo": "padaria",
+    "lat": -5.878974,
+    "lng": -35.20859
+  },
+  {
+    "nome": "Pão & Companhia",
+    "tipo": "padaria",
+    "lat": -5.84151,
+    "lng": -35.211738
+  },
+  {
+    "nome": "Portuguesa",
+    "tipo": "padaria",
+    "lat": -5.876362,
+    "lng": -35.17907
+  },
+  {
+    "nome": "Sabor de Pão",
+    "tipo": "padaria",
+    "lat": -5.873793,
+    "lng": -35.203271
+  },
+  {
+    "nome": "San Valle",
+    "tipo": "padaria",
+    "lat": -5.866483,
+    "lng": -35.205058
+  },
+  {
+    "nome": "São Miguel",
+    "tipo": "padaria",
+    "lat": -5.842464,
+    "lng": -35.220479
+  },
+  {
+    "nome": "São Sebastião",
+    "tipo": "padaria",
+    "lat": -5.85752,
+    "lng": -35.244948
+  },
+  {
+    "nome": "Visão",
+    "tipo": "padaria",
+    "lat": -5.871506,
+    "lng": -35.226167
+  },
+  {
+    "nome": "Ale",
+    "tipo": "posto",
+    "lat": -5.831759,
+    "lng": -35.222693
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.84355,
+    "lng": -35.208959
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.82364,
+    "lng": -35.208852
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.821316,
+    "lng": -35.23241
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.857853,
+    "lng": -35.21237
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.862541,
+    "lng": -35.205455
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.889008,
+    "lng": -35.199591
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.902261,
+    "lng": -35.259131
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.855491,
+    "lng": -35.199658
+  },
+  {
+    "nome": "BR",
+    "tipo": "posto",
+    "lat": -5.815025,
+    "lng": -35.206231
+  },
+  {
+    "nome": "Chianca",
+    "tipo": "posto",
+    "lat": -5.906388,
+    "lng": -35.260754
+  },
+  {
+    "nome": "Cirne Postos",
+    "tipo": "posto",
+    "lat": -5.890189,
+    "lng": -35.18037
+  },
+  {
+    "nome": "Ipiranga",
+    "tipo": "posto",
+    "lat": -5.848898,
+    "lng": -35.211846
+  },
+  {
+    "nome": "Ipiranga",
+    "tipo": "posto",
+    "lat": -5.817635,
+    "lng": -35.217675
+  },
+  {
+    "nome": "Novo Horizonte",
+    "tipo": "posto",
+    "lat": -5.852923,
+    "lng": -35.211429
+  },
+  {
+    "nome": "Posto 1002",
+    "tipo": "posto",
+    "lat": -5.852073,
+    "lng": -35.202888
+  },
+  {
+    "nome": "Posto 13 de Maio",
+    "tipo": "posto",
+    "lat": -5.919748,
+    "lng": -35.216089
+  },
+  {
+    "nome": "posto 30 de setembro Nova Parnamirim",
+    "tipo": "posto",
+    "lat": -5.890752,
+    "lng": -35.207159
+  },
+  {
+    "nome": "Posto Ale",
+    "tipo": "posto",
+    "lat": -5.820948,
+    "lng": -35.204717
+  },
+  {
+    "nome": "Posto Ale",
+    "tipo": "posto",
+    "lat": -5.886133,
+    "lng": -35.200105
+  },
+  {
+    "nome": "Posto Ale, Cidade da Esperança",
+    "tipo": "posto",
+    "lat": -5.830352,
+    "lng": -35.232997
+  },
+  {
+    "nome": "Posto Amigo",
+    "tipo": "posto",
+    "lat": -5.851765,
+    "lng": -35.204491
+  },
+  {
+    "nome": "Posto BR Petrobrás",
+    "tipo": "posto",
+    "lat": -5.878919,
+    "lng": -35.201637
+  },
+  {
+    "nome": "Posto Campo Belo KM6",
+    "tipo": "posto",
+    "lat": -5.815772,
+    "lng": -35.248539
+  },
+  {
+    "nome": "Posto Dantas",
+    "tipo": "posto",
+    "lat": -5.841565,
+    "lng": -35.247335
+  },
+  {
+    "nome": "Posto de Combustível Frei Damião",
+    "tipo": "posto",
+    "lat": -5.820507,
+    "lng": -35.252148
+  },
+  {
+    "nome": "Posto Dudu",
+    "tipo": "posto",
+    "lat": -5.890638,
+    "lng": -35.248042
+  },
+  {
+    "nome": "Posto Dudu II",
+    "tipo": "posto",
+    "lat": -5.874454,
+    "lng": -35.216797
+  },
+  {
+    "nome": "Posto Estrela",
+    "tipo": "posto",
+    "lat": -5.882898,
+    "lng": -35.203646
+  },
+  {
+    "nome": "Posto Frei Damião",
+    "tipo": "posto",
+    "lat": -5.820957,
+    "lng": -35.233326
+  },
+  {
+    "nome": "Posto Interlagos",
+    "tipo": "posto",
+    "lat": -5.876466,
+    "lng": -35.223656
+  },
+  {
+    "nome": "Posto Lagoa Nova",
+    "tipo": "posto",
+    "lat": -5.825518,
+    "lng": -35.216053
+  },
+  {
+    "nome": "Posto Luana",
+    "tipo": "posto",
+    "lat": -5.865841,
+    "lng": -35.226059
+  },
+  {
+    "nome": "Posto Madre Teresa",
+    "tipo": "posto",
+    "lat": -5.845916,
+    "lng": -35.216599
+  },
+  {
+    "nome": "Posto Monte Belo",
+    "tipo": "posto",
+    "lat": -5.863488,
+    "lng": -35.212375
+  },
+  {
+    "nome": "Posto Natal II",
+    "tipo": "posto",
+    "lat": -5.811813,
+    "lng": -35.20822
+  },
+  {
+    "nome": "Posto Pasauto",
+    "tipo": "posto",
+    "lat": -5.817461,
+    "lng": -35.228125
+  },
+  {
+    "nome": "Posto Pinheiro Borges",
+    "tipo": "posto",
+    "lat": -5.912227,
+    "lng": -35.268673
+  },
+  {
+    "nome": "Posto Pinheiro Borges",
+    "tipo": "posto",
+    "lat": -5.91215,
+    "lng": -35.261474
+  },
+  {
+    "nome": "Posto pinheiro e alves",
+    "tipo": "posto",
+    "lat": -5.870826,
+    "lng": -35.221956
+  },
+  {
+    "nome": "Posto Planalto",
+    "tipo": "posto",
+    "lat": -5.83855,
+    "lng": -35.211589
+  },
+  {
+    "nome": "Posto Potiguares",
+    "tipo": "posto",
+    "lat": -5.817286,
+    "lng": -35.224258
+  },
+  {
+    "nome": "Posto Senador",
+    "tipo": "posto",
+    "lat": -5.822905,
+    "lng": -35.230028
+  },
+  {
+    "nome": "Shell",
+    "tipo": "posto",
+    "lat": -5.882952,
+    "lng": -35.181238
+  },
+  {
+    "nome": "Shell",
+    "tipo": "posto",
+    "lat": -5.859158,
+    "lng": -35.195108
+  },
+  {
+    "nome": "Vilela Postos",
+    "tipo": "posto",
+    "lat": -5.81882,
+    "lng": -35.262777
+  },
+  {
+    "nome": "Ypiranga",
+    "tipo": "posto",
+    "lat": -5.864963,
+    "lng": -35.204847
+  },
+  {
+    "nome": "\"Pizzaria\"",
+    "tipo": "restaurante",
+    "lat": -5.856298,
+    "lng": -35.237057
+  },
+  {
+    "nome": "A Cozinharia",
+    "tipo": "restaurante",
+    "lat": -5.881353,
+    "lng": -35.182946
+  },
+  {
+    "nome": "A Picanha",
+    "tipo": "restaurante",
+    "lat": -5.82207,
+    "lng": -35.201951
+  },
+  {
+    "nome": "Acarajé do Baiano",
+    "tipo": "restaurante",
+    "lat": -5.829441,
+    "lng": -35.210736
+  },
+  {
+    "nome": "Aconchego Nordestino",
+    "tipo": "restaurante",
+    "lat": -5.819183,
+    "lng": -35.201243
+  },
+  {
+    "nome": "Affogato Praia",
+    "tipo": "restaurante",
+    "lat": -5.876665,
+    "lng": -35.177754
+  },
+  {
+    "nome": "Aquamaki",
+    "tipo": "restaurante",
+    "lat": -5.927038,
+    "lng": -35.269329
+  },
+  {
+    "nome": "Aquamakt Culinária Japonesa",
+    "tipo": "restaurante",
+    "lat": -5.928999,
+    "lng": -35.265284
+  },
+  {
+    "nome": "Arretado Café Bar",
+    "tipo": "restaurante",
+    "lat": -5.878853,
+    "lng": -35.175595
+  },
+  {
+    "nome": "Bar do Cobra Choca",
+    "tipo": "restaurante",
+    "lat": -5.810669,
+    "lng": -35.231667
+  },
+  {
+    "nome": "Bar e Restaurante - A Melhor Carne de Sol de Natal",
+    "tipo": "restaurante",
+    "lat": -5.820711,
+    "lng": -35.234986
+  },
+  {
+    "nome": "Bari Palesi",
+    "tipo": "restaurante",
+    "lat": -5.851718,
+    "lng": -35.203409
+  },
+  {
+    "nome": "Bezzera",
+    "tipo": "restaurante",
+    "lat": -5.86825,
+    "lng": -35.18602
+  },
+  {
+    "nome": "Bhetto's Gourmet",
+    "tipo": "restaurante",
+    "lat": -5.826158,
+    "lng": -35.20055
+  },
+  {
+    "nome": "Bidoca",
+    "tipo": "restaurante",
+    "lat": -5.824981,
+    "lng": -35.2171
+  },
+  {
+    "nome": "Bode Sertanejo",
+    "tipo": "restaurante",
+    "lat": -5.894204,
+    "lng": -35.258051
+  },
+  {
+    "nome": "Bodega Sanduicheria",
+    "tipo": "restaurante",
+    "lat": -5.820727,
+    "lng": -35.215832
+  },
+  {
+    "nome": "Boi na Brasa",
+    "tipo": "restaurante",
+    "lat": -5.918725,
+    "lng": -35.269494
+  },
+  {
+    "nome": "Bom Ki Só",
+    "tipo": "restaurante",
+    "lat": -5.860272,
+    "lng": -35.205835
+  },
+  {
+    "nome": "Bom Sabor Churrascaria",
+    "tipo": "restaurante",
+    "lat": -5.85604,
+    "lng": -35.211345
+  },
+  {
+    "nome": "Boutique de Massas União",
+    "tipo": "restaurante",
+    "lat": -5.919785,
+    "lng": -35.269461
+  },
+  {
+    "nome": "Brasas",
+    "tipo": "restaurante",
+    "lat": -5.817529,
+    "lng": -35.208359
+  },
+  {
+    "nome": "Brutu´s",
+    "tipo": "restaurante",
+    "lat": -5.872149,
+    "lng": -35.203615
+  },
+  {
+    "nome": "Caçarola Potiguar",
+    "tipo": "restaurante",
+    "lat": -5.845462,
+    "lng": -35.210246
+  },
+  {
+    "nome": "Café Santa Clara",
+    "tipo": "restaurante",
+    "lat": -5.811258,
+    "lng": -35.206958
+  },
+  {
+    "nome": "Camarão do Tuca",
+    "tipo": "restaurante",
+    "lat": -5.850109,
+    "lng": -35.199657
+  },
+  {
+    "nome": "Camarão e Cia",
+    "tipo": "restaurante",
+    "lat": -5.811547,
+    "lng": -35.20708
+  },
+  {
+    "nome": "Camarões",
+    "tipo": "restaurante",
+    "lat": -5.811343,
+    "lng": -35.206735
+  },
+  {
+    "nome": "Camarões",
+    "tipo": "restaurante",
+    "lat": -5.872575,
+    "lng": -35.180542
+  },
+  {
+    "nome": "Camarões Express",
+    "tipo": "restaurante",
+    "lat": -5.841712,
+    "lng": -35.212222
+  },
+  {
+    "nome": "Camarões Potiguar",
+    "tipo": "restaurante",
+    "lat": -5.869123,
+    "lng": -35.181181
+  },
+  {
+    "nome": "Candel Sopas e Caldos",
+    "tipo": "restaurante",
+    "lat": -5.830753,
+    "lng": -35.221299
+  },
+  {
+    "nome": "Cantina La Nonna",
+    "tipo": "restaurante",
+    "lat": -5.820555,
+    "lng": -35.207548
+  },
+  {
+    "nome": "capital do camarao",
+    "tipo": "restaurante",
+    "lat": -5.840067,
+    "lng": -35.22221
+  },
+  {
+    "nome": "cariri",
+    "tipo": "restaurante",
+    "lat": -5.867292,
+    "lng": -35.18541
+  },
+  {
+    "nome": "Cariry Yong Xiang",
+    "tipo": "restaurante",
+    "lat": -5.825001,
+    "lng": -35.206258
+  },
+  {
+    "nome": "Carna Assada do Toinho",
+    "tipo": "restaurante",
+    "lat": -5.825447,
+    "lng": -35.220569
+  },
+  {
+    "nome": "Carne Assada do Éneas",
+    "tipo": "restaurante",
+    "lat": -5.850024,
+    "lng": -35.225239
+  },
+  {
+    "nome": "Carne Assada do Toinho",
+    "tipo": "restaurante",
+    "lat": -5.825449,
+    "lng": -35.22054
+  },
+  {
+    "nome": "Casa da Pizza",
+    "tipo": "restaurante",
+    "lat": -5.830387,
+    "lng": -35.20916
+  },
+  {
+    "nome": "Casa da Pizza",
+    "tipo": "restaurante",
+    "lat": -5.860253,
+    "lng": -35.255408
+  },
+  {
+    "nome": "Casa de Taipa",
+    "tipo": "restaurante",
+    "lat": -5.867989,
+    "lng": -35.18296
+  },
+  {
+    "nome": "Casa de Taipa - Tapiocaria & Cuscuzeria",
+    "tipo": "restaurante",
+    "lat": -5.880801,
+    "lng": -35.176375
+  },
+  {
+    "nome": "Casa grande",
+    "tipo": "restaurante",
+    "lat": -5.866754,
+    "lng": -35.185003
+  },
+  {
+    "nome": "Churrasco e Pizza",
+    "tipo": "restaurante",
+    "lat": -5.871568,
+    "lng": -35.223175
+  },
+  {
+    "nome": "Cipó Brasil",
+    "tipo": "restaurante",
+    "lat": -5.881048,
+    "lng": -35.175268
+  },
+  {
+    "nome": "Comedoria",
+    "tipo": "restaurante",
+    "lat": -5.87448,
+    "lng": -35.225103
+  },
+  {
+    "nome": "Comida Caseira",
+    "tipo": "restaurante",
+    "lat": -5.828298,
+    "lng": -35.204369
+  },
+  {
+    "nome": "Comida caseira da vó Sónia",
+    "tipo": "restaurante",
+    "lat": -5.816601,
+    "lng": -35.245063
+  },
+  {
+    "nome": "Con Xin China",
+    "tipo": "restaurante",
+    "lat": -5.851566,
+    "lng": -35.203586
+  },
+  {
+    "nome": "Confraria do Bode",
+    "tipo": "restaurante",
+    "lat": -5.866147,
+    "lng": -35.183091
+  },
+  {
+    "nome": "Coronel Mostarda",
+    "tipo": "restaurante",
+    "lat": -5.863887,
+    "lng": -35.18916
+  },
+  {
+    "nome": "Curva do Vento",
+    "tipo": "restaurante",
+    "lat": -5.881889,
+    "lng": -35.177735
+  },
+  {
+    "nome": "Curva do Vento - Abel Cabral",
+    "tipo": "restaurante",
+    "lat": -5.877235,
+    "lng": -35.211088
+  },
+  {
+    "nome": "Devore Sorveteria e Lanches",
+    "tipo": "restaurante",
+    "lat": -5.856799,
+    "lng": -35.205885
+  },
+  {
+    "nome": "Divino Fogão",
+    "tipo": "restaurante",
+    "lat": -5.841733,
+    "lng": -35.212272
+  },
+  {
+    "nome": "Divino Fogão",
+    "tipo": "restaurante",
+    "lat": -5.811755,
+    "lng": -35.207167
+  },
+  {
+    "nome": "Dobradinha do Lucas",
+    "tipo": "restaurante",
+    "lat": -5.829794,
+    "lng": -35.2033
+  },
+  {
+    "nome": "Dunas Restaurante",
+    "tipo": "restaurante",
+    "lat": -5.867528,
+    "lng": -35.185481
+  },
+  {
+    "nome": "Dunnas Restaurante",
+    "tipo": "restaurante",
+    "lat": -5.86377,
+    "lng": -35.189359
+  },
+  {
+    "nome": "Effó Restaurante",
+    "tipo": "restaurante",
+    "lat": -5.818829,
+    "lng": -35.214418
+  },
+  {
+    "nome": "emporio com sabor",
+    "tipo": "restaurante",
+    "lat": -5.866322,
+    "lng": -35.185211
+  },
+  {
+    "nome": "Espetinho do Apodi",
+    "tipo": "restaurante",
+    "lat": -5.891104,
+    "lng": -35.234556
+  },
+  {
+    "nome": "Espetinho do Bombado",
+    "tipo": "restaurante",
+    "lat": -5.898905,
+    "lng": -35.195967
+  },
+  {
+    "nome": "Estupendo",
+    "tipo": "restaurante",
+    "lat": -5.81099,
+    "lng": -35.207462
+  },
+  {
+    "nome": "Estupendo",
+    "tipo": "restaurante",
+    "lat": -5.841601,
+    "lng": -35.211955
+  },
+  {
+    "nome": "Famiglia Reis Magos",
+    "tipo": "restaurante",
+    "lat": -5.855903,
+    "lng": -35.19915
+  },
+  {
+    "nome": "Farofa D'Água",
+    "tipo": "restaurante",
+    "lat": -5.870894,
+    "lng": -35.181969
+  },
+  {
+    "nome": "Fast Grill",
+    "tipo": "restaurante",
+    "lat": -5.841691,
+    "lng": -35.212172
+  },
+  {
+    "nome": "Flor de Jambu",
+    "tipo": "restaurante",
+    "lat": -5.871152,
+    "lng": -35.180452
+  },
+  {
+    "nome": "Fogo & Chama Express",
+    "tipo": "restaurante",
+    "lat": -5.869966,
+    "lng": -35.18208
+  },
+  {
+    "nome": "Frango Crocante",
+    "tipo": "restaurante",
+    "lat": -5.865282,
+    "lng": -35.206642
+  },
+  {
+    "nome": "Fratelli",
+    "tipo": "restaurante",
+    "lat": -5.822096,
+    "lng": -35.200882
+  },
+  {
+    "nome": "Galo do Alto",
+    "tipo": "restaurante",
+    "lat": -5.880566,
+    "lng": -35.176483
+  },
+  {
+    "nome": "Gimioni",
+    "tipo": "restaurante",
+    "lat": -5.868169,
+    "lng": -35.182999
+  },
+  {
+    "nome": "Ginza",
+    "tipo": "restaurante",
+    "lat": -5.811415,
+    "lng": -35.206686
+  },
+  {
+    "nome": "Goodala",
+    "tipo": "restaurante",
+    "lat": -5.880295,
+    "lng": -35.174632
+  },
+  {
+    "nome": "Gosto e sabor",
+    "tipo": "restaurante",
+    "lat": -5.921383,
+    "lng": -35.265487
+  },
+  {
+    "nome": "Gostoso Sabor",
+    "tipo": "restaurante",
+    "lat": -5.871468,
+    "lng": -35.208638
+  },
+  {
+    "nome": "Grill Nordestino",
+    "tipo": "restaurante",
+    "lat": -5.859332,
+    "lng": -35.214162
+  },
+  {
+    "nome": "Guac Mex y Co.",
+    "tipo": "restaurante",
+    "lat": -5.87497,
+    "lng": -35.180201
+  },
+  {
+    "nome": "Guinza",
+    "tipo": "restaurante",
+    "lat": -5.866166,
+    "lng": -35.181738
+  },
+  {
+    "nome": "Gusto Forneria",
+    "tipo": "restaurante",
+    "lat": -5.817249,
+    "lng": -35.206489
+  },
+  {
+    "nome": "Gustto Praia",
+    "tipo": "restaurante",
+    "lat": -5.868595,
+    "lng": -35.182739
+  },
+  {
+    "nome": "Hua da li",
+    "tipo": "restaurante",
+    "lat": -5.810778,
+    "lng": -35.207129
+  },
+  {
+    "nome": "Iang Chao",
+    "tipo": "restaurante",
+    "lat": -5.811134,
+    "lng": -35.207514
+  },
+  {
+    "nome": "Irachai Midway Mall",
+    "tipo": "restaurante",
+    "lat": -5.811465,
+    "lng": -35.207047
+  },
+  {
+    "nome": "Japa em Casa",
+    "tipo": "restaurante",
+    "lat": -5.81282,
+    "lng": -35.201705
+  },
+  {
+    "nome": "JK Alimentos",
+    "tipo": "restaurante",
+    "lat": -5.817263,
+    "lng": -35.200644
+  },
+  {
+    "nome": "Kalaz",
+    "tipo": "restaurante",
+    "lat": -5.838929,
+    "lng": -35.214446
+  },
+  {
+    "nome": "Kintal Lanches",
+    "tipo": "restaurante",
+    "lat": -5.917024,
+    "lng": -35.269062
+  },
+  {
+    "nome": "La Cachette",
+    "tipo": "restaurante",
+    "lat": -5.88017,
+    "lng": -35.174327
+  },
+  {
+    "nome": "La Donna",
+    "tipo": "restaurante",
+    "lat": -5.83684,
+    "lng": -35.219225
+  },
+  {
+    "nome": "Lancheria da Penha",
+    "tipo": "restaurante",
+    "lat": -5.904858,
+    "lng": -35.269308
+  },
+  {
+    "nome": "Longe Feng",
+    "tipo": "restaurante",
+    "lat": -5.815396,
+    "lng": -35.205338
+  },
+  {
+    "nome": "Louro Restaurante & Service",
+    "tipo": "restaurante",
+    "lat": -5.818704,
+    "lng": -35.228954
+  },
+  {
+    "nome": "Lula Restaurante",
+    "tipo": "restaurante",
+    "lat": -5.820967,
+    "lng": -35.202101
+  },
+  {
+    "nome": "Maka Sushi Bar",
+    "tipo": "restaurante",
+    "lat": -5.859533,
+    "lng": -35.214315
+  },
+  {
+    "nome": "Mangai",
+    "tipo": "restaurante",
+    "lat": -5.819926,
+    "lng": -35.212368
+  },
+  {
+    "nome": "Mango",
+    "tipo": "restaurante",
+    "lat": -5.881022,
+    "lng": -35.171948
+  },
+  {
+    "nome": "Maria Caju",
+    "tipo": "restaurante",
+    "lat": -5.878967,
+    "lng": -35.175514
+  },
+  {
+    "nome": "Marmitaria Buffet",
+    "tipo": "restaurante",
+    "lat": -5.864308,
+    "lng": -35.209939
+  },
+  {
+    "nome": "Marmitaria Paladar Bem Bom",
+    "tipo": "restaurante",
+    "lat": -5.874108,
+    "lng": -35.212899
+  },
+  {
+    "nome": "Massa Finna",
+    "tipo": "restaurante",
+    "lat": -5.843138,
+    "lng": -35.208848
+  },
+  {
+    "nome": "Matraca´s Pizzaria",
+    "tipo": "restaurante",
+    "lat": -5.855224,
+    "lng": -35.203858
+  },
+  {
+    "nome": "Matulão",
+    "tipo": "restaurante",
+    "lat": -5.845009,
+    "lng": -35.207843
+  },
+  {
+    "nome": "Mazzano",
+    "tipo": "restaurante",
+    "lat": -5.875225,
+    "lng": -35.178807
+  },
+  {
+    "nome": "Mega lanche",
+    "tipo": "restaurante",
+    "lat": -5.920931,
+    "lng": -35.265264
+  },
+  {
+    "nome": "Mestre Cuca",
+    "tipo": "restaurante",
+    "lat": -5.855697,
+    "lng": -35.211228
+  },
+  {
+    "nome": "Mina D' Água",
+    "tipo": "restaurante",
+    "lat": -5.867771,
+    "lng": -35.1813
+  },
+  {
+    "nome": "Mini Kalzone",
+    "tipo": "restaurante",
+    "lat": -5.811176,
+    "lng": -35.206936
+  },
+  {
+    "nome": "Mirassol Grill",
+    "tipo": "restaurante",
+    "lat": -5.842576,
+    "lng": -35.209148
+  },
+  {
+    "nome": "Mirassol Lanches",
+    "tipo": "restaurante",
+    "lat": -5.84289,
+    "lng": -35.209324
+  },
+  {
+    "nome": "Mister burg",
+    "tipo": "restaurante",
+    "lat": -5.926581,
+    "lng": -35.265304
+  },
+  {
+    "nome": "Mister burger",
+    "tipo": "restaurante",
+    "lat": -5.883912,
+    "lng": -35.249427
+  },
+  {
+    "nome": "Mister Pizza",
+    "tipo": "restaurante",
+    "lat": -5.811383,
+    "lng": -35.207014
+  },
+  {
+    "nome": "Moinho",
+    "tipo": "restaurante",
+    "lat": -5.861445,
+    "lng": -35.202598
+  },
+  {
+    "nome": "Montana Grill",
+    "tipo": "restaurante",
+    "lat": -5.810825,
+    "lng": -35.206997
+  },
+  {
+    "nome": "Monte Fuji",
+    "tipo": "restaurante",
+    "lat": -5.843312,
+    "lng": -35.218958
+  },
+  {
+    "nome": "Moppaena's",
+    "tipo": "restaurante",
+    "lat": -5.856376,
+    "lng": -35.236925
+  },
+  {
+    "nome": "Motivos",
+    "tipo": "restaurante",
+    "lat": -5.866423,
+    "lng": -35.185113
+  },
+  {
+    "nome": "Mozzarela",
+    "tipo": "restaurante",
+    "lat": -5.821881,
+    "lng": -35.208213
+  },
+  {
+    "nome": "mr cupcake",
+    "tipo": "restaurante",
+    "lat": -5.839936,
+    "lng": -35.215003
+  },
+  {
+    "nome": "Mr. Zé",
+    "tipo": "restaurante",
+    "lat": -5.874567,
+    "lng": -35.224657
+  },
+  {
+    "nome": "Natal Pizzaria & Ristorante",
+    "tipo": "restaurante",
+    "lat": -5.863333,
+    "lng": -35.205149
+  },
+  {
+    "nome": "Nau Frutos do Mar",
+    "tipo": "restaurante",
+    "lat": -5.846398,
+    "lng": -35.199566
+  },
+  {
+    "nome": "Nutre",
+    "tipo": "restaurante",
+    "lat": -5.838466,
+    "lng": -35.214428
+  },
+  {
+    "nome": "O Amarelinho",
+    "tipo": "restaurante",
+    "lat": -5.820068,
+    "lng": -35.213348
+  },
+  {
+    "nome": "O Chambaril",
+    "tipo": "restaurante",
+    "lat": -5.866986,
+    "lng": -35.203293
+  },
+  {
+    "nome": "O Costelão Fogo de Chão",
+    "tipo": "restaurante",
+    "lat": -5.858097,
+    "lng": -35.205845
+  },
+  {
+    "nome": "Ô D'Casa",
+    "tipo": "restaurante",
+    "lat": -5.830361,
+    "lng": -35.210688
+  },
+  {
+    "nome": "O Peixe",
+    "tipo": "restaurante",
+    "lat": -5.871522,
+    "lng": -35.180889
+  },
+  {
+    "nome": "O Sandwich",
+    "tipo": "restaurante",
+    "lat": -5.849497,
+    "lng": -35.20058
+  },
+  {
+    "nome": "Only Pizza",
+    "tipo": "restaurante",
+    "lat": -5.871171,
+    "lng": -35.18111
+  },
+  {
+    "nome": "Oslo Bar",
+    "tipo": "restaurante",
+    "lat": -5.883142,
+    "lng": -35.169406
+  },
+  {
+    "nome": "Paçoca do Lavô",
+    "tipo": "restaurante",
+    "lat": -5.854955,
+    "lng": -35.2081
+  },
+  {
+    "nome": "Paladar Sertanejo",
+    "tipo": "restaurante",
+    "lat": -5.843775,
+    "lng": -35.208402
+  },
+  {
+    "nome": "Paladar Tropical Restaurante",
+    "tipo": "restaurante",
+    "lat": -5.828076,
+    "lng": -35.22145
+  },
+  {
+    "nome": "Pasta e Pasta",
+    "tipo": "restaurante",
+    "lat": -5.811279,
+    "lng": -35.207567
+  },
+  {
+    "nome": "Pastelanche",
+    "tipo": "restaurante",
+    "lat": -5.871262,
+    "lng": -35.203669
+  },
+  {
+    "nome": "Pastelaria do Raffas",
+    "tipo": "restaurante",
+    "lat": -5.926462,
+    "lng": -35.270971
+  },
+  {
+    "nome": "Pastelaria e Pizzaria Cunhaú",
+    "tipo": "restaurante",
+    "lat": -5.870549,
+    "lng": -35.208683
+  },
+  {
+    "nome": "Pastelouco",
+    "tipo": "restaurante",
+    "lat": -5.922659,
+    "lng": -35.209887
+  },
+  {
+    "nome": "Pastelouco",
+    "tipo": "restaurante",
+    "lat": -5.880603,
+    "lng": -35.205719
+  },
+  {
+    "nome": "Pastelouco",
+    "tipo": "restaurante",
+    "lat": -5.922645,
+    "lng": -35.209882
+  },
+  {
+    "nome": "Pé de Moleque",
+    "tipo": "restaurante",
+    "lat": -5.810824,
+    "lng": -35.207397
+  },
+  {
+    "nome": "Pedacinho do serido",
+    "tipo": "restaurante",
+    "lat": -5.867638,
+    "lng": -35.185571
+  },
+  {
+    "nome": "Peixada do Cumpadre",
+    "tipo": "restaurante",
+    "lat": -5.840365,
+    "lng": -35.220593
+  },
+  {
+    "nome": "Piazzale",
+    "tipo": "restaurante",
+    "lat": -5.811408,
+    "lng": -35.206759
+  },
+  {
+    "nome": "Piazzale",
+    "tipo": "restaurante",
+    "lat": -5.88353,
+    "lng": -35.182274
+  },
+  {
+    "nome": "Picanha & Cia",
+    "tipo": "restaurante",
+    "lat": -5.880306,
+    "lng": -35.172587
+  },
+  {
+    "nome": "Pimenta de Cheiro",
+    "tipo": "restaurante",
+    "lat": -5.86514,
+    "lng": -35.210959
+  },
+  {
+    "nome": "Pinga Fogo",
+    "tipo": "restaurante",
+    "lat": -5.871354,
+    "lng": -35.181024
+  },
+  {
+    "nome": "Pinga Fogo",
+    "tipo": "restaurante",
+    "lat": -5.821217,
+    "lng": -35.214142
+  },
+  {
+    "nome": "Pirandelo´s",
+    "tipo": "restaurante",
+    "lat": -5.81839,
+    "lng": -35.205952
+  },
+  {
+    "nome": "Pirandelos",
+    "tipo": "restaurante",
+    "lat": -5.850287,
+    "lng": -35.204709
+  },
+  {
+    "nome": "Pirangi Lanches",
+    "tipo": "restaurante",
+    "lat": -5.872528,
+    "lng": -35.208821
+  },
+  {
+    "nome": "Pirão de queijo",
+    "tipo": "restaurante",
+    "lat": -5.889349,
+    "lng": -35.250128
+  },
+  {
+    "nome": "Pittsburg",
+    "tipo": "restaurante",
+    "lat": -5.811207,
+    "lng": -35.207541
+  },
+  {
+    "nome": "Pizza & Pasta da Walter",
+    "tipo": "restaurante",
+    "lat": -5.86677,
+    "lng": -35.184298
+  },
+  {
+    "nome": "Pizza Hut",
+    "tipo": "restaurante",
+    "lat": -5.810802,
+    "lng": -35.207063
+  },
+  {
+    "nome": "Pizzaria Maranata",
+    "tipo": "restaurante",
+    "lat": -5.85491,
+    "lng": -35.20368
+  },
+  {
+    "nome": "Pizzaria Neópolis",
+    "tipo": "restaurante",
+    "lat": -5.867987,
+    "lng": -35.21082
+  },
+  {
+    "nome": "Pizzaria no Metro",
+    "tipo": "restaurante",
+    "lat": -5.837783,
+    "lng": -35.219593
+  },
+  {
+    "nome": "Pizzaria Reis Magos",
+    "tipo": "restaurante",
+    "lat": -5.810944,
+    "lng": -35.206856
+  },
+  {
+    "nome": "Pizzaria Reis Magos",
+    "tipo": "restaurante",
+    "lat": -5.816782,
+    "lng": -35.218418
+  },
+  {
+    "nome": "pleno acai",
+    "tipo": "restaurante",
+    "lat": -5.840455,
+    "lng": -35.21726
+  },
+  {
+    "nome": "Podium",
+    "tipo": "restaurante",
+    "lat": -5.835528,
+    "lng": -35.212406
+  },
+  {
+    "nome": "Ponta negra grill",
+    "tipo": "restaurante",
+    "lat": -5.868123,
+    "lng": -35.185931
+  },
+  {
+    "nome": "Ponto do Frango",
+    "tipo": "restaurante",
+    "lat": -5.857117,
+    "lng": -35.205882
+  },
+  {
+    "nome": "Popular",
+    "tipo": "restaurante",
+    "lat": -5.914884,
+    "lng": -35.263499
+  },
+  {
+    "nome": "Poty",
+    "tipo": "restaurante",
+    "lat": -5.82972,
+    "lng": -35.20213
+  },
+  {
+    "nome": "Puro tempero",
+    "tipo": "restaurante",
+    "lat": -5.883583,
+    "lng": -35.249357
+  },
+  {
+    "nome": "Querubinaz",
+    "tipo": "restaurante",
+    "lat": -5.878711,
+    "lng": -35.173929
+  },
+  {
+    "nome": "Rainha do pastel",
+    "tipo": "restaurante",
+    "lat": -5.929594,
+    "lng": -35.265315
+  },
+  {
+    "nome": "Recanto do Guaraná",
+    "tipo": "restaurante",
+    "lat": -5.886354,
+    "lng": -35.169064
+  },
+  {
+    "nome": "Recanto do Paraíba",
+    "tipo": "restaurante",
+    "lat": -5.857303,
+    "lng": -35.205582
+  },
+  {
+    "nome": "Rei do bode",
+    "tipo": "restaurante",
+    "lat": -5.920928,
+    "lng": -35.26938
+  },
+  {
+    "nome": "Rei do caldo",
+    "tipo": "restaurante",
+    "lat": -5.920119,
+    "lng": -35.265394
+  },
+  {
+    "nome": "rest food",
+    "tipo": "restaurante",
+    "lat": -5.858016,
+    "lng": -35.213689
+  },
+  {
+    "nome": "Restaurant Tapiocariadavó",
+    "tipo": "restaurante",
+    "lat": -5.885667,
+    "lng": -35.168751
+  },
+  {
+    "nome": "Restaurante Caicó",
+    "tipo": "restaurante",
+    "lat": -5.858437,
+    "lng": -35.208585
+  },
+  {
+    "nome": "Restaurante Canaã",
+    "tipo": "restaurante",
+    "lat": -5.883433,
+    "lng": -35.249349
+  },
+  {
+    "nome": "Restaurante da APURN",
+    "tipo": "restaurante",
+    "lat": -5.839808,
+    "lng": -35.200206
+  },
+  {
+    "nome": "Restaurante Da galera",
+    "tipo": "restaurante",
+    "lat": -5.8861,
+    "lng": -35.249598
+  },
+  {
+    "nome": "Restaurante da Nininha",
+    "tipo": "restaurante",
+    "lat": -5.826239,
+    "lng": -35.20057
+  },
+  {
+    "nome": "Restaurante da reitoria UFRN",
+    "tipo": "restaurante",
+    "lat": -5.8398,
+    "lng": -35.201564
+  },
+  {
+    "nome": "Restaurante Mangai",
+    "tipo": "restaurante",
+    "lat": -5.819486,
+    "lng": -35.212101
+  },
+  {
+    "nome": "Restaurante Mangai",
+    "tipo": "restaurante",
+    "lat": -5.867314,
+    "lng": -35.181515
+  },
+  {
+    "nome": "Restaurante Popular do Centro Administrativo",
+    "tipo": "restaurante",
+    "lat": -5.832065,
+    "lng": -35.21612
+  },
+  {
+    "nome": "Restaurante Santa maria",
+    "tipo": "restaurante",
+    "lat": -5.828485,
+    "lng": -35.219437
+  },
+  {
+    "nome": "Restaurante Soteropolitano",
+    "tipo": "restaurante",
+    "lat": -5.864567,
+    "lng": -35.20935
+  },
+  {
+    "nome": "Restaurante Terra & Mar",
+    "tipo": "restaurante",
+    "lat": -5.874398,
+    "lng": -35.225034
+  },
+  {
+    "nome": "Restaurante Universitário",
+    "tipo": "restaurante",
+    "lat": -5.833264,
+    "lng": -35.203743
+  },
+  {
+    "nome": "Rossopomodoro",
+    "tipo": "restaurante",
+    "lat": -5.876426,
+    "lng": -35.182382
+  },
+  {
+    "nome": "Sabor Brasil",
+    "tipo": "restaurante",
+    "lat": -5.811549,
+    "lng": -35.207674
+  },
+  {
+    "nome": "Sabor da Zona Sul",
+    "tipo": "restaurante",
+    "lat": -5.861234,
+    "lng": -35.209754
+  },
+  {
+    "nome": "Sabor Sertanejo",
+    "tipo": "restaurante",
+    "lat": -5.854473,
+    "lng": -35.202033
+  },
+  {
+    "nome": "Sal e Brasa Churrascaria",
+    "tipo": "restaurante",
+    "lat": -5.855101,
+    "lng": -35.200414
+  },
+  {
+    "nome": "Samosaria HARE",
+    "tipo": "restaurante",
+    "lat": -5.877921,
+    "lng": -35.18101
+  },
+  {
+    "nome": "Self Service da Cecília",
+    "tipo": "restaurante",
+    "lat": -5.863621,
+    "lng": -35.207276
+  },
+  {
+    "nome": "Sorveteria Ster Bom",
+    "tipo": "restaurante",
+    "lat": -5.811062,
+    "lng": -35.207488
+  },
+  {
+    "nome": "Sr. Pastel",
+    "tipo": "restaurante",
+    "lat": -5.921908,
+    "lng": -35.210236
+  },
+  {
+    "nome": "Styllo Sampa",
+    "tipo": "restaurante",
+    "lat": -5.873634,
+    "lng": -35.181203
+  },
+  {
+    "nome": "Super Pizza",
+    "tipo": "restaurante",
+    "lat": -5.845424,
+    "lng": -35.210274
+  },
+  {
+    "nome": "Suricato",
+    "tipo": "restaurante",
+    "lat": -5.818525,
+    "lng": -35.214101
+  },
+  {
+    "nome": "Suricato Pizzaria",
+    "tipo": "restaurante",
+    "lat": -5.839923,
+    "lng": -35.216549
+  },
+  {
+    "nome": "Suricato Pizzaria",
+    "tipo": "restaurante",
+    "lat": -5.851113,
+    "lng": -35.202354
+  },
+  {
+    "nome": "Sushi & Seafood House",
+    "tipo": "restaurante",
+    "lat": -5.816964,
+    "lng": -35.209503
+  },
+  {
+    "nome": "Sushi Urbano",
+    "tipo": "restaurante",
+    "lat": -5.86517,
+    "lng": -35.209397
+  },
+  {
+    "nome": "Sushideli",
+    "tipo": "restaurante",
+    "lat": -5.820128,
+    "lng": -35.210644
+  },
+  {
+    "nome": "Sushimi",
+    "tipo": "restaurante",
+    "lat": -5.841628,
+    "lng": -35.212022
+  },
+  {
+    "nome": "Taboleiro",
+    "tipo": "restaurante",
+    "lat": -5.880567,
+    "lng": -35.201386
+  },
+  {
+    "nome": "Tábua de Carne",
+    "tipo": "restaurante",
+    "lat": -5.862472,
+    "lng": -35.19089
+  },
+  {
+    "nome": "Takami Japanese Restaurant",
+    "tipo": "restaurante",
+    "lat": -5.819428,
+    "lng": -35.213074
+  },
+  {
+    "nome": "Thin San",
+    "tipo": "restaurante",
+    "lat": -5.864235,
+    "lng": -35.188425
+  },
+  {
+    "nome": "Tia Zefa Restaurante",
+    "tipo": "restaurante",
+    "lat": -5.848356,
+    "lng": -35.213254
+  },
+  {
+    "nome": "Tirinete",
+    "tipo": "restaurante",
+    "lat": -5.810762,
+    "lng": -35.207191
+  },
+  {
+    "nome": "Tomatino",
+    "tipo": "restaurante",
+    "lat": -5.881933,
+    "lng": -35.180906
+  },
+  {
+    "nome": "Vila Rica Café",
+    "tipo": "restaurante",
+    "lat": -5.849441,
+    "lng": -35.204929
+  },
+  {
+    "nome": "Villa Mangiare",
+    "tipo": "restaurante",
+    "lat": -5.8219,
+    "lng": -35.213888
+  },
+  {
+    "nome": "Village Pizzaria",
+    "tipo": "restaurante",
+    "lat": -5.864262,
+    "lng": -35.209134
+  },
+  {
+    "nome": "Villine Pizzas",
+    "tipo": "restaurante",
+    "lat": -5.822204,
+    "lng": -35.220513
+  },
+  {
+    "nome": "Virgulinu´s Bistrô",
+    "tipo": "restaurante",
+    "lat": -5.836354,
+    "lng": -35.224874
+  },
+  {
+    "nome": "Vixe Maria!",
+    "tipo": "restaurante",
+    "lat": -5.838348,
+    "lng": -35.213279
+  },
+  {
+    "nome": "Yan Ping",
+    "tipo": "restaurante",
+    "lat": -5.811406,
+    "lng": -35.207615
+  },
+  {
+    "nome": "Zeh Cozinha",
+    "tipo": "restaurante",
+    "lat": -5.820278,
+    "lng": -35.210892
+  }
+]

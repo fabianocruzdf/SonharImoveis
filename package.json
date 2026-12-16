@@ -1,0 +1,18 @@
+{
+  "name": "sonhar-imoveis",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Site acadêmico da Sonhar Imóveis — frontend estático com Vite.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "vite": "^8.4.4"
+  }
+}

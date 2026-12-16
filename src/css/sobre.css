@@ -1,0 +1,170 @@
+.page-hero {
+  padding: 3.6rem 0 1.4rem;
+}
+
+.section-follow {
+  padding-top: 0;
+}
+
+.page-hero h1 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  margin-bottom: 0.8rem;
+}
+
+.page-hero p {
+  max-width: 40rem;
+  color: var(--muted);
+  font-size: 1.08rem;
+}
+
+.mvv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.mvv-card,
+.info-card,
+.diff-card,
+.team-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+.mvv-card {
+  padding: 1.7rem 1.5rem;
+}
+
+.mvv-card h2 {
+  font-size: 1.15rem;
+}
+
+.mvv-card p,
+.mvv-card li {
+  color: var(--muted);
+}
+
+.mvv-card ul {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.2rem;
+}
+
+.info-card {
+  padding: 1.8rem 1.6rem;
+}
+
+.info-card h2 {
+  font-size: 1.3rem;
+}
+
+.info-card p:last-child,
+.diff-card p {
+  margin-bottom: 0;
+  color: var(--muted);
+}
+
+.chip-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin: 1rem 0 0;
+}
+
+.chip {
+  background: var(--beige);
+  color: var(--navy);
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  font-size: 0.92rem;
+}
+
+.diff-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.diff-card {
+  padding: 1.35rem 1.25rem;
+}
+
+.diff-card h3 {
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+}
+
+.team-intro {
+  max-width: 38rem;
+  color: var(--muted);
+  margin-bottom: 1.8rem;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+}
+
+.team-card {
+  overflow: hidden;
+}
+
+.team-card img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: center top;
+}
+
+.team-body {
+  padding: 1.2rem 1.2rem 1.35rem;
+}
+
+.team-body h3 {
+  font-size: 1.05rem;
+  margin-bottom: 0.25rem;
+}
+
+.team-role {
+  color: var(--gold-deep);
+  font-family: var(--font-title);
+  font-size: 0.82rem;
+  letter-spacing: 0.03em;
+  margin-bottom: 0.7rem;
+}
+
+.team-body p {
+  color: var(--muted);
+  margin-bottom: 0.45rem;
+  font-size: 0.95rem;
+}
+
+.team-body p:last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 960px) {
+  .mvv-grid,
+  .diff-grid,
+  .team-grid,
+  .split {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 700px) {
+  .mvv-grid,
+  .diff-grid,
+  .team-grid,
+  .split {
+    grid-template-columns: 1fr;
+  }
+}

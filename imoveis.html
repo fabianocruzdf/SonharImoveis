@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imóveis | Sonhar Imóveis</title>
+    <meta
+      name="description"
+      content="Mapa de imóveis da Sonhar Imóveis na Zona Sul de Natal e Nova Parnamirim."
+    />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Montserrat:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/css/base.css" />
+    <link rel="stylesheet" href="/src/css/imoveis.css" />
+  </head>
+  <body class="pagina-imoveis">
+    <a class="skip-link" href="#mapa">Ir para o mapa</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="/" aria-label="Sonhar Imóveis — início">
+          <img src="/assets/brand/simbolo.png" alt="" width="58" height="29" />
+          <span class="brand-text">
+            <strong>Sonhar</strong>
+            <span>Imóveis</span>
+          </span>
+        </a>
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="menu-principal"
+          aria-label="Abrir menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="site-nav" id="menu-principal" aria-label="Principal">
+          <a href="/">Início</a>
+          <a href="/imoveis" aria-current="page">Imóveis</a>
+          <a href="/sobre">Sobre</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo" class="mapa-app">
+      <div
+        id="mapa"
+        role="application"
+        aria-label="Mapa de imóveis da Zona Sul de Natal e Nova Parnamirim"
+      ></div>
+
+      <aside id="painel-filtros" class="painel-filtros" aria-label="Filtros de imóveis">
+        <h1>Encontre seu imóvel</h1>
+        <p class="subtitulo">Zona Sul de Natal e Nova Parnamirim</p>
+
+        <form id="form-filtros">
+          <fieldset class="filtros-grupo">
+            <legend>Finalidade</legend>
+            <div class="chips">
+              <label class="chip">
+                <input type="checkbox" name="finalidade" value="alugar" />
+                Alugar
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="finalidade" value="comprar" />
+                Comprar
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="filtros-grupo">
+            <legend>Tipo</legend>
+            <div class="chips">
+              <label class="chip">
+                <input type="checkbox" name="tipo" value="apartamento" />
+                Apartamento
+              </label>
+              <label class="chip">
+                <input type="checkbox" name="tipo" value="casa" />
+                Casa
+              </label>
+            </div>
+          </fieldset>
+
+          <fieldset class="filtros-grupo">
+            <legend>Localização</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" name="bairro" value="Lagoa Nova" /> Lagoa Nova</label>
+              <label><input type="checkbox" name="bairro" value="Nova Descoberta" /> Nova Descoberta</label>
+              <label><input type="checkbox" name="bairro" value="Candelária" /> Candelária</label>
+              <label><input type="checkbox" name="bairro" value="Capim Macio" /> Capim Macio</label>
+              <label><input type="checkbox" name="bairro" value="Pitimbu" /> Pitimbu</label>
+              <label><input type="checkbox" name="bairro" value="Neópolis" /> Neópolis</label>
+              <label><input type="checkbox" name="bairro" value="Ponta Negra" /> Ponta Negra</label>
+              <label><input type="checkbox" name="bairro" value="Nova Parnamirim" /> Nova Parnamirim</label>
+            </div>
+          </fieldset>
+
+          <fieldset class="filtros-grupo">
+            <legend>Pontos próximos</legend>
+            <div class="check-grid">
+              <label><input type="checkbox" name="ponto" value="escola" /> Escola</label>
+              <label><input type="checkbox" name="ponto" value="hospital" /> Hospitais</label>
+              <label><input type="checkbox" name="ponto" value="posto" /> Postos de gasolina</label>
+              <label><input type="checkbox" name="ponto" value="padaria" /> Padarias</label>
+              <label><input type="checkbox" name="ponto" value="restaurante" /> Restaurantes</label>
+            </div>
+          </fieldset>
+
+          <div class="filtros-dupla">
+            <label>
+              <span>Preço mínimo</span>
+              <input type="number" name="precoMin" min="0" step="100" inputmode="numeric" placeholder="R$" />
+            </label>
+            <label>
+              <span>Preço máximo</span>
+              <input type="number" name="precoMax" min="0" step="100" inputmode="numeric" placeholder="R$" />
+            </label>
+          </div>
+
+          <div class="filtros-dupla filtros-dupla--quartos">
+            <label>
+              <span>Quartos mínimo</span>
+              <input type="number" name="quartosMin" min="0" max="10" step="1" inputmode="numeric" />
+            </label>
+            <label>
+              <span>Quartos máximo</span>
+              <input type="number" name="quartosMax" min="0" max="10" step="1" inputmode="numeric" />
+            </label>
+          </div>
+
+          <label class="filtros-campo">
+            <span>Vagas de garagem (mínimo)</span>
+            <select name="vagasMin">
+              <option value="">Qualquer</option>
+              <option value="1">1 ou mais</option>
+              <option value="2">2 ou mais</option>
+              <option value="3">3 ou mais</option>
+              <option value="4">4 ou mais</option>
+            </select>
+          </label>
+
+          <p id="filtros-status" role="status"></p>
+          <button class="btn-buscar" type="submit">Buscar</button>
+        </form>
+      </aside>
+
+      <button
+        id="btn-reabrir-filtros"
+        class="filtros-reabrir"
+        type="button"
+        hidden
+        aria-label="Abrir filtros"
+      >
+        ›
+      </button>
+
+      <aside
+        id="card-imovel"
+        class="card-imovel"
+        hidden
+        aria-hidden="true"
+        aria-label="Detalhes do imóvel"
+      >
+        <div class="card-imovel__toolbar">
+          <button id="card-expandir" type="button">Expandir</button>
+          <button id="card-restaurar" type="button" hidden>Restaurar</button>
+          <button id="card-fechar" class="btn-fechar" type="button">Fechar</button>
+        </div>
+
+        <div class="card-imovel__layout">
+          <div class="card-imovel__galeria">
+            <img id="card-foto" alt="" />
+            <button
+              id="card-foto-prev"
+              class="card-imovel__nav prev"
+              type="button"
+              hidden
+              aria-label="Foto anterior"
+            >
+              ‹
+            </button>
+            <button
+              id="card-foto-next"
+              class="card-imovel__nav next"
+              type="button"
+              hidden
+              aria-label="Próxima foto"
+            >
+              ›
+            </button>
+            <span id="card-foto-indice" class="card-imovel__indice" hidden></span>
+          </div>
+
+          <div class="card-imovel__corpo">
+            <div class="card-imovel__tags">
+              <span id="card-finalidade" class="tag"></span>
+              <span id="card-tipo" class="tag"></span>
+            </div>
+            <h2 id="card-titulo"></h2>
+            <p id="card-endereco" class="card-imovel__endereco"></p>
+            <p id="card-preco" class="card-imovel__preco"></p>
+            <p id="card-condominio" class="card-imovel__condominio" hidden></p>
+            <ul id="card-meta" class="card-imovel__meta"></ul>
+            <p id="card-descricao" class="card-imovel__descricao"></p>
+            <ul id="card-comodidades" class="card-imovel__comodidades"></ul>
+
+            <section class="card-pois" aria-live="polite">
+              <h3>Pontos próximos</h3>
+              <p id="card-pois-status"></p>
+              <div id="card-pois-lista"></div>
+            </section>
+          </div>
+        </div>
+      </aside>
+
+      <p id="aviso-dados" class="aviso-dados" hidden></p>
+    </main>
+
+    <script type="module" src="/src/js/nav.js"></script>
+    <script type="module" src="/src/js/imoveis.js"></script>
+  </body>
+</html>
