@@ -7,6 +7,14 @@ services:
     restart: unless-stopped
     expose:
       - "80"
+    environment:
+      GEMINI_API_KEY: ${GEMINI_API_KEY:-}
+      GEMINI_MODEL: ${GEMINI_MODEL:-gemini-2.5-flash}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@sonharimoveis.site}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-}
+      DATA_DIR: /data
+    volumes:
+      - sonhar_data:/data
     healthcheck:
       test: ["CMD", "curl", "--fail", "--silent", "http://127.0.0.1/health"]
       interval: 15s
@@ -20,3 +28,7 @@ networks:
   easypanel:
     external: true
     name: ${EASYPANEL_NETWORK_NAME:-easypanel}
+
+# Banco SQLite e fotos do painel. Não apagar este volume.
+volumes:
+  sonhar_data:

@@ -1,0 +1,641 @@
+/* Painel /adm. Reusa as variáveis de base.css. */
+
+#app {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  min-width: 0;
+}
+
+#app button {
+  font-family: var(--font-title);
+  cursor: pointer;
+}
+
+#app button:disabled {
+  cursor: progress;
+  opacity: 0.65;
+}
+
+#app button:disabled:hover,
+#app button:disabled:focus-visible {
+  transform: none;
+}
+
+#app [hidden] {
+  display: none !important;
+}
+
+#app :focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+.adm-esperando {
+  margin: auto;
+  color: var(--muted);
+  font-family: var(--font-title);
+}
+
+.adm-shell {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.adm-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+  background: var(--navy);
+  color: var(--offwhite);
+  border-bottom: 3px solid var(--gold);
+}
+
+.adm-header-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  min-height: var(--header-h);
+  padding-block: 0.8rem;
+}
+
+.adm-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-right: auto;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--offwhite);
+  text-align: left;
+}
+
+.adm-brand img {
+  width: 64px;
+  height: auto;
+}
+
+.adm-brand-text,
+.adm-login-nome {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.adm-brand-text strong,
+.adm-login-nome strong {
+  font-family: var(--font-title);
+  font-size: 1.05rem;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+.adm-brand-text span,
+.adm-login-nome span {
+  font-family: var(--font-title);
+  font-size: 0.68rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+
+.adm-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.adm-nav button {
+  min-height: 2.75rem;
+  padding: 0.55rem 0.9rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--offwhite);
+  font-size: 0.86rem;
+  letter-spacing: 0.04em;
+}
+
+.adm-nav button:hover,
+.adm-nav button:focus-visible {
+  background: rgba(212, 166, 66, 0.2);
+}
+
+.adm-nav button[aria-current='page'] {
+  background: var(--gold);
+  color: var(--navy);
+}
+
+.adm-conta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.adm-quem {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  max-width: 14rem;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.adm-quem strong {
+  max-width: 14rem;
+  overflow: hidden;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--offwhite);
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.adm-quem span {
+  color: var(--gold);
+  font-size: 0.75rem;
+}
+
+.adm-sair {
+  min-height: 2.5rem;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgba(232, 220, 199, 0.45);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--offwhite);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+}
+
+.adm-sair:hover,
+.adm-sair:focus-visible {
+  border-color: var(--gold);
+  color: var(--gold);
+}
+
+.adm-header-erro {
+  flex-basis: 100%;
+  margin: 0;
+}
+
+.adm-main {
+  flex: 1;
+  padding-top: 1.5rem;
+  padding-bottom: 3rem;
+}
+
+.adm-page-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.adm-page-head h1 {
+  margin: 0;
+  font-size: clamp(1.6rem, 2vw, 2rem);
+}
+
+.adm-page-head h1:focus {
+  outline: none;
+}
+
+.adm-page-head h1:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 4px;
+}
+
+.adm-lead {
+  max-width: 40rem;
+  margin: 0.35rem 0 0;
+  color: var(--muted);
+}
+
+.adm-card {
+  min-width: 0;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  background: #fff;
+  box-shadow: var(--shadow);
+}
+
+.adm-card h2,
+.adm-fotos-bloco h2 {
+  margin-bottom: 0.85rem;
+  font-size: 1.15rem;
+}
+
+.adm-form-card {
+  width: min(52rem, 100%);
+}
+
+.adm-painel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.adm-form {
+  display: grid;
+  gap: 0.9rem;
+  min-width: 0;
+}
+
+.adm-grade {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.9rem 1rem;
+  min-width: 0;
+}
+
+.adm-campo {
+  display: grid;
+  gap: 0.35rem;
+  min-width: 0;
+}
+
+.adm-campo-largo,
+.adm-grade .adm-check {
+  grid-column: 1 / -1;
+}
+
+.adm-rotulo {
+  font-family: var(--font-title);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--navy);
+}
+
+.adm-req {
+  color: var(--gold-deep);
+}
+
+.adm-ajuda {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.85rem;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.adm-campo input,
+.adm-campo select,
+.adm-campo textarea,
+.adm-senha input {
+  width: 100%;
+  min-width: 0;
+  min-height: 3rem;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid var(--line);
+  border-radius: 0.8rem;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+}
+
+.adm-campo textarea {
+  min-height: 7.5rem;
+  resize: vertical;
+}
+
+.adm-campo select {
+  padding-right: 2.2rem;
+  background-color: #fff;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.2 6 6.2 11 1.2' fill='none' stroke='%230B2340' stroke-width='1.6' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.85rem center;
+  appearance: none;
+}
+
+.adm-campo input[type='file'] {
+  min-height: 0;
+  padding: 0.55rem 0.6rem;
+  background: var(--offwhite);
+}
+
+.adm-campo input::placeholder,
+.adm-campo textarea::placeholder {
+  color: #8a939c;
+}
+
+.adm-senha {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.adm-check {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+  min-height: 3rem;
+  color: var(--ink);
+  font-family: var(--font-body);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.adm-check input {
+  width: 1.1rem;
+  height: 1.1rem;
+  accent-color: var(--navy);
+}
+
+.adm-check small {
+  flex-basis: 100%;
+}
+
+.adm-form-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.btn-ghost {
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--navy);
+}
+
+.btn-ghost:hover,
+.btn-ghost:focus-visible {
+  border-color: var(--gold);
+  background: rgba(212, 166, 66, 0.12);
+}
+
+.btn-miudo {
+  min-height: 2.25rem;
+  padding: 0.3rem 0.75rem;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--navy);
+  font-size: 0.78rem;
+  letter-spacing: 0.03em;
+}
+
+.btn-miudo:hover,
+.btn-miudo:focus-visible {
+  border-color: var(--gold);
+}
+
+.btn-miudo-perigo {
+  color: #8a3328;
+  border-color: rgba(138, 51, 40, 0.35);
+}
+
+.btn-miudo-perigo:hover,
+.btn-miudo-perigo:focus-visible {
+  background: #f8e8e4;
+}
+
+.adm-tabela-wrap {
+  overflow-x: auto;
+}
+
+.adm-tabela {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+}
+
+.adm-tabela th {
+  background: rgba(232, 220, 199, 0.45);
+  color: var(--navy);
+  font-family: var(--font-title);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.adm-tabela th,
+.adm-tabela td {
+  padding: 0.75rem 0.7rem;
+  border-bottom: 1px solid var(--line);
+  vertical-align: middle;
+}
+
+.adm-tabela td {
+  overflow-wrap: anywhere;
+}
+
+.adm-tabela tbody tr:hover td {
+  background: rgba(248, 246, 241, 0.9);
+}
+
+.adm-acoes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+
+.adm-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.6rem;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: rgba(94, 125, 107, 0.16);
+  color: var(--sage);
+  font-family: var(--font-title);
+  font-size: 0.72rem;
+  letter-spacing: 0.04em;
+}
+
+.adm-pill-off {
+  background: rgba(11, 35, 64, 0.06);
+  color: var(--muted);
+}
+
+.adm-vazio {
+  margin: 0;
+  color: var(--muted);
+}
+
+.adm-erro,
+.adm-ok,
+.adm-aviso,
+.adm-status {
+  margin: 0 0 1rem;
+  padding: 0.8rem 1rem;
+  border-radius: 0.75rem;
+}
+
+.adm-erro {
+  background: #f8e8e4;
+  color: #7a2e24;
+}
+
+.adm-header .adm-erro {
+  margin: 0;
+}
+
+.adm-ok {
+  background: rgba(94, 125, 107, 0.15);
+  color: var(--navy);
+}
+
+.adm-aviso,
+.adm-status {
+  background: rgba(212, 166, 66, 0.18);
+  color: var(--navy);
+}
+
+.adm-falha {
+  display: grid;
+  gap: 0.85rem;
+  justify-items: start;
+}
+
+.adm-fotos {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(9rem, 1fr));
+  gap: 0.75rem;
+  margin: 0 0 0.5rem;
+}
+
+.adm-fotos img,
+.adm-foto-falha {
+  width: 100%;
+  height: 7.5rem;
+  border-radius: 0.8rem;
+  background: var(--beige);
+  object-fit: cover;
+}
+
+.adm-foto-falha {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  color: var(--navy);
+  font-size: 0.8rem;
+  text-align: center;
+}
+
+.adm-fotos-bloco {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.adm-login-pagina {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.adm-login {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.25rem;
+  padding: 2.5rem var(--gutter);
+  color: var(--offwhite);
+  background:
+    radial-gradient(1200px 480px at 100% -10%, rgba(212, 166, 66, 0.22), transparent 55%),
+    var(--navy);
+}
+
+.adm-login-marca {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.adm-login-marca img {
+  width: 72px;
+  height: auto;
+}
+
+.adm-login-nome {
+  margin: 0;
+}
+
+.adm-login-nome strong {
+  color: var(--offwhite);
+  font-size: 1.35rem;
+}
+
+.adm-login-card {
+  display: grid;
+  gap: 0.85rem;
+  width: min(26rem, 100%);
+  padding: 1.6rem 1.4rem 1.4rem;
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius);
+  background: #fff;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.adm-login-card h1 {
+  margin: 0;
+}
+
+.adm-login-card .adm-lead {
+  margin: 0;
+}
+
+.adm-login-form {
+  display: grid;
+  gap: 0.85rem;
+}
+
+.adm-login-card .btn {
+  width: 100%;
+}
+
+.adm-login-card .adm-erro {
+  margin: 0;
+}
+
+@media (min-width: 960px) {
+  .adm-painel {
+    grid-template-columns: minmax(16rem, 22rem) minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 860px) {
+  .adm-nav {
+    flex-basis: 100%;
+  }
+}
+
+@media (max-width: 720px) {
+  .adm-grade {
+    grid-template-columns: 1fr;
+  }
+
+  .adm-campo-largo,
+  .adm-grade .adm-check {
+    grid-column: auto;
+  }
+
+  .adm-page-head .btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 520px) {
+  .adm-quem {
+    display: none;
+  }
+
+  .adm-form-acoes .btn {
+    flex: 1 1 100%;
+  }
+}

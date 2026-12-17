@@ -9,6 +9,7 @@ const pages = {
   index: 'index.html',
   sobre: 'sobre.html',
   imoveis: 'imoveis.html',
+  adm: 'adm/index.html',
 }
 
 const input = {}
@@ -19,12 +20,50 @@ for (const [name, file] of Object.entries(pages)) {
   }
 }
 
+function arquivoApiAusente(erro) {
+  if (!erro || erro.code !== 'ERR_MODULE_NOT_FOUND') return false
+  const url = typeof erro.url === 'string' ? erro.url : ''
+  if (url.endsWith('/server/app.js')) return true
+  return /Cannot find module ['"][^'"]*server\/app\.js['"]/.test(String(erro.message || ''))
+}
+
+// Import só no serve/preview: `vite build` não executa o sqlite do servidor.
+async function montarApi(server) {
+  try {
+    const { apiMiddleware } = await import('./server/app.js')
+    if (typeof apiMiddleware !== 'function') {
+      throw new Error('server/app.js precisa exportar apiMiddleware')
+    }
+    server.middlewares.use(apiMiddleware)
+  } catch (erro) {
+    if (arquivoApiAusente(erro)) {
+      server.config?.logger?.warn?.(
+        'server/app.js ainda não está disponível. /api, /uploads e /health seguem sem middleware.'
+      )
+      return
+    }
+    throw erro
+  }
+}
+
 function cleanHtmlUrls() {
   const rewrite = (req, res, next) => {
     const raw = req.url || '/'
     const queryAt = raw.indexOf('?')
     const path = queryAt === -1 ? raw : raw.slice(0, queryAt)
     const search = queryAt === -1 ? '' : raw.slice(queryAt)
+
+    if (path === '/adm/index.html' || path === '/adm.html') {
+      res.writeHead(301, { Location: `/adm${search}` })
+      res.end()
+      return
+    }
+
+    if (path === '/adm' || path === '/adm/') {
+      req.url = `/adm/index.html${search}`
+      next()
+      return
+    }
 
     if (path === '/index.html') {
       res.writeHead(301, { Location: `/${search}` })
@@ -52,10 +91,12 @@ function cleanHtmlUrls() {
 
   return {
     name: 'clean-html-urls',
-    configureServer(server) {
+    async configureServer(server) {
+      await montarApi(server)
       server.middlewares.use(rewrite)
     },
-    configurePreviewServer(server) {
+    async configurePreviewServer(server) {
+      await montarApi(server)
       server.middlewares.use(rewrite)
       server.middlewares.use((req, _res, next) => {
         const raw = req.url || '/'

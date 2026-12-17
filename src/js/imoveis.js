@@ -16,6 +16,7 @@ import {
   buscarPoisProximos,
   imovelTemPois
 } from './pois.js'
+import { carregarImoveis } from './catalogo.js'
 
 const avisoDados = document.querySelector('#aviso-dados')
 const mapaEl = document.querySelector('#mapa')
@@ -45,40 +46,6 @@ function mostrarAviso(texto) {
   }
   avisoDados.hidden = false
   avisoDados.textContent = texto
-}
-
-async function carregarJson(caminhos) {
-  for (const caminho of caminhos) {
-    try {
-      const resposta = await fetch(caminho)
-      if (!resposta.ok) continue
-      return await resposta.json()
-    } catch {
-      // tenta o próximo caminho
-    }
-  }
-  return null
-}
-
-async function carregarImoveis() {
-  const glob = import.meta.glob('../data/imoveis.json')
-  const loader = glob['../data/imoveis.json']
-  if (loader) {
-    try {
-      const mod = await loader()
-      const dados = mod?.default ?? mod
-      if (Array.isArray(dados)) return dados
-    } catch {
-      // dataset ainda pode não existir
-    }
-  }
-
-  const dados = await carregarJson([
-    '/src/data/imoveis.json',
-    './src/data/imoveis.json',
-    '/data/imoveis.json'
-  ])
-  return Array.isArray(dados) ? dados : []
 }
 
 async function iniciar() {

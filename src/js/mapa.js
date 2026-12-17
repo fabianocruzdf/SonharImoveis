@@ -19,6 +19,12 @@ const COR_MARINHA = '#0B2340'
 const LIMITE_POIS_MAPA = 6
 const PONTOS_CURVA = 20
 
+function coordenada(valor) {
+  if (valor == null || valor === '') return null
+  const n = Number(valor)
+  return Number.isFinite(n) ? n : null
+}
+
 function telaEstreita() {
   return window.innerWidth <= 900
 }
@@ -246,9 +252,9 @@ export function criarMapa(L, elemento) {
   }
 
   function criarMarcadorImovel(imovel) {
-    const lat = Number(imovel.lat)
-    const lng = Number(imovel.lng)
-    if (!Number.isFinite(lat) || !Number.isFinite(lng)) return null
+    const lat = coordenada(imovel.lat)
+    const lng = coordenada(imovel.lng)
+    if (lat == null || lng == null) return null
     const marker = L.marker([lat, lng], {
       icon: criarIcone(L, imovel.id === idSelecionado),
       title: imovel.titulo,
@@ -515,9 +521,9 @@ export function criarMapa(L, elemento) {
   }
 
   function mostrarContexto(imovel, pois) {
-    const lat = Number(imovel?.lat)
-    const lng = Number(imovel?.lng)
-    if (!imovel || !Number.isFinite(lat) || !Number.isFinite(lng)) return
+    const lat = coordenada(imovel?.lat)
+    const lng = coordenada(imovel?.lng)
+    if (!imovel || lat == null || lng == null) return
 
     limparSobreposicao()
     contextoAtivo = true

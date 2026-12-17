@@ -12,7 +12,7 @@ As rotas públicas não usam `.html`:
 - `/sobre` — missão, visão, valores, atuação e equipe
 - `/imoveis` — catálogo e mapa
 
-Os arquivos-fonte continuam `index.html`, `sobre.html` e `imoveis.html`. No `npm run dev` e no nginx de produção, um pedido a `/imoveis.html` redireciona para `/imoveis`.
+Os arquivos-fonte continuam `index.html`, `sobre.html` e `imoveis.html`. No desenvolvimento e em produção, um pedido a `/imoveis.html` redireciona para `/imoveis`. O painel da equipe fica em `/adm` e não aparece no menu público.
 
 ## Como executar
 
@@ -23,16 +23,34 @@ npm install
 npm run dev
 ```
 
+O Vite serve as páginas e encaminha `/api`, `/uploads` e `/health` ao Express (`apiMiddleware` em `server/app.js`). Os dados ficam em `DATA_DIR` (padrão `./data`): o SQLite `sonhar.db` e as fotos enviadas em `uploads/`.
+
+As variáveis estão em `.env.example`. Na primeira subida, se ainda não houver colaboradores e `ADMIN_EMAIL` e `ADMIN_PASSWORD` estiverem preenchidos, o administrador é criado. Se a tabela de imóveis estiver vazia, o catálogo de `src/data/imoveis.json` é importado. Com registros já gravados, esse passo não se repete.
+
+- `GEMINI_API_KEY` — sem essa chave, a marca d'água das fotos continua e o corretor escreve o título e a descrição
+- `GEMINI_MODEL` — padrão `gemini-2.5-flash`
+- `ADMIN_EMAIL`
+- `ADMIN_PASSWORD`
+- `DATA_DIR` — padrão `./data`
+
+No Node 22 o módulo `node:sqlite` ainda é experimental. Os scripts `dev`, `build`, `preview` e `start` já passam `--experimental-sqlite`. No Node 24 o módulo é estável e o mesmo flag continua aceito.
+
 Build de produção local, sem Docker:
 
 ```bash
 npm run build
-npm run preview
+PORT=8080 npm start
 ```
+
+O processo escuta `PORT` (padrão 80) e publica a pasta `dist/` com as mesmas URLs limpas do site.
 
 ## Docker
 
-O `docker-compose.yml` é o que o EasyPanel usa na VPS: um serviço `web` (nginx na porta 80) na rede externa `easypanel`. Não há banco nem scheduler — o site é estático e o build do Vite acontece na imagem.
+O `docker-compose.yml` é o que o EasyPanel usa na VPS: um serviço `web` em Node na porta 80, na rede externa `easypanel`. A imagem não usa mais nginx. O build do Vite acontece na imagem, e o processo sobe com `node:sqlite` (`NODE_OPTIONS=--experimental-sqlite`).
+
+O banco e as fotos do painel ficam no volume `sonhar_data`, montado em `/data`. Esse volume não deve ser removido: não use `docker compose down -v` nem apague o volume.
+
+O painel fica em `/adm`. No Compose de produção não há senha padrão — defina `ADMIN_PASSWORD` no ambiente. `GEMINI_API_KEY` também fica vazia até ser configurada; sem ela, o envio de fotos ainda aplica a marca d'água e a legenda fica para o corretor escrever.
 
 Ambiente local, na mesma imagem, publicado só em localhost:
 
@@ -40,7 +58,7 @@ Ambiente local, na mesma imagem, publicado só em localhost:
 docker compose -f docker-compose.yml -f docker-compose.local.yml up -d --build
 ```
 
-O site fica em http://127.0.0.1:8090. Para encerrar: `docker compose -f docker-compose.yml -f docker-compose.local.yml down`.
+O site fica em http://127.0.0.1:8090 e o painel em http://127.0.0.1:8090/adm. Nesse override local, enquanto o banco ainda não tem colaboradores, o login inicial é `admin@sonharimoveis.site` / `sonhar-local`. Para encerrar, sem remover o volume: `docker compose -f docker-compose.yml -f docker-compose.local.yml down`.
 
 No EasyPanel, crie um app Compose apontando para este repositório. O painel usa o `docker-compose.yml`, publica o serviço `web` (porta 80) e encaminha o domínio. Se a rede do painel não se chamar `easypanel`, defina `EASYPANEL_NETWORK_NAME`.
 
